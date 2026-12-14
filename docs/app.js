@@ -302,7 +302,8 @@
       .sort(function (a, b) { return a.ultima_mencion > b.ultima_mencion ? -1 : 1; }).slice(0, 8);
     var item = function (n, f, extra) {
       return "<li><time datetime=\"" + f + "\">" + fecha(f) + "</time><a href=\"#" + esc(n.serie) + "\" data-go=\"" + esc(n.serie) + "\">" + esc(n.clave) + "</a> " +
-        esc(n.titulo || "") + (extra || "") + " <a class=\"r\" href=\"" + esc(n.radar_energia) + "\">" + t.radar + "</a></li>";
+        esc(n.titulo || "") + (extra || "") +
+        (n.radar_energia ? " <a class=\"r\" href=\"" + esc(n.radar_energia) + "\">" + t.radar + "</a>" : "") + "</li>";
     };
     $("energy-soon").innerHTML = pronto.length ? pronto.map(function (n) { return item(n, n.entrada_en_vigor, hoy && n.entrada_en_vigor_estimada ? " [ESTIMADO]" : ""); }).join("") : "<li>" + t.soonNone + "</li>";
     $("energy-drafts").innerHTML = proyectos.length ? proyectos.map(function (n) { return item(n, n.ultima_mencion); }).join("") : "<li>" + t.draftsNone + "</li>";
@@ -325,7 +326,9 @@
       el.classList.add("focus");
       var d = el.querySelector("details");
       if (d) { d.open = true; }
-      el.scrollIntoView({ block: "start" });
+      el.scrollIntoView({ block: "start", behavior: "instant" });
+      // Las fuentes web y la restauración del scroll del navegador mueven la página al cargar.
+      window.setTimeout(function () { el.scrollIntoView({ block: "start", behavior: "instant" }); }, 400);
     }
   }
 
@@ -371,6 +374,7 @@
 
   /* ---------------------------------------------------------------- start */
 
+  if ("scrollRestoration" in window.history) { window.history.scrollRestoration = "manual"; }
   lang = new URLSearchParams(window.location.search).get("lang") || store("normas-lang") || "es";
   if (lang !== "en") { lang = "es"; }
   applyLang();

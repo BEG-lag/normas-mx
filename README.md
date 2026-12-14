@@ -155,8 +155,9 @@ the SIDOF note number. Events of type `entrada_en_vigor` are computed (`"derivad
 Plain HTML, CSS and JavaScript in [`docs/`](docs), no build step and no third-party scripts. Search
 by code or words (accents and case ignored), filter by **agency**, **sector** and **status**, and
 open each standard's history with links to the DOF. The **energy** view summarizes the sector's
-standards, upcoming entries into force and drafts in progress, and links each one to
-[radar-energia](https://beg-lag.github.io/radar-energia/) (`?q=NOM-...`). Spanish and English,
+standards, upcoming entries into force and drafts in progress, and links to
+[radar-energia](https://beg-lag.github.io/radar-energia/) (`?q=NOM-...`) the standards with
+publications inside its archive, which starts on 2026-08-20. Spanish and English,
 shareable links (`#NOM-035-ENER`), checked on phones at 320 and 375 px.
 
 ## How it works

@@ -11,6 +11,7 @@ from typing import Any
 import jsonschema
 import pytest
 
+from normas_mx.catalogo import RADAR_DESDE
 from normas_mx.cli import csv_eventos, csv_normas
 
 
@@ -55,10 +56,9 @@ def test_reglas_de_estatus_coherentes(catalogo: dict[str, Any]) -> None:
             assert n["entrada_en_vigor"] <= hoy
         if n["estatus"] == "en_proyecto":
             assert n["publicada"] is None
-        if n["energia"]:
-            assert n["radar_energia"]
-        else:
-            assert n["radar_energia"] is None
+        if n["radar_energia"]:
+            assert n["energia"]
+            assert n["ultima_mencion"] >= RADAR_DESDE.isoformat()
 
 
 def test_el_sitio_usa_los_mismos_datos(raiz: Path, catalogo: dict[str, Any]) -> None:

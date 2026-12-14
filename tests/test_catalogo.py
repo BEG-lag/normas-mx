@@ -27,7 +27,8 @@ def test_ciclo_completo_proyecto_respuesta_definitiva(por_serie: dict[str, Any])
     assert n["entrada_en_vigor"] == "2026-02-16"
     assert n["brecha_de_dato"] is False
     assert n["energia"] is True
-    assert n["radar_energia"] == "https://beg-lag.github.io/radar-energia/?q=NOM-035-ENER"
+    # radar-energia archiva desde el 20-08-2026; esta norma no tiene actividad desde entonces.
+    assert n["radar_energia"] is None
     assert [e["clave"] for e in n["ediciones"]] == ["PROY-NOM-035-ENER-2024", "NOM-035-ENER-2025"]
 
 
@@ -94,6 +95,7 @@ def test_solo_proyecto(por_serie: dict[str, Any]) -> None:
     n = por_serie["NOM-264-SE"]
     assert (n["estatus"], n["proyecto_en_curso"]) == ("en_proyecto", True)
     assert "energia" in n["sectores"]  # recipientes para gas L.P., aunque la emita Economía
+    assert n["radar_energia"] == "https://beg-lag.github.io/radar-energia/?q=NOM-264-SE"
 
 
 def test_proyecto_que_cancela_un_proyecto_anterior(por_serie: dict[str, Any]) -> None:

@@ -56,6 +56,8 @@ EVIDENCIA = {
 }
 CATALOGO_SE = "https://platiica.economia.gob.mx/normalizacion/?s="
 RADAR = "https://beg-lag.github.io/radar-energia/?q="
+# radar-energia archiva notas desde este día; antes, su búsqueda no encontraría nada.
+RADAR_DESDE = date(2026, 8, 20)
 MESES_EMERGENCIA = 6
 
 
@@ -504,7 +506,7 @@ def construye(
             "ediciones": list(ediciones.values()),
             "eventos": [e.json() for e in s.eventos],
             "catalogo_se": CATALOGO_SE + quote(s.serie),
-            "radar_energia": (RADAR + quote(s.serie)) if "energia" in secs else None,
+            "radar_energia": _radar(reales) if "energia" in secs else None,
         }
         normas.append(norma)
     normas.sort(key=lambda n: (n["ultima_mencion"], n["serie"]), reverse=True)
@@ -528,6 +530,15 @@ def construye(
         "etiquetas": {"estatus": ESTATUS, "tipos": TIPOS, "sectores": SECTORES},
         "normas": normas,
     }
+
+
+def _radar(reales: list[Evento]) -> str | None:
+    """Búsqueda en radar-energia por la clave tal como la escribe el DOF, si está en su archivo."""
+    recientes = [e for e in reales if e.fecha >= RADAR_DESDE]
+    if not recientes:
+        return None
+    clave = recientes[-1].edicion.rsplit("-", 1)[0]  # sin año: abarca proyecto y definitiva
+    return RADAR + quote(clave)
 
 
 def _iso(valor: date | None) -> str | None:

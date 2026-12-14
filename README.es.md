@@ -150,8 +150,9 @@ calculados (`"derivado": true`) y su `detalle` cita la frase del transitorio.
 HTML, CSS y JavaScript simples en [`docs/`](docs), sin compilación ni scripts de terceros. Busca por
 clave o palabras (sin acentos ni mayúsculas), filtra por **dependencia**, **sector** y **estatus**,
 y abre el historial de cada norma con sus ligas al DOF. La vista de **energía** resume las normas
-del sector, las próximas entradas en vigor y los proyectos en trámite, y liga cada norma a
-[radar-energia](https://beg-lag.github.io/radar-energia/) (`?q=NOM-...`). En español e inglés, con
+del sector, las próximas entradas en vigor y los proyectos en trámite, y liga a
+[radar-energia](https://beg-lag.github.io/radar-energia/) (`?q=NOM-...`) las normas con
+publicaciones dentro de su archivo, que empieza el 20-08-2026. En español e inglés, con
 ligas para compartir (`#NOM-035-ENER`), revisado en celular a 320 y 375 px.
 
 ## Cómo funciona

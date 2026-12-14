@@ -286,7 +286,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-211-SE/ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-211-SE/ASEA"
+   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-211-SCFI/ASEA"
   },
   {
    "serie": "NOM-015-SESH",
@@ -471,7 +471,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-200-SE",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-200-SE"
+   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-200-SCFI"
   },
   {
    "serie": "NOM-116-SE",
@@ -2056,7 +2056,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-022-ENER/SE",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-022-ENER/SE"
+   "radar_energia": null
   },
   {
    "serie": "NOM-021/3-SICT3",
@@ -2158,7 +2158,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-042-NUCL",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-042-NUCL"
+   "radar_energia": null
   },
   {
    "serie": "NOM-037-SICT2",
@@ -2285,7 +2285,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-041-ENER/SE",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-041-ENER/SE"
+   "radar_energia": null
   },
   {
    "serie": "NOM-039-ENER/SE",
@@ -2331,7 +2331,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-039-ENER/SE",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-039-ENER/SE"
+   "radar_energia": null
   },
   {
    "serie": "NOM-005-SSA",
@@ -2592,7 +2592,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-041-NUCL",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-041-NUCL"
+   "radar_energia": null
   },
   {
    "serie": "NOM-035-NUCL",
@@ -2637,7 +2637,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-035-NUCL",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-035-NUCL"
+   "radar_energia": null
   },
   {
    "serie": "NOM-004-NUCL",
@@ -2682,7 +2682,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-004-NUCL",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-004-NUCL"
+   "radar_energia": null
   },
   {
    "serie": "NOM-029-ASEA",
@@ -2727,7 +2727,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-029-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-029-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-028-ASEA",
@@ -2772,7 +2772,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-028-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-028-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-137-SSA1",
@@ -3004,7 +3004,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-022-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-022-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-010-ASEA",
@@ -3063,7 +3063,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-010-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-010-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-021-ASEA",
@@ -3134,7 +3134,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-021-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-021-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-004-SAG",
@@ -3224,7 +3224,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-027-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-027-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-026-ASEA",
@@ -3269,7 +3269,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-026-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-026-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-175-SEMARNAT",
@@ -3528,7 +3528,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-EM-007-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-EM-007-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-EM-006-ASEA",
@@ -3595,7 +3595,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-EM-006-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-EM-006-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-040-ENER",
@@ -3640,7 +3640,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-040-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-040-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-038-ENER",
@@ -3685,7 +3685,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-038-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-038-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-037-ENER",
@@ -3730,7 +3730,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-037-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-037-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-018-NUCL",
@@ -3787,7 +3787,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-018-NUCL",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-018-NUCL"
+   "radar_energia": null
   },
   {
    "serie": "NOM-251-SE",
@@ -4291,7 +4291,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-143-SEMARNAT",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-143-SEMARNAT"
+   "radar_energia": null
   },
   {
    "serie": "NOM-025-ASEA",
@@ -4336,7 +4336,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-025-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-025-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-024-ASEA",
@@ -4381,7 +4381,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-024-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-024-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-020-ASEA",
@@ -4462,7 +4462,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-020-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-020-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-019-ASEA",
@@ -4543,7 +4543,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-019-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-019-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-069-SICT3",
@@ -4976,7 +4976,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-036-ENER/SE",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-036-ENER/SE"
+   "radar_energia": null
   },
   {
    "serie": "NOM-034-ENER",
@@ -5021,7 +5021,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-034-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-034-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-007-SESH",
@@ -5069,7 +5069,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-007-SESH",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-007-SESH"
+   "radar_energia": null
   },
   {
    "serie": "NOM-027-SSA2",
@@ -5174,7 +5174,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-137-SEMARNAT",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-137-SEMARNAT"
+   "radar_energia": null
   },
   {
    "serie": "NOM-007-ASEA",
@@ -5233,7 +5233,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-007-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-007-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-035-ENER",
@@ -5314,7 +5314,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-035-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-035-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-016-ENER",
@@ -5385,7 +5385,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-016-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-016-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-060-SAG/ZOO",
@@ -5523,7 +5523,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-018-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-018-ASEA"
+   "radar_energia": null
   },
   {
    "serie": "NOM-014-ENER",
@@ -5594,7 +5594,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-014-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-014-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-033-SICT2",
@@ -5708,7 +5708,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-011-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-011-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-004-ENER",
@@ -5765,7 +5765,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-004-ENER",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-004-ENER"
+   "radar_energia": null
   },
   {
    "serie": "NOM-059-SEMARNAT",
@@ -6040,7 +6040,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-001-CRE/SE",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-001-CRE/SE"
+   "radar_energia": null
   },
   {
    "serie": "NOM-004-ASEA",
@@ -6085,7 +6085,7 @@
     }
    ],
    "catalogo_se": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-004-ASEA",
-   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-004-ASEA"
+   "radar_energia": null
   }
  ]
 }
