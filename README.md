@@ -17,6 +17,13 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-eceee6?labelColor=0a0c10">
 </p>
 
+<!-- demo:start -->
+<p align="center">
+  <img src="assets/demo.gif" alt="Recording of the live site: the catalog filtered to the energy sector (183 standards); searching NOM-016-ENER with the In force on filter set to 1 June 2020 shows that NOM-016-ENER-2016 applied then, from 14 January 2017 until 15 February 2026, when the 2025 edition took over; the Open public consultation filter lists 10 drafts, each with its comment deadline (6 February 2027 for the newest); and the Alerts section offers one Atom feed per sector." width="100%">
+</p>
+<p align="center"><sub>Real recording of <a href="https://beg-lag.github.io/normas-mx/">the live site</a> made with <a href="scripts/demo.mjs"><code>scripts/demo.mjs</code></a>. <a href="assets/demo.mp4">MP4 version</a>.</sub></p>
+<!-- demo:end -->
+
 **normas-mx** is an open catalog of Mexico's mandatory technical standards, the *Normas Oficiales
 Mexicanas* (NOM), built from what the *Diario Oficial de la Federación* (DOF, the official federal
 gazette) publishes and from the Secretaría de Economía's *Catálogo Mexicano de Normas*. For each
@@ -243,6 +250,7 @@ src/normas_mx/
   etiquetas.py   agencies, sectors and energy topics
   sidof.py       SIDOF client: sequential, retries, User-Agent
   cli.py         normas-mx build
+scripts/         demo.mjs: records the README demo from the live site
 schema/          JSON Schema of the catalog
 data/            the catalog in JSON and CSV, the entry-into-force cache and meta.json
 docs/            the GitHub Pages site and fuentes.md

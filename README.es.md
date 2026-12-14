@@ -17,6 +17,13 @@
   <img alt="Licencia: MIT" src="https://img.shields.io/badge/licencia-MIT-eceee6?labelColor=0a0c10">
 </p>
 
+<!-- demo:start -->
+<p align="center">
+  <img src="assets/demo.gif" alt="Grabación del sitio en vivo: el catálogo filtrado al sector energía (183 normas); al buscar NOM-016-ENER con el filtro Vigente el en el 1 de junio de 2020 se ve que entonces regía NOM-016-ENER-2016, del 14 de enero de 2017 al 15 de febrero de 2026, cuando entró la edición 2025; el filtro Consulta pública abierta muestra 10 proyectos, cada uno con su último día para comentar (6 de febrero de 2027 en los más recientes); y la sección Alertas ofrece un feed Atom por sector." width="100%">
+</p>
+<p align="center"><sub>Grabación real del <a href="https://beg-lag.github.io/normas-mx/">sitio en vivo</a> hecha con <a href="scripts/demo.mjs"><code>scripts/demo.mjs</code></a>. <a href="assets/demo.mp4">Versión MP4</a>.</sub></p>
+<!-- demo:end -->
+
 **normas-mx** es un catálogo abierto de las Normas Oficiales Mexicanas (NOM) armado con lo que
 publica el *Diario Oficial de la Federación* (DOF) y con el *Catálogo Mexicano de Normas* de la
 Secretaría de Economía. Por cada norma junta su ciclo de vida:
@@ -242,6 +249,7 @@ src/normas_mx/
   etiquetas.py   dependencias, sectores y materia energética
   sidof.py       cliente SIDOF: secuencial, reintentos, User-Agent
   cli.py         normas-mx build
+scripts/         demo.mjs: graba la demostración del README con el sitio publicado
 schema/          JSON Schema del catálogo
 data/            el catálogo en JSON y CSV, la caché de entrada en vigor y meta.json
 docs/            el sitio de GitHub Pages y fuentes.md

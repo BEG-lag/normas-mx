@@ -17,3 +17,8 @@ htmlcov/
 
 # Clon de dof-diario que usa el flujo de actualización
 dof-diario/
+
+# Demostración
+node_modules/
+package-lock.json
+.cache/
