@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>normas-mx · las Normas Oficiales Mexicanas, con su historial en el DOF</title>
+  <meta name="description" content="Catálogo abierto de Normas Oficiales Mexicanas (NOM) armado con el sumario del Diario Oficial de la Federación: proyecto, respuesta a comentarios, publicación, entrada en vigor, modificaciones, prórrogas y cancelación, con estatus calculado y liga al DOF.">
+  <meta name="theme-color" content="#0a0c10">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="normas-mx · las NOM con su historial en el DOF">
+  <meta property="og:description" content="Open catalog of Mexico's Normas Oficiales Mexicanas with their life cycle in the Diario Oficial de la Federación: drafts, final publication, entry into force, amendments and cancellation.">
+  <meta property="og:url" content="https://beg-lag.github.io/normas-mx/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="data/normas.json" as="fetch" crossorigin>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "Catálogo de Normas Oficiales Mexicanas con su historial en el DOF",
+ "alternateName": "normas-mx",
+ "description": "Una entrada por Norma Oficial Mexicana mencionada en el Diario Oficial de la Federación desde el 1 de enero de 2025, con cada publicación (proyecto, respuesta a comentarios, publicación definitiva, entrada en vigor, modificación, aclaración, prórroga y cancelación), su fecha y la liga al DOF, más un estatus calculado con reglas publicadas. Se reconstruye cada día con GitHub Actions a partir de dof-diario. Réplica no oficial; solo la publicación en el DOF tiene validez.",
+ "url": "https://beg-lag.github.io/normas-mx/",
+ "sameAs": "https://github.com/BEG-lag/normas-mx",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "isAccessibleForFree": true,
+ "creator": {"@type": "Person", "name": "Benjamín Esponda García", "url": "https://pivotek.mx/", "sameAs": ["https://github.com/BEG-lag"]},
+ "inLanguage": "es",
+ "temporalCoverage": "2025-01-01/..",
+ "spatialCoverage": {"@type": "Place", "name": "México"},
+ "keywords": ["México", "Normas Oficiales Mexicanas", "NOM", "Diario Oficial de la Federación", "regulación", "datos abiertos"],
+ "distribution": [
+  {"@type": "DataDownload", "name": "Catálogo (JSON)", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/BEG-lag/normas-mx/main/data/normas.json"},
+  {"@type": "DataDownload", "name": "Normas (CSV)", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/BEG-lag/normas-mx/main/data/normas.csv"},
+  {"@type": "DataDownload", "name": "Eventos (CSV)", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/BEG-lag/normas-mx/main/data/eventos.csv"}
+ ]
+}
+</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><i aria-hidden="true"></i><b>normas<span>-mx</span></b></a>
+      <a class="pvk" href="https://pivotek.mx" title="PIVOTEK"><img class="pvk-logo" src="assets/pivotek-logotipo-naranja.svg" alt="PIVOTEK" width="90" height="34"><img class="pvk-iso" src="assets/pivotek-isotipo-naranja.svg" alt="PIVOTEK" width="21" height="24"></a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#catalogo" data-i18n="nav.catalog">Catálogo</a>
+        <a href="#energia" data-i18n="nav.energy">Energía</a>
+        <a href="#reglas" data-i18n="nav.rules">Reglas</a>
+        <a href="#datos" data-i18n="nav.data">Datos</a>
+        <a href="https://github.com/BEG-lag/normas-mx">GitHub</a>
+      </nav>
+      <button class="lang" type="button" id="lang" aria-label="Change language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <span class="kicker"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.kicker">Catálogo abierto · se rehace cada día</span></span>
+      <h1 data-i18n-html="hero.title">Las Normas Oficiales Mexicanas, <em>con su historial.</em></h1>
+      <p class="lede" data-i18n-html="hero.lede">Cada <strong>NOM</strong> que aparece en el <strong>Diario Oficial de la Federación</strong>: proyecto, respuesta a comentarios, publicación definitiva, entrada en vigor, modificaciones, aclaraciones, prórrogas y cancelación, cada paso con su fecha y su liga al DOF.</p>
+      <div class="tiles" aria-live="polite">
+        <div class="tile"><b id="t-normas">·</b><span data-i18n="tile.norms">normas</span></div>
+        <div class="tile"><b id="t-vigentes">·</b><span data-i18n="tile.inForce">vigentes</span></div>
+        <div class="tile"><b id="t-proyecto">·</b><span data-i18n="tile.drafts">en proyecto</span></div>
+        <div class="tile live"><b id="t-hasta">·</b><span data-i18n="tile.through">DOF leído hasta</span></div>
+      </div>
+      <p class="coverage" id="coverage" data-i18n-html="hero.coverage">Historial completo desde el <b>1 de enero de 2025</b>. Lo anterior a esa fecha es <span class="tag">[BRECHA DE DATO]</span> y cada norma afectada lo indica.</p>
+    </div>
+
+    <section id="catalogo">
+      <div class="wrap">
+        <h2 data-i18n="catalog.heading">Catálogo</h2>
+        <form class="panel" id="filtros" role="search" autocomplete="off">
+          <div class="search-row">
+            <label class="sr-only" for="q" data-i18n="search.label">Clave o palabras</label>
+            <input id="q" name="q" type="search" data-i18n-placeholder="search.placeholder" placeholder="NOM-035-ENER, gas natural, etiquetado…" enterkeyhint="search">
+          </div>
+          <div class="filters">
+            <label class="dep"><span data-i18n="filter.agency">Dependencia</span>
+              <select id="dep" name="dep"><option value="" data-i18n="filter.all">Todas</option></select>
+            </label>
+            <label><span data-i18n="filter.sector">Sector</span>
+              <select id="sec" name="sec"><option value="" data-i18n="filter.all">Todos</option></select>
+            </label>
+            <label><span data-i18n="filter.status">Estatus</span>
+              <select id="est" name="est"><option value="" data-i18n="filter.all">Todos</option></select>
+            </label>
+            <button class="btn ghost reset" type="reset" data-i18n="filter.reset">Limpiar</button>
+          </div>
+          <p class="hint" data-i18n-html="search.hint">Sin acentos ni mayúsculas: <code>energia</code> encuentra <code>Energía</code>. El filtro <b>En proyecto</b> incluye las normas vigentes con un proyecto de cambio en trámite.</p>
+        </form>
+        <div class="status"><span id="count" aria-live="polite" class="loading" data-i18n="status.loading">Cargando el catálogo…</span><span id="share"></span></div>
+        <ol class="results" id="results"></ol>
+        <div class="more"><button class="btn ghost" id="more" type="button" hidden data-i18n="results.more">Ver más</button></div>
+      </div>
+    </section>
+
+    <section id="energia">
+      <div class="wrap">
+        <h2 data-i18n="energy.heading">Energía</h2>
+        <div class="energy panel">
+          <div class="energy-head">
+            <p class="energy-lede" data-i18n-html="energy.lede">Normas de la <b>SENER</b>, la <b>ASEA</b>, la <b>CNSNS</b> y la <b>CRE</b>, más las de otras dependencias sobre gas, petrolíferos, electricidad y materiales radiactivos. Para el resto de la regulación del sector (acuerdos, permisos y precios), está <a href="https://beg-lag.github.io/radar-energia/">radar-energia</a>.</p>
+            <div class="energy-actions">
+              <button class="btn" type="button" id="ver-energia" data-i18n="energy.filter">Ver solo energía en el catálogo</button>
+              <a class="btn ghost" href="https://beg-lag.github.io/radar-energia/" data-i18n="energy.radar">Abrir radar-energia</a>
+            </div>
+          </div>
+          <div class="energy-tiles" id="energy-tiles"></div>
+          <div class="energy-cols">
+            <div>
+              <h3 data-i18n="energy.soon">Próximas entradas en vigor</h3>
+              <ol class="mini" id="energy-soon"></ol>
+            </div>
+            <div>
+              <h3 data-i18n="energy.drafts">Proyectos en trámite</h3>
+              <ol class="mini" id="energy-drafts"></ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reglas">
+      <div class="wrap">
+        <h2 data-i18n="rules.heading">Cómo se calcula el estatus</h2>
+        <div class="rules">
+          <div class="chart-card">
+            <h3><span class="st st-vigente" data-i18n="st.vigente">Vigente</span></h3>
+            <p data-i18n-html="rules.vigente">La publicación definitiva más reciente ya entró en vigor y no hay cancelación posterior. Si la norma es anterior a 2025, basta con que el DOF registre después un acto que la supone en vigor (modificación, aclaración, prórroga, programa o convocatoria que la aplica, proyecto de modificación o de cancelación); en ese caso la confianza es <b>media</b> y se marca <span class="tag">[SUPUESTO]</span>.</p>
+          </div>
+          <div class="chart-card">
+            <h3><span class="st st-por_entrar_en_vigor" data-i18n="st.por_entrar_en_vigor">Por entrar en vigor</span></h3>
+            <p data-i18n-html="rules.soon">Publicada en el DOF, con fecha de entrada en vigor posterior a hoy. La fecha se calcula con el primer transitorio: <i>N días naturales</i> se suman a la fecha de publicación; los días hábiles solo saltan fines de semana y se marcan <span class="tag">[ESTIMADO]</span>.</p>
+          </div>
+          <div class="chart-card">
+            <h3><span class="st st-en_proyecto" data-i18n="st.en_proyecto">En proyecto</span></h3>
+            <p data-i18n-html="rules.draft">Solo hay proyecto, aviso de consulta pública o respuesta a comentarios, sin publicación definitiva. El indicador <b>proyecto en curso</b> señala además las normas vigentes con un proyecto posterior.</p>
+          </div>
+          <div class="chart-card">
+            <h3><span class="st st-cancelada" data-i18n="st.cancelada">Cancelada</span></h3>
+            <p data-i18n-html="rules.cancel">Hay un aviso de cancelación, o una norma nueva dice que la cancela y ya entró en vigor (sustitución), o es una norma de emergencia que cumplió seis meses, más seis si se prorrogó (<span class="tag">[ESTIMADO]</span>).</p>
+          </div>
+        </div>
+        <p class="hint" data-i18n-html="rules.note">Las siglas viejas se unen con las nuevas (SCFI con SE, SCT con SICT, SAGARPA con SAG) para seguir una misma serie; la clave original se conserva. Cada norma trae una liga al <a href="https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/">Catálogo Mexicano de Normas</a> de la Secretaría de Economía para cotejar; sus datos no se copian (ver <a href="https://github.com/BEG-lag/normas-mx/blob/main/docs/fuentes.md">fuentes</a>).</p>
+      </div>
+    </section>
+
+    <section id="datos">
+      <div class="wrap">
+        <h2 data-i18n="data.heading">Usa los datos</h2>
+        <div class="data-grid">
+          <div class="chart-card">
+            <h3 data-i18n="data.json">Un JSON con todo</h3>
+            <p data-i18n="data.jsonNote">Cada norma con su estatus, sus ediciones y su historial completo.</p>
+            <pre>curl -s https://raw.githubusercontent.com/BEG-lag/normas-mx/main/data/normas.json \
+  | jq '.normas[] | select(.energia) | {clave, estatus}'</pre>
+          </div>
+          <div class="chart-card">
+            <h3 data-i18n="data.csv">Dos CSV para hojas de cálculo</h3>
+            <p data-i18n="data.csvNote">Una fila por norma y una fila por evento.</p>
+            <pre>data/normas.csv
+data/eventos.csv
+schema/normas.schema.json</pre>
+          </div>
+          <div class="chart-card">
+            <h3 data-i18n="data.source">De dónde sale</h3>
+            <p data-i18n-html="data.sourceNote">Del sumario archivado por <a href="https://github.com/BEG-lag/dof-diario">dof-diario</a> y del texto de cada norma en SIDOF. Se rehace cada día con GitHub Actions.</p>
+            <pre>uv run normas-mx build --fetch \
+  --dof-dir ../dof-diario</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <p class="disclaimer" data-i18n="footer.disclaimer">Proyecto independiente y no oficial. No constituye opinión legal. La única versión con validez oficial es la publicada en el Diario Oficial de la Federación; el estatus es un cálculo y debe validarse con la autoridad normalizadora.</p>
+        <p data-i18n-html="footer.source">Datos del sumario del DOF (API pública de SIDOF, Secretaría de Gobernación) vía <a href="https://github.com/BEG-lag/dof-diario">dof-diario</a>. <a href="https://github.com/BEG-lag/normas-mx">Código y datos en GitHub</a>.</p>
+      </div>
+      <div>
+        <p class="sig">Benjamín Esponda García</p>
+        <p><a href="https://pivotek.mx">pivotek.mx</a> · <a href="https://github.com/BEG-lag" data-i18n="footer.more">más herramientas</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

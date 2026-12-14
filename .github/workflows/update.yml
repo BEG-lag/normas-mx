@@ -1,0 +1,69 @@
+name: Update catalog
+
+# Mexico City has used UTC-6 all year since 2022 (no daylight saving time).
+#   15:30 UTC = 09:30 in Mexico City, after dof-diario stores the morning edition (08:15).
+#   05:30 UTC = 23:30 in Mexico City, after it stores most evening editions (22:15).
+# Status is recomputed on every run, so a standard moves to "vigente" on its own date.
+on:
+  schedule:
+    - cron: "30 15 * * *"
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-catalog
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check out the DOF archive (BEG-lag/dof-diario, data only)
+        uses: actions/checkout@v7
+        with:
+          repository: BEG-lag/dof-diario
+          path: dof-diario
+          sparse-checkout: data
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Rebuild the catalog (reads new texts from SIDOF)
+        run: uv run --frozen normas-mx build --fetch --dof-dir dof-diario
+
+      - name: Validate
+        run: uv run --frozen pytest -q
+
+      - name: Commit if anything changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          if git diff --cached --quiet; then
+            echo "No changes in the catalog."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          normas=$(jq -r .totales.normas data/meta.json)
+          hasta=$(jq -r .fuente.cobertura_hasta data/meta.json)
+          git commit -m "chore(data): update NOM catalog through ${hasta} (${normas} standards)"
+          git pull --rebase origin main
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

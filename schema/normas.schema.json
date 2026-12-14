@@ -1,0 +1,439 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/BEG-lag/normas-mx/main/schema/normas.schema.json",
+  "title": "Catálogo de Normas Oficiales Mexicanas",
+  "description": "Una entrada por serie de NOM (número y autoridad, sin año) con su historial en el Diario Oficial de la Federación y su estatus calculado. Se guarda en data/normas.json y, compacto, en docs/data/normas.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "estatus_al",
+    "fuente",
+    "totales",
+    "etiquetas",
+    "normas"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "estatus_al": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "Fecha de corte con la que se calculó el estatus (hora de la Ciudad de México)."
+    },
+    "fuente": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dof_diario",
+        "cobertura_desde",
+        "cobertura_hasta"
+      ],
+      "properties": {
+        "dof_diario": {
+          "const": "https://github.com/BEG-lag/dof-diario"
+        },
+        "cobertura_desde": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Primer día del sumario del DOF leído. Lo anterior es [BRECHA DE DATO]."
+        },
+        "cobertura_hasta": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Última edición del DOF leída."
+        }
+      }
+    },
+    "totales": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "normas",
+        "eventos",
+        "por_estatus",
+        "energia"
+      ],
+      "properties": {
+        "normas": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eventos": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "energia": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "por_estatus": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "vigente",
+            "por_entrar_en_vigor",
+            "en_proyecto",
+            "cancelada",
+            "sin_determinar"
+          ],
+          "properties": {
+            "vigente": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "por_entrar_en_vigor": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "en_proyecto": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "cancelada": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "sin_determinar": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      }
+    },
+    "etiquetas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "estatus",
+        "tipos",
+        "sectores"
+      ],
+      "properties": {
+        "estatus": {
+          "type": "object"
+        },
+        "tipos": {
+          "type": "object"
+        },
+        "sectores": {
+          "type": "object"
+        }
+      }
+    },
+    "normas": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/norma"
+      }
+    }
+  },
+  "$defs": {
+    "norma": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "serie",
+        "clave",
+        "titulo",
+        "estatus",
+        "estatus_regla",
+        "confianza",
+        "estatus_detalle",
+        "proyecto_en_curso",
+        "emergencia",
+        "autoridad",
+        "dependencia",
+        "sectores",
+        "energia",
+        "publicada",
+        "entrada_en_vigor",
+        "entrada_en_vigor_estimada",
+        "vence",
+        "primera_mencion",
+        "ultima_mencion",
+        "brecha_de_dato",
+        "brecha_motivo",
+        "ediciones",
+        "eventos",
+        "catalogo_se",
+        "radar_energia"
+      ],
+      "properties": {
+        "serie": {
+          "type": "string",
+          "pattern": "^NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+$",
+          "description": "Número y autoridad sin año. Las siglas anteriores (SCFI, SCT, SAGARPA) se llevan a las actuales (SE, SICT, SAG)."
+        },
+        "clave": {
+          "type": "string",
+          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$",
+          "description": "Clave de la edición a la que se refiere el estatus, tal como la publicó el DOF (normalizada)."
+        },
+        "titulo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Nombre de la norma tomado del título de la nota; null si el sumario no lo da."
+        },
+        "estatus": {
+          "enum": [
+            "vigente",
+            "por_entrar_en_vigor",
+            "en_proyecto",
+            "cancelada",
+            "sin_determinar"
+          ]
+        },
+        "estatus_regla": {
+          "enum": [
+            "cancelacion",
+            "sustitucion",
+            "emergencia_vencida",
+            "publicada_sin_fecha_de_vigor",
+            "publicada",
+            "publicada_y_en_vigor",
+            "acto_posterior",
+            "proyecto_cancelado",
+            "solo_proyecto",
+            "sin_evidencia"
+          ]
+        },
+        "confianza": {
+          "enum": [
+            "alta",
+            "media",
+            "baja"
+          ]
+        },
+        "estatus_detalle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "proyecto_en_curso": {
+          "type": "boolean",
+          "description": "Hay un proyecto publicado después de la última publicación definitiva."
+        },
+        "emergencia": {
+          "type": "boolean"
+        },
+        "autoridad": {
+          "type": "string",
+          "pattern": "^[A-Z0-9/]+$"
+        },
+        "dependencia": {
+          "type": "string",
+          "minLength": 3,
+          "description": "Dependencia que firmó la publicación más reciente, según el sumario del DOF."
+        },
+        "sectores": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "energia",
+              "salud",
+              "ambiente",
+              "trabajo",
+              "transporte",
+              "economia",
+              "agro",
+              "turismo",
+              "proteccion_civil",
+              "otros"
+            ]
+          }
+        },
+        "energia": {
+          "type": "boolean"
+        },
+        "publicada": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Publicación definitiva más reciente en el DOF, si está en el archivo."
+        },
+        "entrada_en_vigor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Calculada a partir de los transitorios; ver eventos de tipo entrada_en_vigor."
+        },
+        "entrada_en_vigor_estimada": {
+          "type": "boolean"
+        },
+        "vence": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "Solo normas de emergencia: fin de su vigencia (seis meses, más seis si hubo prórroga). [ESTIMADO]"
+        },
+        "primera_mencion": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "ultima_mencion": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "brecha_de_dato": {
+          "type": "boolean",
+          "description": "Parte del ciclo de vida es anterior a la cobertura del archivo."
+        },
+        "brecha_motivo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ediciones": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "clave",
+              "tipo"
+            ],
+            "properties": {
+              "clave": {
+                "type": "string",
+                "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$"
+              },
+              "tipo": {
+                "enum": [
+                  "proyecto",
+                  "citada",
+                  "definitiva",
+                  "emergencia"
+                ]
+              },
+              "publicada": {
+                "type": "string",
+                "format": "date",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            }
+          }
+        },
+        "eventos": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evento"
+          }
+        },
+        "catalogo_se": {
+          "type": "string",
+          "pattern": "^https://platiica\\.economia\\.gob\\.mx/normalizacion/\\?s="
+        },
+        "radar_energia": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://beg-lag\\.github\\.io/radar-energia/\\?q="
+        }
+      }
+    },
+    "evento": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fecha",
+        "tipo",
+        "clave",
+        "titulo",
+        "dependencia",
+        "url",
+        "nota",
+        "derivado"
+      ],
+      "properties": {
+        "fecha": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "tipo": {
+          "enum": [
+            "proyecto",
+            "proyecto_modificacion",
+            "proyecto_cancelacion",
+            "respuesta_comentarios",
+            "definitiva",
+            "emergencia",
+            "entrada_en_vigor",
+            "modificacion",
+            "aclaracion",
+            "interpretacion",
+            "prorroga",
+            "aviso_vigencia",
+            "cancelacion",
+            "cancelacion_propuesta",
+            "referencia"
+          ]
+        },
+        "clave": {
+          "type": "string",
+          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$"
+        },
+        "titulo": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Título de la nota del DOF, tal cual."
+        },
+        "dependencia": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://dof\\.gob\\.mx/nota_detalle\\.php\\?codigo=\\d+&fecha=\\d{2}/\\d{2}/\\d{4}$"
+        },
+        "nota": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "derivado": {
+          "type": "boolean",
+          "description": "true si el evento se calculó (entrada en vigor) en vez de ser una publicación."
+        },
+        "detalle": {
+          "type": "string"
+        },
+        "por": {
+          "type": "string",
+          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$",
+          "description": "En una cancelación: la norma o el proyecto que la produce."
+        },
+        "surte_efectos": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "date": "2025-08-20",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/20-08-2025",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 37,
+   "avisos": 17,
+   "diario_ids": [
+    322643
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/322643"
+   ]
+  },
+  {
+   "edition": "vespertina",
+   "notes": 1,
+   "avisos": 0,
+   "diario_ids": [
+    322664
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/322664"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5766188,
+   "edition": "matutina",
+   "order": 13,
+   "section": "UNICA",
+   "diario_id": 322643,
+   "page": 45,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE ENERGIA",
+   "title": "Norma Oficial Mexicana NOM-035-ENER-2025, Eficiencia energética en acondicionadores de aire tipo unitario. Límites, métodos de prueba y etiquetado.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5766188&fecha=20/08/2025"
+  }
+ ]
+}

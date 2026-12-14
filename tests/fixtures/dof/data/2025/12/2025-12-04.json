@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "date": "2025-12-04",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/04-12-2025",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 114,
+   "avisos": 91,
+   "diario_ids": [
+    324465
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/324465"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5775144,
+   "edition": "matutina",
+   "order": 9,
+   "section": "UNICA",
+   "diario_id": 324465,
+   "page": 82,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES",
+   "title": "Aviso de cancelación de la Norma Oficial Mexicana NOM-022-SCT3- 2011, Que establece el uso de registradores de vuelo instalados en aeronaves que operen en el espacio aéreo mexicano, así como sus características.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5775144&fecha=04/12/2025"
+  }
+ ]
+}

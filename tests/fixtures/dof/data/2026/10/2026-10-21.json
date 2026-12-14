@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "date": "2026-10-21",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/21-10-2026",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 111,
+   "avisos": 97,
+   "diario_ids": [
+    330345
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/330345"
+   ]
+  },
+  {
+   "edition": "vespertina",
+   "notes": 1,
+   "avisos": 0,
+   "diario_ids": [
+    330365
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/330365"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5801697,
+   "edition": "matutina",
+   "order": 2,
+   "section": "UNICA",
+   "diario_id": 330345,
+   "page": 4,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE SALUD",
+   "title": "Aviso de consulta pública del proyecto de cancelación de la Norma Oficial Mexicana NOM-077-SSA1-1994, Que establece las especificaciones sanitarias de los materiales de control (en general) para laboratorios de patología clínica, publicada el 1 de julio de 1996.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801697&fecha=21/10/2026"
+  }
+ ]
+}

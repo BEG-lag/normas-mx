@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "estatus_al": "2026-12-14",
+ "fuente": {
+  "dof_diario": "https://github.com/BEG-lag/dof-diario",
+  "cobertura_desde": "2025-01-01",
+  "cobertura_hasta": "2026-12-14"
+ },
+ "totales": {
+  "normas": 110,
+  "eventos": 195,
+  "por_estatus": {
+   "vigente": 46,
+   "por_entrar_en_vigor": 8,
+   "en_proyecto": 44,
+   "cancelada": 12,
+   "sin_determinar": 0
+  },
+  "energia": 54
+ }
+}

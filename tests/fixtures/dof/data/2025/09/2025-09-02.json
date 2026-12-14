@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "date": "2025-09-02",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/02-09-2025",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 83,
+   "avisos": 64,
+   "diario_ids": [
+    322863
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/322863"
+   ]
+  },
+  {
+   "edition": "vespertina",
+   "notes": 2,
+   "avisos": 0,
+   "diario_ids": [
+    322883
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/322883"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5767064,
+   "edition": "matutina",
+   "order": 9,
+   "section": "UNICA",
+   "diario_id": 322863,
+   "page": 12,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+   "title": "Norma Oficial Mexicana NOM-019-ASEA-2024, Instalaciones de procesamiento de gas natural. (Cancela a la NOM-137-SEMARNAT-2013, Contaminación atmosférica.- Complejos procesadores de gas.- Control de emisiones de compuestos de azufre).",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5767064&fecha=02/09/2025"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-09",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/09-12-2026",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 84,
+   "avisos": 56,
+   "diario_ids": [
+    331385
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/331385"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5807128,
+   "edition": "matutina",
+   "order": 13,
+   "section": "UNICA",
+   "diario_id": 331385,
+   "page": 53,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE ECONOMIA",
+   "title": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-264-SE-2026, Recipientes para contener Gas L.P., tipo no desmontables-Especificaciones y métodos de prueba (cancela al PROY-NOM-211-SCFI/ASEA-2017 y cancelará a la NOM-009-SESH- 2011).",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807128&fecha=09/12/2026"
+  }
+ ]
+}

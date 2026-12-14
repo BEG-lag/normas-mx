@@ -1,0 +1,69 @@
+{
+ "schema_version": 1,
+ "date": "2026-11-27",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/27-11-2026",
+ "total_notes": 2,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 156,
+   "avisos": 122,
+   "diario_ids": [
+    331185,
+    331208
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/331185",
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/331208"
+   ]
+  },
+  {
+   "edition": "vespertina",
+   "notes": 11,
+   "avisos": 0,
+   "diario_ids": [
+    331205,
+    331209
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/331205",
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/331209"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5805528,
+   "edition": "matutina",
+   "order": 13,
+   "section": "UNICA",
+   "diario_id": 331185,
+   "page": 491,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+   "title": "Respuesta a los comentarios recibidos al Proyecto de Norma Oficial Mexicana PROY-NOM-006-CONAGUA-2022, Sistemas de depuración de aguas residuales domésticas que no estén conectadas a un sistema de alcantarillado sanitario-Especificaciones y método de prueba, publicado para su consulta pública el día 22 de julio de 2022.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805528&fecha=27/11/2026"
+  },
+  {
+   "id": 5805734,
+   "edition": "matutina",
+   "order": 13,
+   "section": "UNICA",
+   "diario_id": 331208,
+   "page": 491,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+   "title": "Respuesta a los comentarios recibidos al Proyecto de Norma Oficial Mexicana PROY-NOM-006-CONAGUA-2022, Sistemas de depuración de aguas residuales domésticas que no estén conectadas a un sistema de alcantarillado sanitario-Especificaciones y método de prueba, publicado para su consulta pública el día 22 de julio de 2022.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805734&fecha=27/11/2026"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "date": "2025-04-08",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/08-04-2025",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 162,
+   "avisos": 149,
+   "diario_ids": [
+    320383
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/320383"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5754321,
+   "edition": "matutina",
+   "order": 6,
+   "section": "UNICA",
+   "diario_id": 320383,
+   "page": 39,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE INFRAESTRUCTURA, COMUNICACIONES Y TRANSPORTES",
+   "title": "Aviso a todos los usuarios y permisionarios del servicio de autotransporte federal y transporte privado de carga especializada de objetos indivisibles de gran peso y/ o volumen y grúas industriales que transiten por caminos y puentes de jurisdicción federal, por el que se hace de su conocimiento los horarios de operación que se aplicarán en el período vacacional comprendido de las 00:00 horas del 11 de abril de 2025 a las 23:59 horas del 27 de abril de 2025, de conformidad con el numeral 5.6 de la NOM-040-SCT-2-2012 vigente.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5754321&fecha=08/04/2025"
+  }
+ ]
+}

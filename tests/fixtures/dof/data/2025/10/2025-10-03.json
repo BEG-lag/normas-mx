@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "date": "2025-10-03",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/03-10-2025",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 44,
+   "avisos": 16,
+   "diario_ids": [
+    323346
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/323346"
+   ]
+  },
+  {
+   "edition": "vespertina",
+   "notes": 8,
+   "avisos": 0,
+   "diario_ids": [
+    323363
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/323363"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5769160,
+   "edition": "vespertina",
+   "order": 9,
+   "section": "UNICA",
+   "diario_id": 323363,
+   "page": 236,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+   "title": "Norma Oficial Mexicana de Emergencia NOM-EM-006-ASEA- 2025, Transporte de Gas Licuado de Petróleo.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5769160&fecha=03/10/2025"
+  }
+ ]
+}

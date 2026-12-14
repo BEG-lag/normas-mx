@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "date": "2025-07-16",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/16-07-2025",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 63,
+   "avisos": 34,
+   "diario_ids": [
+    322083
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/322083"
+   ]
+  },
+  {
+   "edition": "vespertina",
+   "notes": 11,
+   "avisos": 0,
+   "diario_ids": [
+    322103
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/322103"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5763084,
+   "edition": "matutina",
+   "order": 9,
+   "section": "UNICA",
+   "diario_id": 322083,
+   "page": 25,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE ENERGIA",
+   "title": "Respuesta a los comentarios recibidos al Proyecto de Norma Oficial Mexicana PROY-NOM-035-ENER-2024, Eficiencia energética en acondicionadores de aire tipo unitario. Límites, métodos de prueba y etiquetado.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5763084&fecha=16/07/2025"
+  }
+ ]
+}

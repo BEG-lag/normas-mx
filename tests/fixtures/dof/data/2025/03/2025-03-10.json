@@ -1,0 +1,49 @@
+{
+ "schema_version": 1,
+ "date": "2025-03-10",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/10-03-2025",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 63,
+   "avisos": 38,
+   "diario_ids": [
+    319862
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/319862"
+   ]
+  },
+  {
+   "edition": "vespertina",
+   "notes": 1,
+   "avisos": 0,
+   "diario_ids": [
+    319882
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/319882"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5751369,
+   "edition": "matutina",
+   "order": 2,
+   "section": "UNICA",
+   "diario_id": 319862,
+   "page": 5,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+   "title": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-019-ASEA-2024, Instalaciones de Procesamiento de Gas Natural (cancela a la NOM-137-SEMARNAT-2013, Contaminación atmosférica.- Complejos procesadores de gas.- Control de emisiones de compuestos de azufre).",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5751369&fecha=10/03/2025"
+  }
+ ]
+}

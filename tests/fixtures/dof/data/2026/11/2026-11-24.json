@@ -1,0 +1,38 @@
+{
+ "schema_version": 1,
+ "date": "2026-11-24",
+ "source": "https://sidof.segob.gob.mx/dof/sidof/notas/24-11-2026",
+ "total_notes": 1,
+ "total_avisos": 0,
+ "editions": [
+  {
+   "edition": "matutina",
+   "notes": 209,
+   "avisos": 185,
+   "diario_ids": [
+    331066
+   ],
+   "pdf_urls": [
+    "https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/331066"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "id": 5804799,
+   "edition": "matutina",
+   "order": 23,
+   "section": "UNICA",
+   "diario_id": 331066,
+   "page": 48,
+   "branch": "PODER EJECUTIVO",
+   "branch_code": "PE",
+   "agency": "SECRETARIA DEL TRABAJO Y PREVISION SOCIAL",
+   "title": "NOM-005-STPS-2025, Manejo de sustancias químicas peligrosas, o sus mezclas, en los centros de trabajo-Condiciones y procedimientos de seguridad y salud.",
+   "aviso": false,
+   "has_doc": true,
+   "has_pdf": true,
+   "url": "https://dof.gob.mx/nota_detalle.php?codigo=5804799&fecha=24/11/2026"
+  }
+ ]
+}
