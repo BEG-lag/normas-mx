@@ -7,7 +7,10 @@
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   var EN = {
-    "nav.catalog": "Catalog", "nav.energy": "Energy", "nav.rules": "Rules", "nav.data": "Data",
+    "nav.catalog": "Catalog", "nav.energy": "Energy", "nav.alerts": "Alerts", "nav.rules": "Rules", "nav.data": "Data",
+    "filter.open": "Open public consultation", "filter.date": "In force on",
+    "alerts.heading": "Alerts",
+    "alerts.lede": "One feed per sector with every draft (and its comment deadline), publication, entry into force and cancellation of the last year. Open it in your feed reader, or turn it into email with a feed-to-email service. You can also watch the repository on GitHub.",
     "hero.kicker": "Open catalog · rebuilt daily",
     "hero.title": "Mexico's official standards (NOM), <em>with their history.</em>",
     "hero.lede": "Every <strong>Norma Oficial Mexicana</strong> that appears in the <strong>Diario Oficial de la Federación</strong>: draft, response to comments, final publication, entry into force, amendments, corrections, extensions and cancellation, each step with its date and a link to the official gazette.",
@@ -17,7 +20,7 @@
     "search.placeholder": "NOM-035-ENER, natural gas, labeling…",
     "filter.agency": "Agency", "filter.sector": "Sector", "filter.status": "Status", "filter.all": "All", "filter.reset": "Clear",
     "filter.activity": "Activity", "filter.allNorms": "All", "filter.dof": "In the DOF since 2025",
-    "search.hint": "Accents and case are ignored. The <b>Draft</b> filter also includes standards in force with a pending draft amendment.",
+    "search.hint": "Accents and case are ignored. The <b>Draft</b> filter also includes standards in force with a pending draft amendment. With <b>In force on</b> you see which edition applied on that date.",
     "status.loading": "Loading the catalog…", "results.more": "Show more",
     "energy.heading": "Energy",
     "energy.lede": "Standards from <b>SENER</b>, <b>ASEA</b>, <b>CNSNS</b> and <b>CRE</b>, plus those of other agencies on gas, oil products, electricity and radioactive materials. For the rest of the sector's regulation (agreements, permits and prices), see <a href=\"https://beg-lag.github.io/radar-energia/\">radar-energia</a>.",
@@ -62,6 +65,8 @@
       history: function (n) { return "Historial: " + n + (n === 1 ? " paso" : " pasos"); },
       dof: "DOF", se: "Ficha en el Catálogo SE", seSearch: "Buscar en el Catálogo SE", radar: "radar-energia", copy: "Copiar liga", copied: "Copiada",
       via: "vía Catálogo SE", discrepancy: "discrepancia con el Catálogo", seState: "Catálogo SE", consulted: "consultado",
+      comments: "comentarios hasta", ruled: function (d, c, a, b) { return "El " + d + " regía " + c + " (desde el " + a + (b ? ", hasta el " + b : "") + ")."; },
+      noEnd: " Dejó de regir en fecha desconocida [BRECHA DE DATO].", all: "Todas las normas", copyUrl: "Copiar",
       derived: "calculado", project: "proyecto en curso", emergency: "emergencia", gap: "[BRECHA DE DATO]",
       untitled: "Título no disponible en el sumario del DOF. [BRECHA DE DATO]",
       published: "Publicada", inForce: "En vigor", entersForce: "Entra en vigor", expires: "Vence",
@@ -77,6 +82,8 @@
       history: function (n) { return "History: " + n + (n === 1 ? " step" : " steps"); },
       dof: "DOF", se: "SE catalog record", seSearch: "Search the SE catalog", radar: "radar-energia", copy: "Copy link", copied: "Copied",
       via: "via SE catalog", discrepancy: "differs from the SE catalog", seState: "SE catalog", consulted: "consulted",
+      comments: "comments until", ruled: function (d, c, a, b) { return "On " + d + ", " + c + " applied (from " + a + (b ? " until " + b : "") + ")."; },
+      noEnd: " It stopped applying on an unknown date [BRECHA DE DATO].", all: "All standards", copyUrl: "Copy",
       derived: "computed", project: "draft in progress", emergency: "emergency", gap: "[BRECHA DE DATO]",
       untitled: "Title not available in the DOF table of contents. [BRECHA DE DATO]",
       published: "Published", inForce: "In force", entersForce: "Enters into force", expires: "Expires",
@@ -88,7 +95,7 @@
   };
 
   var $ = function (id) { return document.getElementById(id); };
-  var q = $("q"), dep = $("dep"), sec = $("sec"), est = $("est"), act = $("act"), form = $("filtros");
+  var q = $("q"), dep = $("dep"), sec = $("sec"), est = $("est"), act = $("act"), rige = $("rige"), form = $("filtros");
   var results = $("results"), count = $("count"), more = $("more"), share = $("share");
   var lang = "es", data = null, shown = PAGE, matches = [];
 
@@ -153,7 +160,7 @@
       if (!(k in ES)) { ES[k] = el.getAttribute("placeholder"); }
       el.setAttribute("placeholder", lang === "en" && EN[k] ? EN[k] : ES[k]);
     });
-    if (data) { fillSelects(); render(); energy(); }
+    if (data) { fillSelects(); render(); energy(); feeds(); }
   }
 
   /* -------------------------------------------------------------- filters */
@@ -198,6 +205,8 @@
     matches = data.normas.filter(function (n) {
       if (dep.value && n.dependencia !== dep.value) { return false; }
       if (act.value === "dof" && n.fuentes.indexOf("dof_diario") === -1) { return false; }
+      if (act.value === "consulta" && !(n.consulta && n.consulta.abierta)) { return false; }
+      if (rige.value && !regia(n, rige.value)) { return false; }
       if (sec.value && n.sectores.indexOf(sec.value) === -1) { return false; }
       if (est.value) {
         var ok = n.estatus === est.value || (est.value === "en_proyecto" && n.proyecto_en_curso);
@@ -209,9 +218,18 @@
     return ws;
   }
 
+  // La edición que regía en una fecha (AAAA-MM-DD): desde <= fecha < hasta.
+  function regia(n, d) {
+    for (var i = n.vigencias.length - 1; i >= 0; i--) {
+      var v = n.vigencias[i];
+      if (v.desde <= d && (!v.hasta || d < v.hasta)) { return v; }
+    }
+    return null;
+  }
+
   function syncUrl() {
     var params = new URLSearchParams(window.location.search);
-    [["q", q.value.trim()], ["dep", dep.value], ["sec", sec.value], ["est", est.value], ["act", act.value]].forEach(function (p) {
+    [["q", q.value.trim()], ["dep", dep.value], ["sec", sec.value], ["est", est.value], ["act", act.value], ["rige", rige.value]].forEach(function (p) {
       if (p[1]) { params.set(p[0], p[1]); } else { params.delete(p[0]); }
     });
     var s = params.toString();
@@ -257,6 +275,7 @@
     chips.unshift("<button type=\"button\" class=\"chip\" data-dep=\"" + esc(n.dependencia) + "\">" + esc(n.dependencia) + "</button>");
     if (n.proyecto_en_curso && n.estatus !== "en_proyecto") { chips.push("<span class=\"chip info\">" + t.project + "</span>"); }
     if (n.emergencia) { chips.push("<span class=\"chip info\">" + t.emergency + "</span>"); }
+    if (n.consulta && n.consulta.abierta) { chips.push("<span class=\"chip open\">" + t.comments + " " + fecha(n.consulta.hasta) + "</span>"); }
     if (n.discrepancia) { chips.push("<span class=\"chip warn\">" + t.discrepancy + "</span>"); }
     if (n.brecha_de_dato) { chips.push("<span class=\"chip warn\" title=\"" + esc(n.brecha_motivo) + "\">" + t.gap + "</span>"); }
     var links = "<a href=\"" + esc(n.catalogo_se_url) + "\" rel=\"noopener\">" + (n.catalogo_se ? t.se : t.seSearch) + "</a>";
@@ -269,11 +288,30 @@
       (n.titulo ? "<h3>" + mark(n.titulo, ws) + "</h3>" : "<h3 class=\"sin\">" + t.untitled + "</h3>") +
       "<p class=\"detalle\">" + (fechas.length ? esc(fechas.join(" · ")) + ". " : "") + (conFechas ? "" : esc(n.estatus_detalle)) + "</p>" +
       (n.catalogo_se ? "<p class=\"detalle\">" + t.seState + ": " + esc(n.catalogo_se.estado || "") + (n.catalogo_se.producto ? " · " + esc(n.catalogo_se.producto) : "") + " (" + t.consulted + " " + fecha(n.catalogo_se.consultado) + ")</p>" : "") +
+      rigeLinea(n) +
       "<div class=\"chips\">" + chips.join("") + "</div>" +
       "<details class=\"hist\"><summary>" + t.history(n.eventos.length) + "</summary><ol class=\"timeline\">" +
       n.eventos.map(evento).join("") + "</ol>" +
       (n.brecha_motivo ? "<p class=\"nota-det\">" + esc(n.brecha_motivo) + "</p>" : "") + "</details>" +
       "<div class=\"links\">" + links + "</div></li>";
+  }
+
+  function rigeLinea(n) {
+    if (!rige.value) { return ""; }
+    var v = regia(n, rige.value);
+    if (!v) { return ""; }
+    var t = L[lang];
+    return "<p class=\"rige\">" + esc(t.ruled(fecha(rige.value), v.clave, fecha(v.desde), v.hasta ? fecha(v.hasta) : "")) +
+      (v.fin_sin_fecha ? esc(t.noEnd) : "") + "</p>";
+  }
+
+  function feeds() {
+    var t = L[lang];
+    var base = window.location.origin + window.location.pathname.replace(/[^/]*$/, "") + "feeds/";
+    var lista = [["todas", t.all]].concat(Object.keys(data.etiquetas.sectores).map(function (k) { return [k, sectorLabel(k)]; }));
+    $("feeds").innerHTML = lista.map(function (p) {
+      return "<li><a href=\"feeds/" + p[0] + ".xml\">" + esc(p[1]) + "</a><button type=\"button\" class=\"chip\" data-feed=\"" + base + p[0] + ".xml\">" + t.copyUrl + "</button></li>";
+    }).join("");
   }
 
   function render() {
@@ -326,7 +364,7 @@
   }
 
   function go(serie) {
-    q.value = ""; dep.value = ""; sec.value = ""; est.value = ""; act.value = "";
+    q.value = ""; dep.value = ""; sec.value = ""; est.value = ""; act.value = ""; rige.value = "";
     shown = data.normas.length;
     render();
     var el = document.getElementById(serie);
@@ -344,28 +382,30 @@
 
   var timer = null;
   q.addEventListener("input", function () { window.clearTimeout(timer); timer = window.setTimeout(function () { shown = PAGE; render(); }, 120); });
-  [dep, sec, est, act].forEach(function (el) { el.addEventListener("change", function () { shown = PAGE; render(); }); });
+  [dep, sec, est, act, rige].forEach(function (el) { el.addEventListener("change", function () { shown = PAGE; render(); }); });
   form.addEventListener("submit", function (ev) { ev.preventDefault(); });
   form.addEventListener("reset", function () { window.setTimeout(function () { shown = PAGE; render(); }, 0); });
   more.addEventListener("click", function () { shown += PAGE; render(); });
   $("lang").addEventListener("click", function () { lang = lang === "en" ? "es" : "en"; store("normas-lang", lang); applyLang(); });
   $("ver-energia").addEventListener("click", function () {
-    q.value = ""; dep.value = ""; est.value = ""; act.value = ""; sec.value = "energia"; shown = PAGE; render();
+    q.value = ""; dep.value = ""; est.value = ""; act.value = ""; rige.value = ""; sec.value = "energia"; shown = PAGE; render();
     $("catalogo").scrollIntoView();
   });
 
   document.addEventListener("click", function (ev) {
-    var el = ev.target.closest && ev.target.closest("[data-sec],[data-dep],[data-copy],[data-energy],[data-go]");
+    var el = ev.target.closest && ev.target.closest("[data-sec],[data-dep],[data-copy],[data-energy],[data-go],[data-feed]");
     if (!el || !data) { return; }
     if (el.hasAttribute("data-go")) { ev.preventDefault(); go(el.getAttribute("data-go")); return; }
     if (el.hasAttribute("data-energy")) {
-      q.value = ""; dep.value = ""; act.value = ""; sec.value = "energia"; est.value = el.getAttribute("data-energy"); shown = PAGE; render();
+      q.value = ""; dep.value = ""; act.value = ""; rige.value = ""; sec.value = "energia"; est.value = el.getAttribute("data-energy"); shown = PAGE; render();
       $("catalogo").scrollIntoView();
       return;
     }
-    if (el.hasAttribute("data-copy")) {
-      var url = window.location.origin + window.location.pathname + "#" + el.getAttribute("data-copy");
-      var done = function () { el.textContent = L[lang].copied; window.setTimeout(function () { el.textContent = L[lang].copy; }, 1500); };
+    if (el.hasAttribute("data-copy") || el.hasAttribute("data-feed")) {
+      var feed = el.getAttribute("data-feed");
+      var url = feed || window.location.origin + window.location.pathname + "#" + el.getAttribute("data-copy");
+      var original = el.textContent;
+      var done = function () { el.textContent = L[lang].copied; window.setTimeout(function () { el.textContent = original; }, 1500); };
       if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done, function () { window.prompt("URL", url); }); } else { window.prompt("URL", url); }
       return;
     }
@@ -399,8 +439,10 @@
       sec.value = params.get("sec") || "";
       est.value = params.get("est") || "";
       act.value = params.get("act") || "";
+      rige.value = params.get("rige") || "";
       tiles();
       energy();
+      feeds();
       var hash = decodeURIComponent(window.location.hash.slice(1));
       if (hash && data.normas.some(function (n) { return n.serie === hash; })) { go(hash); } else { render(); }
     })

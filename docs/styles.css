@@ -107,13 +107,13 @@ h2::before { content: ""; width: 18px; height: 1px; background: var(--lime); }
 }
 .search-row input::placeholder { color: #626a7a; }
 .search-row input:focus { border-color: var(--lime); outline: none; box-shadow: 0 0 0 3px rgba(207, 255, 69, 0.15); }
-.filters { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr auto; gap: 10px; margin-top: 12px; align-items: end; }
+.filters { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr auto; gap: 10px; margin-top: 12px; align-items: end; }
 .filters label { display: grid; gap: 4px; font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; min-width: 0; }
-.filters select {
+.filters select, .filters input {
   font: inherit; font-size: 13px; color: var(--paper); background: var(--ink);
   border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; width: 100%; min-width: 0;
 }
-.filters select:focus { border-color: var(--lime); outline: none; }
+.filters select:focus, .filters input:focus { border-color: var(--lime); outline: none; }
 .btn {
   display: inline-block; font: inherit; font-size: 13px; color: var(--ink); background: var(--lime); border: 0;
   border-radius: 8px; padding: 10px 14px; cursor: pointer; font-weight: 700; text-align: center;
@@ -178,6 +178,14 @@ details.hist[open] summary::before { content: "- "; }
 .empty { color: var(--muted); font-family: var(--sans); padding: 24px; text-align: center; border: 1px dashed var(--line); border-radius: 12px; list-style: none; }
 mark { background: rgba(207, 255, 69, 0.18); color: var(--lime); padding: 0 2px; border-radius: 3px; }
 
+/* Alerts */
+.feeds { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.feeds li { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: var(--ink); border: 1px solid var(--ink-3); border-radius: 10px; padding: 8px 12px; min-width: 0; font-size: 13px; }
+.feeds li a { overflow-wrap: anywhere; }
+.feeds li span { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.chip.open { color: var(--lime); border-color: rgba(207, 255, 69, 0.4); cursor: default; }
+.rige { font-family: var(--sans); font-size: 13px; color: var(--cyan); margin: 8px 0 0; }
+
 /* Energy view */
 .energy-head { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: start; }
 .energy-lede { margin: 0; font-family: var(--sans); color: var(--muted); max-width: 70ch; }
@@ -224,6 +232,7 @@ footer .sig { font-family: var(--serif); font-style: italic; font-size: 20px; co
   .filters .dep { grid-column: 1 / -1; }
   .rules { grid-template-columns: 1fr 1fr; }
   .data-grid, .energy-cols { grid-template-columns: 1fr; }
+  .feeds { grid-template-columns: 1fr 1fr; }
   .energy-head { grid-template-columns: 1fr; }
   .energy-actions { flex-direction: row; flex-wrap: wrap; }
 }
@@ -239,6 +248,7 @@ footer .sig { font-family: var(--serif); font-style: italic; font-size: 20px; co
 }
 @media (max-width: 400px) {
   .filters { grid-template-columns: 1fr; }
+  .feeds { grid-template-columns: 1fr; }
   .energy-actions .btn { width: 100%; }
   .search-row input { font-size: 16px; padding: 12px 14px; }
   .tile { padding: 12px 14px; }

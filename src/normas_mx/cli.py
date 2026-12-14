@@ -14,8 +14,12 @@ from typing import Any
 from .catalogo import construye, hoy_mx, lee_dof
 from .catalogo_se import descarga, normaliza
 from .clasifica import PUBLICACIONES, tipo
+from .consulta import busca_plazo
+from .feeds import escribe_feeds
 from .sidof import Sidof, SidofError
 from .vigor import busca_vigor, texto_de_html
+
+INICIOS = {"proyecto", "proyecto_modificacion", "proyecto_cancelacion"}
 
 RAIZ = Path(__file__).resolve().parents[2]
 
@@ -35,46 +39,66 @@ def lee_vigor(ruta: Path) -> dict[str, Any]:
     return {}
 
 
-def actualiza_vigor(
+def _vigor_de(texto: str, fecha: date) -> dict[str, Any]:
+    resultado = busca_vigor(texto, fecha) if len(texto) > 400 else None
+    if resultado is None:
+        regla = "sin texto" if len(texto) <= 400 else "sin frase"
+        return {"fecha": None, "regla": regla, "frase": None, "estimada": False}
+    return {
+        "fecha": resultado.fecha.isoformat() if resultado.fecha else None,
+        "regla": resultado.regla,
+        "frase": resultado.frase[:400],
+        "estimada": resultado.estimada,
+    }
+
+
+def _plazo_de(texto: str, fecha: date) -> dict[str, Any]:
+    plazo = busca_plazo(texto, fecha) if len(texto) > 400 else None
+    if plazo is None:
+        regla = "sin texto" if len(texto) <= 400 else "sin frase"
+        return {"hasta": None, "dias": None, "regla": regla, "frase": None, "estimada": False}
+    return {
+        "hasta": plazo.hasta.isoformat(),
+        "dias": plazo.dias,
+        "regla": plazo.regla,
+        "frase": plazo.frase,
+        "estimada": plazo.estimada,
+    }
+
+
+def actualiza_textos(
     notas: list[tuple[date, dict[str, Any]]],
-    cache: dict[str, Any],
+    vigor: dict[str, Any],
+    consulta: dict[str, Any],
     *,
     sidof: Sidof | None,
     limite: int,
 ) -> int:
-    """Lee el texto de cada publicación definitiva, de emergencia o modificación aún no leída."""
-    pendientes = [
-        (fecha, nota)
-        for fecha, nota in notas
-        if str(nota["id"]) not in cache
-        and tipo(nota["title"]) in PUBLICACIONES | {"modificacion"}
-        and ("NOM" in nota["title"].upper())
-    ]
+    """Lee una sola vez el texto de cada nota que hace falta.
+
+    De las publicaciones definitivas, de emergencia y modificaciones se toma la entrada en vigor
+    (``data/vigor.json``); de los proyectos, el plazo de consulta pública (``data/consulta.json``).
+    """
+    pendientes = []
+    for fecha, nota in notas:
+        if "NOM" not in nota["title"].upper():
+            continue
+        t = tipo(nota["title"])
+        if t in PUBLICACIONES | {"modificacion"} and str(nota["id"]) not in vigor:
+            pendientes.append((fecha, nota, vigor, _vigor_de))
+        elif t in INICIOS and str(nota["id"]) not in consulta:
+            pendientes.append((fecha, nota, consulta, _plazo_de))
     if not pendientes or sidof is None:
         return 0
     leidas = 0
-    for fecha, nota in pendientes[:limite]:
+    for fecha, nota, cache, lector in pendientes[:limite]:
         try:
             texto = texto_de_html(sidof.contenido(nota["id"]))
         except SidofError as exc:
             print(f"  aviso: no se pudo leer la nota {nota['id']}: {exc}", file=sys.stderr)
             continue
         leidas += 1
-        resultado = busca_vigor(texto, fecha) if len(texto) > 400 else None
-        if resultado is None:
-            cache[str(nota["id"])] = {
-                "fecha": None,
-                "regla": "sin texto" if len(texto) <= 400 else "sin frase",
-                "frase": None,
-                "estimada": False,
-            }
-        else:
-            cache[str(nota["id"])] = {
-                "fecha": resultado.fecha.isoformat() if resultado.fecha else None,
-                "regla": resultado.regla,
-                "frase": resultado.frase[:400],
-                "estimada": resultado.estimada,
-            }
+        cache[str(nota["id"])] = lector(texto, fecha)
         print(f"  {fecha} {nota['id']}: {cache[str(nota['id'])]['regla']}")
     return leidas
 
@@ -112,6 +136,7 @@ def escribe(catalogo: dict[str, Any], raiz: Path) -> None:
     meta = {k: catalogo[k] for k in ("schema_version", "estatus_al", "fuente", "totales")}
     _json(datos / "meta.json", meta)
     _json(raiz / "docs" / "data" / "normas.json", catalogo, compacto=True)
+    escribe_feeds(catalogo, raiz / "docs" / "feeds")
 
 
 def build(args: argparse.Namespace) -> int:
@@ -122,16 +147,19 @@ def build(args: argparse.Namespace) -> int:
         return 2
     notas, meta = lee_dof(dof)
     ruta_vigor = raiz / "data" / "vigor.json"
+    ruta_consulta = raiz / "data" / "consulta.json"
     cache = lee_vigor(ruta_vigor)
+    plazos = lee_vigor(ruta_consulta)
     if args.fetch:
         with Sidof(delay=args.delay) as sidof:
-            leidas = actualiza_vigor(notas, cache, sidof=sidof, limite=args.limit)
+            leidas = actualiza_textos(notas, cache, plazos, sidof=sidof, limite=args.limit)
         print(f"Textos leídos en SIDOF: {leidas}")
         _json(ruta_vigor, dict(sorted(cache.items())))
+        _json(ruta_consulta, dict(sorted(plazos.items())))
     hoy = date.fromisoformat(args.today) if args.today else hoy_mx()
     ruta_se = raiz / "data" / "catalogo_se.json"
     se = json.loads(ruta_se.read_text(encoding="utf-8")) if ruta_se.exists() else None
-    catalogo = construye(notas, meta, cache, hoy, se)
+    catalogo = construye(notas, meta, cache, hoy, se, plazos)
     escribe(catalogo, raiz)
     t = catalogo["totales"]
     print(

@@ -48,6 +48,7 @@
       <nav class="nav" aria-label="Secciones">
         <a href="#catalogo" data-i18n="nav.catalog">Catálogo</a>
         <a href="#energia" data-i18n="nav.energy">Energía</a>
+        <a href="#alertas" data-i18n="nav.alerts">Alertas</a>
         <a href="#reglas" data-i18n="nav.rules">Reglas</a>
         <a href="#datos" data-i18n="nav.data">Datos</a>
         <a href="https://github.com/BEG-lag/normas-mx">GitHub</a>
@@ -92,11 +93,13 @@
               <select id="act" name="act">
                 <option value="" data-i18n="filter.allNorms">Todas</option>
                 <option value="dof" data-i18n="filter.dof">En el DOF desde 2025</option>
+                <option value="consulta" data-i18n="filter.open">Consulta pública abierta</option>
               </select>
             </label>
+            <label><span data-i18n="filter.date">Vigente el</span><input id="rige" name="rige" type="date" min="1990-01-01"></label>
             <button class="btn ghost reset" type="reset" data-i18n="filter.reset">Limpiar</button>
           </div>
-          <p class="hint" data-i18n-html="search.hint">Sin acentos ni mayúsculas: <code>energia</code> encuentra <code>Energía</code>. El filtro <b>En proyecto</b> incluye las normas vigentes con un proyecto de cambio en trámite.</p>
+          <p class="hint" data-i18n-html="search.hint">Sin acentos ni mayúsculas: <code>energia</code> encuentra <code>Energía</code>. El filtro <b>En proyecto</b> incluye las normas vigentes con un proyecto de cambio en trámite. Con <b>Vigente el</b> ves qué edición regía en esa fecha.</p>
         </form>
         <div class="status"><span id="count" aria-live="polite" class="loading" data-i18n="status.loading">Cargando el catálogo…</span><span id="share"></span></div>
         <ol class="results" id="results"></ol>
@@ -126,6 +129,16 @@
               <ol class="mini" id="energy-drafts"></ol>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="alertas">
+      <div class="wrap">
+        <h2 data-i18n="alerts.heading">Alertas</h2>
+        <div class="panel alerts">
+          <p class="energy-lede" data-i18n-html="alerts.lede">Un feed por sector con cada proyecto (y su plazo de comentarios), publicación, entrada en vigor y cancelación del último año. Ábrelo en tu lector de feeds, o conviértelo en correo con un servicio de feed a correo. También puedes seguir el repositorio en GitHub (<i>Watch</i>).</p>
+          <ul class="feeds" id="feeds"></ul>
         </div>
       </div>
     </section>

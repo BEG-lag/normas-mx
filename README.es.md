@@ -50,6 +50,7 @@ Carga del 14 de diciembre de 2026: el sumario del DOF del 1 de enero de 2025 al 
 | Historial más antiguo | 14-10-1993 |
 | Con un proyecto de cambio en trámite | 60 |
 | Energía (SENER, ASEA, CNSNS, CRE y materia energética de otras dependencias) | **183** (128 vigentes, 5 por entrar en vigor, 16 en proyecto, 34 canceladas) |
+| Consultas públicas abiertas | 10 (con su último día para comentar) |
 
 Los distintivos de arriba leen `data/meta.json`, así que se actualizan solos.
 
@@ -112,6 +113,27 @@ guarda en [`data/vigor.json`](data/vigor.json) con la frase citada tal cual. Reg
 con SAG) porque las dependencias cambiaron de nombre sin cambiar la numeración; la clave original se
 conserva en cada evento. Las normas de emergencia (`NOM-EM-`) son series aparte.
 
+## Vigencia por fecha, consultas y alertas
+
+- **Qué regía en una fecha.** Cada norma trae `vigencias`: el periodo en que rigió cada edición
+  publicada, desde su entrada en vigor hasta el primer día en que ya no rige (efecto de su
+  cancelación, entrada en vigor de la edición que la sustituye o vencimiento si es de emergencia).
+  Una edición rige en la fecha F si `desde <= F < hasta`; `hasta: null` es que sigue en vigor. En el
+  sitio, el filtro **Vigente el** muestra qué edición regía ese día. Ejemplo: el 1 de enero de 2020
+  regía NOM-008-TUR-2002; desde el 8 de julio de 2026 rige NOM-008-TUR-2022.
+- **Plazo de consulta pública.** De cada aviso de consulta publicado desde 2025 se lee el plazo
+  ("dentro de los 60 días naturales contados a partir de...") y se calcula el último día para
+  comentar (`comentarios_hasta` en el evento, `consulta` en la norma, caché en
+  [`data/consulta.json`](data/consulta.json)). Si el plazo se cuenta *a partir de la fecha de
+  publicación*, ese día es el primero; si dice *siguientes* o *a partir del día siguiente*, el
+  primero es el día siguiente. Los días inhábiles no se descuentan: **verifica el plazo en el aviso
+  antes de presentar comentarios.** En el sitio, el filtro **Consulta pública abierta**.
+- **Alertas.** Un feed Atom por sector en [`docs/feeds/`](docs/feeds) (`todas.xml`,
+  `energia.xml`, `salud.xml`...) con los proyectos y su plazo, publicaciones, entradas en vigor y
+  cancelaciones del último año. Se abren en cualquier lector de feeds o se convierten en correo con
+  un servicio de feed a correo. Ejemplo:
+  `https://beg-lag.github.io/normas-mx/feeds/energia.xml`.
+
 ## Fuentes
 
 El detalle, con semáforo, está en [`docs/fuentes.md`](docs/fuentes.md). En resumen:
@@ -135,6 +157,8 @@ El detalle, con semáforo, está en [`docs/fuentes.md`](docs/fuentes.md). En res
 | [`data/eventos.csv`](data/eventos.csv) | Una fila por evento del historial |
 | [`data/vigor.json`](data/vigor.json) | La frase de entrada en vigor leída de cada publicación |
 | [`data/catalogo_se.json`](data/catalogo_se.json) | Los hechos de cada ficha de NOM del Catálogo, con su liga y fecha de consulta |
+| [`data/consulta.json`](data/consulta.json) | El plazo de consulta pública leído de cada aviso |
+| [`docs/feeds/`](docs/feeds) | Feeds Atom de alertas, uno por sector |
 | [`data/meta.json`](data/meta.json) | Totales y cobertura |
 
 ```bash
@@ -150,7 +174,7 @@ curl -s https://raw.githubusercontent.com/BEG-lag/normas-mx/main/data/normas.jso
 Cada evento trae `fecha`, `tipo`, `clave`, el título tal cual lo publicó el DOF, la dependencia, la
 liga oficial (`url`), el número de nota de SIDOF y su `fuente`. Cada norma trae además
 `catalogo_se` (estado, fechas, comité y producto según su ficha, con `ficha` y `consultado`),
-`catalogo_se_url` y `discrepancia`. Los eventos de tipo `entrada_en_vigor` son
+`catalogo_se_url`, `discrepancia`, `vigencias` y `consulta`. Los eventos de tipo `entrada_en_vigor` son
 calculados (`"derivado": true`) y su `detalle` cita la frase del transitorio.
 
 **Tipos de evento:** `proyecto`, `proyecto_modificacion`, `proyecto_cancelacion`,
@@ -213,6 +237,8 @@ src/normas_mx/
   vigor.py       frase de entrada en vigor y cálculo de la fecha
   catalogo.py    une por serie, ordena el historial y calcula el estatus
   catalogo_se.py lee las fichas de NOM del Catálogo Mexicano de Normas
+  consulta.py    plazo de consulta pública de cada aviso
+  feeds.py       feeds Atom de alertas por sector
   etiquetas.py   dependencias, sectores y materia energética
   sidof.py       cliente SIDOF: secuencial, reintentos, User-Agent
   cli.py         normas-mx build

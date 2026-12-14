@@ -87,7 +87,8 @@
         "energia",
         "con_actividad_en_dof",
         "con_ficha_se",
-        "discrepancias"
+        "discrepancias",
+        "consultas_abiertas"
       ],
       "properties": {
         "normas": {
@@ -144,6 +145,10 @@
           "minimum": 0
         },
         "discrepancias": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "consultas_abiertas": {
           "type": "integer",
           "minimum": 0
         }
@@ -208,7 +213,9 @@
         "radar_energia",
         "discrepancia",
         "fuentes",
-        "catalogo_se_url"
+        "catalogo_se_url",
+        "vigencias",
+        "consulta"
       ],
       "properties": {
         "serie": {
@@ -488,6 +495,94 @@
           "type": "string",
           "pattern": "^https://platiica\\.economia\\.gob\\.mx/normalizacion/",
           "description": "La ficha de la norma en el Catálogo o, si no tiene, una búsqueda."
+        },
+        "vigencias": {
+          "type": "array",
+          "description": "Periodo en que rigió cada edición publicada. Una edición rige en la fecha F si desde <= F < hasta (hasta null: sigue en vigor).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "clave",
+              "desde",
+              "desde_aproximado",
+              "hasta",
+              "motivo_fin",
+              "fin_sin_fecha"
+            ],
+            "properties": {
+              "clave": {
+                "type": "string",
+                "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(-\\d{1,2})?-[A-Z0-9/]+-\\d{4}$"
+              },
+              "desde": {
+                "type": "string",
+                "format": "date",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "description": "Entrada en vigor; si no se conoce, la fecha de publicación (desde_aproximado)."
+              },
+              "desde_aproximado": {
+                "type": "boolean"
+              },
+              "hasta": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "description": "Primer día en que ya no rige: efecto de su cancelación, entrada en vigor de la edición que la sustituye o vencimiento de una norma de emergencia."
+              },
+              "motivo_fin": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "fin_sin_fecha": {
+                "type": "boolean",
+                "description": "La norma está cancelada pero no se sabe desde cuándo. [BRECHA DE DATO]"
+              }
+            }
+          }
+        },
+        "consulta": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "description": "Consulta pública del proyecto en trámite más reciente.",
+          "required": [
+            "clave",
+            "aviso",
+            "hasta",
+            "abierta",
+            "url"
+          ],
+          "properties": {
+            "clave": {
+              "type": "string",
+              "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(-\\d{1,2})?-[A-Z0-9/]+-\\d{4}$"
+            },
+            "aviso": {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "hasta": {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "Último día para comentar, calculado con el plazo que fija el aviso (ver data/consulta.json)."
+            },
+            "abierta": {
+              "type": "boolean"
+            },
+            "url": {
+              "type": "string"
+            }
+          }
         }
       }
     },
@@ -576,6 +671,12 @@
             "catalogo_se"
           ],
           "description": "dof_diario: nota del sumario archivado; catalogo_se: publicación tomada del historial de la ficha del Catálogo."
+        },
+        "comentarios_hasta": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "En un proyecto: último día de la consulta pública."
         }
       }
     }

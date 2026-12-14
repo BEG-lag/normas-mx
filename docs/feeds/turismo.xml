@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>normas-mx · Turismo</title>
+  <subtitle>Proyectos, publicaciones, entradas en vigor y cancelaciones de Normas Oficiales Mexicanas en el DOF. No oficial; la versión válida es la del DOF.</subtitle>
+  <link rel="self" href="https://beg-lag.github.io/normas-mx/feeds/turismo.xml"/>
+  <link rel="alternate" href="https://beg-lag.github.io/normas-mx/"/>
+  <id>https://beg-lag.github.io/normas-mx/feeds/turismo.xml</id>
+  <updated>2026-07-08T12:00:00-06:00</updated>
+  <author><name>normas-mx (PIVOTEK)</name><uri>https://pivotek.mx</uri></author>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-008-TUR/entrada_en_vigor/2026-07-08/5778064</id>
+    <title>Entrada en vigor: NOM-008-TUR-2022</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-008-TUR"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5778064&amp;fecha=09/01/2026"/>
+    <updated>2026-07-08T12:00:00-06:00</updated>
+    <author><name>Secretaría de Turismo</name></author>
+    <summary>Entró en vigor el 2026-07-08. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana entrará en vigor a los 180 días naturales siguientes de su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-008-TUR/definitiva/2026-01-09/5778064</id>
+    <title>Publicación definitiva: NOM-008-TUR-2022</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-008-TUR"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5778064&amp;fecha=09/01/2026"/>
+    <updated>2026-01-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Turismo</name></author>
+    <summary>Norma Oficial Mexicana NOM-008-TUR-2022, Que establece los elementos a que deben sujetarse los guías de turistas de carácter cultural (cancela la NOM-08-TUR-2002, Que establece los elementos a que deben sujetarse los guías generales y especializados en temas o localidades específicas de carácter cultural, publicada en el Diario Oficial de la Federación el 05 de marzo de 2003).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-008-TUR/cancelacion/2026-01-09/5778064</id>
+    <title>Cancelación: NOM-008-TUR-2002</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-008-TUR"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5778064&amp;fecha=09/01/2026"/>
+    <updated>2026-01-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Turismo</name></author>
+    <summary>Norma Oficial Mexicana NOM-008-TUR-2022, Que establece los elementos a que deben sujetarse los guías de turistas de carácter cultural (cancela la NOM-08-TUR-2002, Que establece los elementos a que deben sujetarse los guías generales y especializados en temas o localidades específicas de carácter cultural, publicada en el Diario Oficial de la Federación el 05 de marzo de 2003).</summary>
+  </entry>
+</feed>

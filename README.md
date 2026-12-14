@@ -51,6 +51,7 @@ and the 826 NOM records of the Catálogo Mexicano de Normas consulted that day.
 | Oldest history | 1993-10-14 |
 | With a pending draft change | 60 |
 | Energy (SENER, ASEA, CNSNS, CRE and energy topics from other agencies) | **183** (128 in force, 5 not yet in force, 16 drafts, 34 cancelled) |
+| Open public consultations | 10 (with their last day for comments) |
 
 The badges above read `data/meta.json`, so they update themselves.
 
@@ -112,6 +113,26 @@ and stored in [`data/vigor.json`](data/vigor.json) with the phrase quoted verbat
 their standards; each event keeps the original code. Emergency standards (`NOM-EM-`) are separate
 series.
 
+## In force on a date, consultations and alerts
+
+- **What applied on a date.** Each standard has `vigencias`: the period each published edition
+  applied, from its entry into force to the first day it no longer applies (its cancellation, the
+  entry into force of the edition replacing it, or expiry for emergency standards). An edition
+  applies on date D if `desde <= D < hasta`; `hasta: null` means still in force. On the site, the
+  **In force on** filter shows which edition applied that day. Example: on 1 January 2020
+  NOM-008-TUR-2002 applied; since 8 July 2026 NOM-008-TUR-2022 does.
+- **Public consultation deadline.** From each consultation notice published since 2025 the period
+  is read ("within 60 calendar days counted from...") and the last day for comments is computed
+  (`comentarios_hasta` on the event, `consulta` on the standard, cache in
+  [`data/consulta.json`](data/consulta.json)). If counted *from the publication date*, that day is
+  the first; if it says *following* or *from the next day*, the next day is the first. Official
+  holidays are not discounted: **check the deadline in the notice before filing comments.** On the
+  site, the **Open public consultation** filter.
+- **Alerts.** One Atom feed per sector in [`docs/feeds/`](docs/feeds) (`todas.xml`,
+  `energia.xml`, `salud.xml`...) with drafts and their deadline, publications, entries into force
+  and cancellations of the last year. Open them in any feed reader or turn them into email with a
+  feed-to-email service. Example: `https://beg-lag.github.io/normas-mx/feeds/energia.xml`.
+
 ## Sources
 
 Details, with a traffic light, in [`docs/fuentes.md`](docs/fuentes.md). In short:
@@ -136,6 +157,8 @@ Details, with a traffic light, in [`docs/fuentes.md`](docs/fuentes.md). In short
 | [`data/eventos.csv`](data/eventos.csv) | One row per history event |
 | [`data/vigor.json`](data/vigor.json) | The entry-into-force phrase read from each publication |
 | [`data/catalogo_se.json`](data/catalogo_se.json) | The facts of each NOM record in the SE catalog, with its link and consultation date |
+| [`data/consulta.json`](data/consulta.json) | The public consultation period read from each notice |
+| [`docs/feeds/`](docs/feeds) | Atom alert feeds, one per sector |
 | [`data/meta.json`](data/meta.json) | Totals and coverage |
 
 ```bash
@@ -152,7 +175,7 @@ Field names and labels are in Spanish, as in the DOF. Each event has `fecha` (da
 `clave` (code), the title exactly as the DOF published it, the agency, the official link (`url`) and
 the SIDOF note number and its `fuente` (source). Each standard also has `catalogo_se` (status,
 dates, committee and product per its record, with `ficha` and `consultado`), `catalogo_se_url` and
-`discrepancia`. Events of type `entrada_en_vigor` are computed (`"derivado": true`) and their
+`discrepancia`, `vigencias` and `consulta`. Events of type `entrada_en_vigor` are computed (`"derivado": true`) and their
 `detalle` quotes the transitory phrase.
 
 **Event types:** `proyecto`, `proyecto_modificacion`, `proyecto_cancelacion`,
@@ -215,6 +238,8 @@ src/normas_mx/
   vigor.py       entry-into-force phrase and date computation
   catalogo.py    groups by series, orders the history and computes status
   catalogo_se.py reads the NOM records of the Catálogo Mexicano de Normas
+  consulta.py    public consultation deadline of each notice
+  feeds.py       Atom alert feeds per sector
   etiquetas.py   agencies, sectors and energy topics
   sidof.py       SIDOF client: sequential, retries, User-Agent
   cli.py         normas-mx build

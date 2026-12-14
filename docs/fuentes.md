@@ -22,7 +22,7 @@ cuenta, no se resolvió ningún CAPTCHA y no se usó ninguna API que pida token.
 | Semáforo | Fuente | Emisor | Uso en normas-mx |
 | --- | --- | --- | --- |
 | VERDE | Sumario diario del DOF, ya archivado en [dof-diario](https://github.com/BEG-lag/dof-diario) | Segob (SIDOF) | Desde 2025: cada nota que menciona una NOM |
-| VERDE | Texto de cada nota, API de SIDOF (`/notas/nota/{id}`) | Segob (SIDOF) | Solo publicaciones definitivas, de emergencia y modificaciones: se lee la frase de entrada en vigor |
+| VERDE | Texto de cada nota, API de SIDOF (`/notas/nota/{id}`) | Segob (SIDOF) | Publicaciones definitivas, de emergencia y modificaciones: frase de entrada en vigor; proyectos: plazo de consulta pública |
 | VERDE (con reserva) | Catálogo Mexicano de Normas en PLATIICA (`platiica.economia.gob.mx/normalizacion/`) | Secretaría de Economía | Cada semana: hechos de cada ficha de NOM (estado, fechas, publicaciones con liga al DOF, claves canceladas), con liga y fecha de consulta |
 | ROJO | SINEC (`www.sinec.gob.mx`), sede anterior del Catálogo | Secretaría de Economía | No se usa: el dominio no resuelve (`NXDOMAIN`) |
 
@@ -50,6 +50,10 @@ modificación **una sola vez** y guarda la frase en `data/vigor.json`. La primer
 textos; después solo se leen los nuevos (unos pocos al mes). Una nota (NOM-005-STPS-2025) no trae
 texto en SIDOF sino un archivo descargable; su fecha de entrada en vigor queda como
 [BRECHA DE DATO].
+
+De los proyectos y avisos de consulta pública se lee, también una sola vez, el plazo para comentar
+("dentro de los 60 días naturales contados a partir de...") y se guarda en `data/consulta.json`. La
+primera carga leyó 64 avisos y encontró el plazo en 63; uno no trae texto en SIDOF.
 
 Cálculo comprobado contra la ficha oficial del Catálogo: NOM-035-ENER-2025, publicada el 20 de
 agosto de 2025 con 180 días naturales, entra en vigor el 16 de febrero de 2026 según el Catálogo, la

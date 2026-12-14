@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>normas-mx · Energía</title>
+  <subtitle>Proyectos, publicaciones, entradas en vigor y cancelaciones de Normas Oficiales Mexicanas en el DOF. No oficial; la versión válida es la del DOF.</subtitle>
+  <link rel="self" href="https://beg-lag.github.io/normas-mx/feeds/energia.xml"/>
+  <link rel="alternate" href="https://beg-lag.github.io/normas-mx/"/>
+  <id>https://beg-lag.github.io/normas-mx/feeds/energia.xml</id>
+  <updated>2026-12-09T12:00:00-06:00</updated>
+  <author><name>normas-mx (PIVOTEK)</name><uri>https://pivotek.mx</uri></author>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-267-SE/proyecto/2026-12-09/5807131</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-267-SE-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-267-SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5807131&amp;fecha=09/12/2026"/>
+    <updated>2026-12-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Economía</name></author>
+    <summary>Comentarios hasta el 2027-02-06. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-267-SE-2026, Industria del gas-Reguladores de baja presión para Gas L.P.-Especificaciones y métodos de prueba (cancelará a la NOM-015-SESH-2013).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-264-SE/proyecto/2026-12-09/5807128</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-264-SE-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-264-SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5807128&amp;fecha=09/12/2026"/>
+    <updated>2026-12-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Economía</name></author>
+    <summary>Comentarios hasta el 2027-02-06. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-264-SE-2026, Recipientes para contener Gas L.P., tipo no desmontables-Especificaciones y métodos de prueba (cancela al PROY-NOM-211-SCFI/ASEA-2017 y cancelará a la NOM-009-SESH- 2011).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-211-SE/ASEA/cancelacion/2026-12-09/5807128</id>
+    <title>Cancelación: PROY-NOM-211-SCFI/ASEA-2017</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-211-SE/ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5807128&amp;fecha=09/12/2026"/>
+    <updated>2026-12-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Economía</name></author>
+    <summary>Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-264-SE-2026, Recipientes para contener Gas L.P., tipo no desmontables-Especificaciones y métodos de prueba (cancela al PROY-NOM-211-SCFI/ASEA-2017 y cancelará a la NOM-009-SESH- 2011).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-015-SESH/cancelacion_propuesta/2026-12-09/5807131</id>
+    <title>Cancelación propuesta en un proyecto: NOM-015-SESH-2013</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-015-SESH"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5807131&amp;fecha=09/12/2026"/>
+    <updated>2026-12-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Economía</name></author>
+    <summary>Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-267-SE-2026, Industria del gas-Reguladores de baja presión para Gas L.P.-Especificaciones y métodos de prueba (cancelará a la NOM-015-SESH-2013).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-009-SESH/cancelacion_propuesta/2026-12-09/5807128</id>
+    <title>Cancelación propuesta en un proyecto: NOM-009-SESH-2011</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-009-SESH"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5807128&amp;fecha=09/12/2026"/>
+    <updated>2026-12-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Economía</name></author>
+    <summary>Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-264-SE-2026, Recipientes para contener Gas L.P., tipo no desmontables-Especificaciones y métodos de prueba (cancela al PROY-NOM-211-SCFI/ASEA-2017 y cancelará a la NOM-009-SESH- 2011).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-263-SE/proyecto/2026-12-08/5806910</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-263-SE-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-263-SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5806910&amp;fecha=08/12/2026"/>
+    <updated>2026-12-08T12:00:00-06:00</updated>
+    <author><name>Secretaría de Economía</name></author>
+    <summary>Comentarios hasta el 2027-02-05. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-263-SE-2026, Calentadores de agua de uso doméstico o comercial que utilizan como combustible Gas L.P. o Gas Natural-Requisitos de seguridad, especificaciones, métodos de prueba, marcado e información comercial (cancelará a la NOM-200-SCFI-2017).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-200-SE/cancelacion_propuesta/2026-12-08/5806910</id>
+    <title>Cancelación propuesta en un proyecto: NOM-200-SCFI-2017</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-200-SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5806910&amp;fecha=08/12/2026"/>
+    <updated>2026-12-08T12:00:00-06:00</updated>
+    <author><name>Secretaría de Economía</name></author>
+    <summary>Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-263-SE-2026, Calentadores de agua de uso doméstico o comercial que utilizan como combustible Gas L.P. o Gas Natural-Requisitos de seguridad, especificaciones, métodos de prueba, marcado e información comercial (cancelará a la NOM-200-SCFI-2017).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-031-NUCL/definitiva/2026-12-01/5806115</id>
+    <title>Publicación definitiva: NOM-031-NUCL-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-031-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5806115&amp;fecha=01/12/2026"/>
+    <updated>2026-12-01T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Norma Oficial Mexicana NOM-031-NUCL-2026, Requisitos para la capacitación del personal ocupacionalmente expuesto a radiaciones ionizantes.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-001-NUCL/definitiva/2026-11-30/5805844</id>
+    <title>Publicación definitiva: NOM-001-NUCL-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-001-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5805844&amp;fecha=30/11/2026"/>
+    <updated>2026-11-30T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Norma Oficial Mexicana NOM-001-NUCL-2026, Factores para el cálculo del Equivalente de Dosis y Equivalente de Dosis Efectivo.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-023-ASEA/definitiva/2026-11-25/5805253</id>
+    <title>Publicación definitiva: NOM-023-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-023-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5805253&amp;fecha=25/11/2026"/>
+    <updated>2026-11-25T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana NOM-023-ASEA-2026, Estaciones de Servicio con fin Específico para Expendio al Público de gasolinas y/o diésel para Vehículos Automotores (cancela a la NOM-005-ASEA-2016, Diseño, construcción, operación y Mantenimiento de Estaciones de Servicio para almacenamiento y expendio de diésel y gasolinas).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-005-ASEA/cancelacion/2026-11-25/5805253</id>
+    <title>Cancelación: NOM-005-ASEA-2016</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-005-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5805253&amp;fecha=25/11/2026"/>
+    <updated>2026-11-25T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana NOM-023-ASEA-2026, Estaciones de Servicio con fin Específico para Expendio al Público de gasolinas y/o diésel para Vehículos Automotores (cancela a la NOM-005-ASEA-2016, Diseño, construcción, operación y Mantenimiento de Estaciones de Servicio para almacenamiento y expendio de diésel y gasolinas).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-022-ASEA/entrada_en_vigor/2026-11-02/5786625</id>
+    <title>Entrada en vigor: NOM-022-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-022-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5786625&amp;fecha=06/05/2026"/>
+    <updated>2026-11-02T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Entró en vigor el 2026-11-02. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y T"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-021-ASEA/entrada_en_vigor/2026-10-31/5786566</id>
+    <title>Entrada en vigor: NOM-021-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-021-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5786566&amp;fecha=04/05/2026"/>
+    <updated>2026-10-31T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Entró en vigor el 2026-10-31. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial, entrará en vigor a los ciento ochenta días naturales posteriores a su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-EM-009-ASEA/entrada_en_vigor/2026-10-06/5800282</id>
+    <title>Entrada en vigor: NOM-EM-009-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-EM-009-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5800282&amp;fecha=05/10/2026"/>
+    <updated>2026-10-06T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Entró en vigor el 2026-10-06. Regla: fecha expresa. Texto: "La presente Norma Oficial Mexicana de Emergencia NOM-EM-009-ASEA-2026, Distribución de Gas Licuado de Petróleo por medio de Auto-tanque y Vehículo de Reparto tendrá una vigencia de seis meses y entra en vigor a partir del 6 de octubre del 2026"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-EM-008-ASEA/entrada_en_vigor/2026-10-06/5800169</id>
+    <title>Entrada en vigor: NOM-EM-008-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-EM-008-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5800169&amp;fecha=02/10/2026"/>
+    <updated>2026-10-06T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Entró en vigor el 2026-10-06. Regla: fecha expresa. Texto: "La presente Norma Oficial Mexicana de Emergencia NOM-EM-008-ASEA-2026, Transporte de Gas Licuado de Petróleo por medio de Auto-tanque y Semirremolque tendrá una vigencia de seis meses y entra en vigor a partir del 6 de octubre del 2026"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-EM-009-ASEA/emergencia/2026-10-05/5800282</id>
+    <title>Norma de emergencia: NOM-EM-009-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-EM-009-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5800282&amp;fecha=05/10/2026"/>
+    <updated>2026-10-05T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana de Emergencia NOM-EM-009-ASEA- 2026, Distribución de Gas Licuado de Petróleo por medio de Auto-tanque y Vehículo de Reparto.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-EM-008-ASEA/emergencia/2026-10-02/5800169</id>
+    <title>Norma de emergencia: NOM-EM-008-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-EM-008-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5800169&amp;fecha=02/10/2026"/>
+    <updated>2026-10-02T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana de Emergencia NOM-EM-008-ASEA- 2026, Transporte de Gas Licuado de Petróleo por medio de Auto-tanque y Semirremolque.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-013-ENER/proyecto/2026-09-14/5798762</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-013-ENER-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-013-ENER"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5798762&amp;fecha=14/09/2026"/>
+    <updated>2026-09-14T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-11-13. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-013-ENER-2026, Eficiencia energética para sistemas de alumbrado en vialidades.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-007-ENER/proyecto/2026-09-14/5798761</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-007-ENER-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-007-ENER"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5798761&amp;fecha=14/09/2026"/>
+    <updated>2026-09-14T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-11-13. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-007-ENER-2026, Eficiencia energética para sistemas de alumbrado en edificios no residenciales.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-018-NUCL/entrada_en_vigor/2026-09-09/5782213</id>
+    <title>Entrada en vigor: NOM-018-NUCL-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-018-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5782213&amp;fecha=13/03/2026"/>
+    <updated>2026-09-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Entró en vigor el 2026-09-09. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana entrará en vigor a los 180 días naturales siguientes al día de su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-030-ASEA/proyecto/2026-09-07/5798063</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-030-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-030-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5798063&amp;fecha=07/09/2026"/>
+    <updated>2026-09-07T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-11-06. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-030-ASEA-2026, Distribución de Gas Licuado de Petróleo por medio de Auto- tanque y Vehículo de Reparto.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-022-ENER/SE/definitiva/2026-07-23/5794525</id>
+    <title>Publicación definitiva: NOM-022-ENER/SE-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-022-ENER/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5794525&amp;fecha=23/07/2026"/>
+    <updated>2026-07-23T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Norma Oficial Mexicana NOM-022-ENER/SE-2025, Eficiencia energética y requisitos de seguridad al usuario para aparatos de refrigeración comercial autocontenidos. Límites, métodos de prueba y etiquetado.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-042-NUCL/definitiva/2026-07-15/5793641</id>
+    <title>Publicación definitiva: NOM-042-NUCL-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-042-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5793641&amp;fecha=15/07/2026"/>
+    <updated>2026-07-15T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Norma Oficial Mexicana NOM-042-NUCL-2026, Categorización de sustancias fisionables y otros materiales radiactivos y requisitos de seguridad física nuclear para su transporte.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-041-ENER/SE/proyecto/2026-06-23/5791369</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-041-ENER/SE-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-041-ENER/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5791369&amp;fecha=23/06/2026"/>
+    <updated>2026-06-23T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-08-22. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-041-ENER/SE-2025, Eficiencia energética y requisitos de seguridad de ventiladores. Límites, métodos de prueba y etiquetado.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-039-ENER/SE/proyecto/2026-06-23/5791368</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-039-ENER/SE-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-039-ENER/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5791368&amp;fecha=23/06/2026"/>
+    <updated>2026-06-23T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-08-22. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-039-ENER/SE-2025, Rendimiento térmico, ahorro de gas y seguridad de los calentadores de agua solares de baja presión y de los calentadores de agua solares de baja presión con respaldo de un calentador de agua que utiliza como combustible gas L.P. o gas natural. Especificaciones, métodos de prueba y etiquetado.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-041-NUCL/proyecto/2026-05-28/5788841</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-041-NUCL-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-041-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5788841&amp;fecha=28/05/2026"/>
+    <updated>2026-05-28T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-07-27. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-041-NUCL-2025, Límites anuales de incorporación y concentraciones en liberaciones.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-035-NUCL/proyecto/2026-05-28/5788840</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-035-NUCL-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-035-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5788840&amp;fecha=28/05/2026"/>
+    <updated>2026-05-28T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-07-27. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-035-NUCL-2026, Criterios para la dispensa de materiales que contengan o estén contaminados con material radiactivo.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-004-NUCL/proyecto/2026-05-28/5788839</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-004-NUCL-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-004-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5788839&amp;fecha=28/05/2026"/>
+    <updated>2026-05-28T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-07-27. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-004-NUCL-2025, Clasificación de los desechos radiactivos.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-029-ASEA/proyecto/2026-05-20/5787985</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-029-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-029-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5787985&amp;fecha=20/05/2026"/>
+    <updated>2026-05-20T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-07-19. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-029-ASEA-2026, Transporte de Gas Licuado de Petróleo por medio de Auto-tanque y Semirremolque.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-028-ASEA/proyecto/2026-05-20/5787984</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-028-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-028-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5787984&amp;fecha=20/05/2026"/>
+    <updated>2026-05-20T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-07-19. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-028-ASEA-2026, Transporte y/o Distribución de Gas Natural Licuado por medio de Semirremolques-Condiciones de seguridad y Operación de recipientes y equipos a bordo.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-022-ASEA/definitiva/2026-05-06/5786625</id>
+    <title>Publicación definitiva: NOM-022-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-022-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5786625&amp;fecha=06/05/2026"/>
+    <updated>2026-05-06T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-010-ASEA/cancelacion/2026-05-06/5786625</id>
+    <title>Cancelación: NOM-010-ASEA-2016</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-010-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5786625&amp;fecha=06/05/2026"/>
+    <updated>2026-05-06T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-021-ASEA/definitiva/2026-05-04/5786566</id>
+    <title>Publicación definitiva: NOM-021-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-021-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5786566&amp;fecha=04/05/2026"/>
+    <updated>2026-05-04T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-036-ENER/SE/entrada_en_vigor/2026-05-03/5771767</id>
+    <title>Entrada en vigor: NOM-036-ENER/SE-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-036-ENER/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5771767&amp;fecha=04/11/2025"/>
+    <updated>2026-05-03T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Entró en vigor el 2026-05-03. Regla: 180 días naturales. Texto: "Esta Norma Oficial Mexicana entrará en vigor 180 días naturales contados a partir del día natural siguiente a su publicación en el Diario Oficial de la Federación; por lo que, a partir de esa fecha todas las estufas que utilizan leña como combustible comprendidas dentro de su campo de aplicación, deben cumplir con las especificaciones establecidas en la presente"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-027-ASEA/proyecto/2026-04-27/5785997</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-027-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-027-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5785997&amp;fecha=27/04/2026"/>
+    <updated>2026-04-27T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-06-26. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-027-ASEA-2026, Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Licuado (GNL) y/o Gas Natural Comprimido (GNC) generado en la Instalación a partir de GNL para vehículos automotores.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-026-ASEA/proyecto/2026-04-27/5785996</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-026-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-026-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5785996&amp;fecha=27/04/2026"/>
+    <updated>2026-04-27T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-06-26. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-026-ASEA-2026, Sustancias sujetas a reporte de competencia federal del Sector Hidrocarburos para el Registro de Emisiones y Transferencia de Contaminantes - Listado, Umbrales de reporte para el Sector Hidrocarburos y criterios técnicos para incluir y excluir sustancias o modificar sus Umbrales de reporte.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-EM-007-ASEA/prorroga/2026-04-01/5783847</id>
+    <title>Prórroga o ampliación de plazo: NOM-EM-007-ASEA-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-EM-007-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5783847&amp;fecha=01/04/2026"/>
+    <updated>2026-04-01T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Aviso por el cual se prorroga por un plazo de seis meses la vigencia de la Norma Oficial Mexicana de Emergencia NOM-EM-007-ASEA-2025, Distribución de Gas Licuado de Petróleo (cancela a la NOM-007-SESH-2010 Vehículos para el transporte y distribución de Gas L.P.- Condiciones de seguridad, operación y mantenimiento), publicada en el Diario Oficial de la Federación el 3 de octubre de 2025.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-EM-006-ASEA/prorroga/2026-04-01/5783846</id>
+    <title>Prórroga o ampliación de plazo: NOM-EM-006-ASEA-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-EM-006-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5783846&amp;fecha=01/04/2026"/>
+    <updated>2026-04-01T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Aviso por el cual se prorroga por un plazo de seis meses la vigencia de la Norma Oficial Mexicana de Emergencia NOM-EM-006-ASEA-2025, Transporte de Gas Licuado de Petróleo, publicada en el Diario Oficial de la Federación el 3 de octubre de 2025.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-040-ENER/proyecto/2026-03-27/5783449</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-040-ENER-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-040-ENER"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5783449&amp;fecha=27/03/2026"/>
+    <updated>2026-03-27T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-05-26. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-040-ENER-2025, Eficiencia integrada para calentadores de agua eléctricos. Especificaciones, métodos de prueba y etiquetado.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-038-ENER/proyecto/2026-03-27/5783448</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-038-ENER-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-038-ENER"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5783448&amp;fecha=27/03/2026"/>
+    <updated>2026-03-27T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-05-26. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-038-ENER-2025, Eficiencia energética de hornos de microondas. Límites, métodos de prueba y etiquetado.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-037-ENER/proyecto/2026-03-27/5783447</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-037-ENER-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-037-ENER"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5783447&amp;fecha=27/03/2026"/>
+    <updated>2026-03-27T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-05-26. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-037-ENER-2025, Eficiencia energética para lavadoras y lavasecadoras de ropa de uso comercial. Límites, métodos de prueba y etiquetado.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-001-NUCL/proyecto/2026-03-19/5782597</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-001-NUCL-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-001-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5782597&amp;fecha=19/03/2026"/>
+    <updated>2026-03-19T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Comentarios hasta el 2026-05-17. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-001-NUCL-2025, Factores para el cálculo del equivalente de dosis y equivalente de dosis efectivo.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-018-NUCL/definitiva/2026-03-13/5782213</id>
+    <title>Publicación definitiva: NOM-018-NUCL-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-018-NUCL"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5782213&amp;fecha=13/03/2026"/>
+    <updated>2026-03-13T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Norma Oficial Mexicana NOM-018-NUCL-2025, Caracterización de residuos contaminados con material radiactivo, desechos radiactivos y bultos de desechos radiactivos.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-019-ASEA/entrada_en_vigor/2026-03-01/5767064</id>
+    <title>Entrada en vigor: NOM-019-ASEA-2024</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-019-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5767064&amp;fecha=02/09/2025"/>
+    <updated>2026-03-01T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Entró en vigor el 2026-03-01. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana NOM-019-ASEA-2024, Instalaciones de Procesamiento de Gas Natural (cancela a la NOM-137-SEMARNAT-2013, Contaminación atmosférica. - Complejos procesadores de gas. - Control de emisiones de compuestos de azufre), entrará en vigor a los 180 días naturales posteriores a su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-020-ASEA/entrada_en_vigor/2026-02-28/5767026</id>
+    <title>Entrada en vigor: NOM-020-ASEA-2024</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-020-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5767026&amp;fecha=01/09/2025"/>
+    <updated>2026-02-28T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Entró en vigor el 2026-02-28. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana, NOM-020-ASEA-2024, Transporte de Gas Natural por medio de Ductos terrestres (cancela a la NOM-007-ASEA-2016, Transporte de gas natural, etano y gas asociado al carbón mineral por medio de ductos), entrará en vigor a los 180 días naturales posteriores a su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-035-ENER/entrada_en_vigor/2026-02-16/5766188</id>
+    <title>Entrada en vigor: NOM-035-ENER-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-035-ENER"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5766188&amp;fecha=20/08/2025"/>
+    <updated>2026-02-16T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Entró en vigor el 2026-02-16. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana entrará en vigor a los 180 días naturales, contados a partir del día siguiente de su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-016-ENER/entrada_en_vigor/2026-02-15/5765860</id>
+    <title>Entrada en vigor: NOM-016-ENER-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-016-ENER"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5765860&amp;fecha=19/08/2025"/>
+    <updated>2026-02-15T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Entró en vigor el 2026-02-15. Regla: 180 días naturales. Texto: "La presente Norma Oficial Mexicana NOM-016-ENER-2025, entrará en vigor a los 180 días naturales contados a partir del día siguiente de su publicación en el Diario Oficial de la Federación; por lo que, a partir de esa fecha todos los motores eléctricos comprendidos dentro de su campo de aplicación, deben cumplir con las especificaciones establecidas en la presente Norma Oficial Mexicana"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-143-SEMARNAT/cancelacion_propuesta/2025-12-26/5777128</id>
+    <title>Cancelación propuesta en un proyecto: NOM-143-SEMARNAT-2003</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-143-SEMARNAT"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777128&amp;fecha=26/12/2025"/>
+    <updated>2025-12-26T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-024-ASEA-2025, Manejo de agua producida y/o fluido de retorno asociado a la exploración y extracción de hidrocarburos-Especificaciones de seguridad industrial, seguridad operativa y protección al medio ambiente (cancela y sustituye la Norma Oficial Mexicana NOM-143-SEMARNAT-2003, Que establece las especificaciones ambientales para el manejo de agua congénita asociada a hidrocarburos).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-025-ASEA/proyecto/2025-12-26/5777129</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-025-ASEA-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-025-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777129&amp;fecha=26/12/2025"/>
+    <updated>2025-12-26T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-02-24. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-025-ASEA-2025, Distribución de petrolíferos para aeronaves en aeródromos.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-024-ASEA/proyecto/2025-12-26/5777128</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-024-ASEA-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-024-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777128&amp;fecha=26/12/2025"/>
+    <updated>2025-12-26T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-02-24. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-024-ASEA-2025, Manejo de agua producida y/o fluido de retorno asociado a la exploración y extracción de hidrocarburos-Especificaciones de seguridad industrial, seguridad operativa y protección al medio ambiente (cancela y sustituye la Norma Oficial Mexicana NOM-143-SEMARNAT-2003, Que establece las especificaciones ambientales para el manejo de agua congénita asociada a hidrocarburos).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-023-ASEA/proyecto/2025-12-24/5777047</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-023-ASEA-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-023-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777047&amp;fecha=24/12/2025"/>
+    <updated>2025-12-24T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Comentarios hasta el 2026-02-22. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-023-ASEA-2025, Estaciones de servicio con fin específico para expendio al público de gasolinas y/o diésel para vehículos automotores (cancela a la NOM-005-ASEA-2016, Diseño, construcción, operación y mantenimiento de estaciones de servicio para almacenamiento y expendio de diésel y gasolinas).</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-005-ASEA/cancelacion_propuesta/2025-12-24/5777047</id>
+    <title>Cancelación propuesta en un proyecto: NOM-005-ASEA-2016</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-005-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777047&amp;fecha=24/12/2025"/>
+    <updated>2025-12-24T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-023-ASEA-2025, Estaciones de servicio con fin específico para expendio al público de gasolinas y/o diésel para vehículos automotores (cancela a la NOM-005-ASEA-2016, Diseño, construcción, operación y mantenimiento de estaciones de servicio para almacenamiento y expendio de diésel y gasolinas).</summary>
+  </entry>
+</feed>

@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>normas-mx · Salud</title>
+  <subtitle>Proyectos, publicaciones, entradas en vigor y cancelaciones de Normas Oficiales Mexicanas en el DOF. No oficial; la versión válida es la del DOF.</subtitle>
+  <link rel="self" href="https://beg-lag.github.io/normas-mx/feeds/salud.xml"/>
+  <link rel="alternate" href="https://beg-lag.github.io/normas-mx/"/>
+  <id>https://beg-lag.github.io/normas-mx/feeds/salud.xml</id>
+  <updated>2026-12-09T12:00:00-06:00</updated>
+  <author><name>normas-mx (PIVOTEK)</name><uri>https://pivotek.mx</uri></author>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-005-SSA/entrada_en_vigor/2026-12-09/5790446</id>
+    <title>Entrada en vigor: NOM-005-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-005-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5790446&amp;fecha=12/06/2026"/>
+    <updated>2026-12-09T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Entró en vigor el 2026-12-09. Regla: 180 días (se leen naturales). [ESTIMADO] Texto: "Esta Norma Oficial Mexicana entrará en vigor a los 180 días siguientes de su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-018-SSA/proyecto/2026-10-30/5802610</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-018-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-018-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5802610&amp;fecha=30/10/2026"/>
+    <updated>2026-10-30T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-12-28. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-018-SSA-2026, Para la práctica de terapias dialíticas.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-078-SSA1/proyecto_cancelacion/2026-10-21/5801698</id>
+    <title>Proyecto de cancelación: NOM-078-SSA1-1994</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-078-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5801698&amp;fecha=21/10/2026"/>
+    <updated>2026-10-21T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-12-19. Aviso de consulta pública del proyecto de cancelación de la Norma Oficial Mexicana NOM-078-SSA1-1994, Que establece las especificaciones sanitarias de los estándares de calibración utilizados en las mediciones realizadas en los laboratorios de patología clínica, publicada el 1 de julio de 1996.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-077-SSA1/proyecto_cancelacion/2026-10-21/5801697</id>
+    <title>Proyecto de cancelación: NOM-077-SSA1-1994</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-077-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5801697&amp;fecha=21/10/2026"/>
+    <updated>2026-10-21T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-12-19. Aviso de consulta pública del proyecto de cancelación de la Norma Oficial Mexicana NOM-077-SSA1-1994, Que establece las especificaciones sanitarias de los materiales de control (en general) para laboratorios de patología clínica, publicada el 1 de julio de 1996.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-253-SSA1/definitiva/2026-10-12/5800942</id>
+    <title>Publicación definitiva: NOM-253-SSA1-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-253-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5800942&amp;fecha=12/10/2026"/>
+    <updated>2026-10-12T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Norma Oficial Mexicana NOM-253-SSA1-2025, Para la disposición de sangre humana y sus componentes con fines terapéuticos.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-027-SSA/proyecto/2026-10-01/5800053</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-027-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-027-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5800053&amp;fecha=01/10/2026"/>
+    <updated>2026-10-01T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-11-29. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-027-SSA-2026, Para la prevención, control y eliminación de la lepra.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-253-SSA1/respuesta_comentarios/2026-08-17/5796409</id>
+    <title>Respuesta a comentarios: NOM-253-SSA1-2024</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-253-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5796409&amp;fecha=17/08/2026"/>
+    <updated>2026-08-17T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Respuesta a los comentarios recibidos respecto del Proyecto de Norma Oficial Mexicana NOM-253-SSA1-2024, Para la disposición de sangre humana y sus componentes con fines terapéuticos, publicado el 8 de noviembre de 2024.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-005-SSA/definitiva/2026-06-12/5790446</id>
+    <title>Publicación definitiva: NOM-005-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-005-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5790446&amp;fecha=12/06/2026"/>
+    <updated>2026-06-12T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Norma Oficial Mexicana NOM-005-SSA-2026, De los Servicios de Planificación Familiar y Anticoncepción.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-032-SSA/proyecto/2026-06-04/5789474</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-032-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-032-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5789474&amp;fecha=04/06/2026"/>
+    <updated>2026-06-04T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-08-02. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-032-SSA-2026, Para la vigilancia, promoción, prevención, manejo, tratamiento y control de las enfermedades transmitidas por vectores e intoxicación por artrópodos venenosos y serpientes de importancia médica toxicológica.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-016-SSA/proyecto/2026-06-04/5789473</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-016-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-016-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5789473&amp;fecha=04/06/2026"/>
+    <updated>2026-06-04T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-08-02. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-016-SSA-2026, Para la vigilancia, prevención, control, manejo y tratamiento del cólera.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-005-SSA/respuesta_comentarios/2026-05-25/5788390</id>
+    <title>Respuesta a comentarios: PROY-NOM-005-SSA-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-005-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5788390&amp;fecha=25/05/2026"/>
+    <updated>2026-05-25T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Respuestas a los comentarios recibidos respecto del Proyecto de Norma Oficial Mexicana PROY-NOM-005-SSA-2025, De los Servicios de Planificación Familiar y Anticoncepción, publicado el 16 de abril de 2025.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-137-SSA1/definitiva/2026-05-19/5787790</id>
+    <title>Publicación definitiva: NOM-137-SSA1-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-137-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5787790&amp;fecha=19/05/2026"/>
+    <updated>2026-05-19T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Norma Oficial Mexicana NOM-137-SSA1-2025, Etiquetado de dispositivos médicos.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-045-SSA/proyecto/2026-04-20/5785290</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-045-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-045-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5785290&amp;fecha=20/04/2026"/>
+    <updated>2026-04-20T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-06-18. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-045-SSA-2026, Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-137-SSA1/respuesta_comentarios/2026-04-10/5784538</id>
+    <title>Respuesta a comentarios: PROY-NOM-137-SSA1-2024</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-137-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5784538&amp;fecha=10/04/2026"/>
+    <updated>2026-04-10T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Respuesta a los comentarios recibidos respecto del Proyecto de Norma Oficial Mexicana PROY-NOM-137-SSA1-2024, Etiquetado de dispositivos médicos, publicado el 23 de abril de 2024.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-263-SSA1/proyecto/2026-04-08/5784369</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-263-SSA1-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-263-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5784369&amp;fecha=08/04/2026"/>
+    <updated>2026-04-08T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-06-06. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-263-SSA1-2026, Buenas prácticas para el funcionamiento de los bancos de tejido corneal con fines de trasplante.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-249-SSA1/proyecto/2026-01-05/5777850</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-249-SSA1-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-249-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777850&amp;fecha=05/01/2026"/>
+    <updated>2026-01-05T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-03-05. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-249-SSA1-2025, Mezclas estériles: nutricionales y medicamentosas, e instalaciones para su preparación.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-199-SSA1/proyecto/2026-01-05/5777849</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-199-SSA1-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-199-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777849&amp;fecha=05/01/2026"/>
+    <updated>2026-01-05T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-03-05. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-199-SSA1-2025, Salud ambiental. Concentraciones de plomo en sangre que definen las acciones sanitarias para proteger la salud de la población expuesta no ocupacionalmente.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-177-SSA1/proyecto/2026-01-05/5777848</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-177-SSA1-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-177-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777848&amp;fecha=05/01/2026"/>
+    <updated>2026-01-05T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-03-05. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-177-SSA1-2025, Que establece los requisitos para realizar las pruebas de bioequivalencia, biodisponibilidad comparativa, bioexención basada en el Sistema de Clasificación Biofarmacéutica y Estudios de Perfiles de Disolución Comparativos. Requisitos a que deben sujetarse los terceros autorizados que realicen dichas pruebas.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-072-SSA1/proyecto/2026-01-05/5777847</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-072-SSA1-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-072-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777847&amp;fecha=05/01/2026"/>
+    <updated>2026-01-05T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-03-05. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-072-SSA1-2025, Etiquetado de medicamentos y de remedios herbolarios.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-003-SSA1/proyecto/2026-01-05/5777846</id>
+    <title>Proyecto o aviso de consulta pública: PROY-NOM-003-SSA1-2025</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-003-SSA1"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5777846&amp;fecha=05/01/2026"/>
+    <updated>2026-01-05T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Comentarios hasta el 2026-03-05. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-003-SSA1-2025, Salud ambiental. Límite máximo permisible para el contenido de plomo total y requisitos sanitarios que deben satisfacer el etiquetado de pinturas y productos relacionados.</summary>
+  </entry>
+</feed>

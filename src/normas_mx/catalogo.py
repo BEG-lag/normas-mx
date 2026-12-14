@@ -41,6 +41,7 @@ from .etiquetas import SECTORES, dependencia, sectores
 from .vigor import suma_meses
 
 SCHEMA_VERSION = 1
+INICIOS = {"proyecto", "proyecto_modificacion", "proyecto_cancelacion"}
 ESTATUS = {
     "vigente": "Vigente",
     "por_entrar_en_vigor": "Publicada, por entrar en vigor",
@@ -86,6 +87,7 @@ class Evento:
     base: str | None = None  # edición vigente que un proyecto de modificación propone cambiar
     fuente: str = "dof_diario"  # o "catalogo_se"
     vigor: date | None = None  # entrada en vigor según el Catálogo, si el DOF no la dio
+    comentarios_hasta: date | None = None  # último día de la consulta pública de un proyecto
 
     def json(self) -> dict[str, Any]:
         out: dict[str, Any] = {
@@ -105,6 +107,8 @@ class Evento:
             out["por"] = self.por
         if self.efecto:
             out["surte_efectos"] = self.efecto.isoformat()
+        if self.comentarios_hasta:
+            out["comentarios_hasta"] = self.comentarios_hasta.isoformat()
         return out
 
 
@@ -717,8 +721,10 @@ def construye(
     vigor: dict[str, Any],
     hoy: date,
     catalogo: dict[str, Any] | None = None,
+    plazos: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     series = eventos(notas)
+    _aplica_plazos(series, plazos or {})
     grupos = fichas_por_serie(catalogo)
     integra_catalogo(series, grupos, date.fromisoformat(meta_dof["coverage_from"]))
     # Fecha en que surte efectos cada norma que cancela a otra: su entrada en vigor.
@@ -739,6 +745,8 @@ def construye(
         titulo = _titulo(s) or (ficha.get("titulo") if ficha else "") or ""
         secs = sectores(s.autoridad, titulo + " " + " ".join(e.titulo for e in s.eventos))
         brecha, motivo = _brecha(s)
+        rige = vigencias(s, vigor, est)
+        consulta = _consulta(s, est, hoy)
         ediciones: dict[str, dict[str, Any]] = {}
         for e in s.eventos:
             if e.derivado:
@@ -774,6 +782,8 @@ def construye(
             "ediciones": list(ediciones.values()),
             "eventos": [e.json() for e in s.eventos],
             "discrepancia": bool(est.get("discrepancia")),
+            "vigencias": rige,
+            "consulta": consulta,
             "fuentes": sorted({e.fuente for e in reales}),
             "catalogo_se": _ficha_json(ficha, catalogo),
             "catalogo_se_url": ficha["ficha"] if ficha else CATALOGO_SE + quote(s.serie),
@@ -809,10 +819,88 @@ def construye(
             "con_actividad_en_dof": sum(1 for n in normas if "dof_diario" in n["fuentes"]),
             "con_ficha_se": sum(1 for n in normas if n["catalogo_se"]),
             "discrepancias": sum(1 for n in normas if n["discrepancia"]),
+            "consultas_abiertas": sum(
+                1 for n in normas if n["consulta"] and n["consulta"]["abierta"]
+            ),
         },
         "etiquetas": {"estatus": ESTATUS, "tipos": TIPOS, "sectores": SECTORES},
         "normas": normas,
     }
+
+
+def _aplica_plazos(series: dict[str, Serie], plazos: dict[str, Any]) -> None:
+    for s in series.values():
+        for e in s.eventos:
+            dato = plazos.get(str(e.nota)) if e.nota else None
+            if dato and dato.get("hasta") and e.tipo in INICIOS:
+                e.comentarios_hasta = date.fromisoformat(dato["hasta"])
+                e.detalle = f"Comentarios hasta el {dato['hasta']} ({dato['regla']})." + (
+                    " [ESTIMADO]" if dato.get("estimada") else ""
+                )
+
+
+def _consulta(s: Serie, est: dict[str, Any], hoy: date) -> dict[str, Any] | None:
+    """La consulta pública del proyecto en trámite más reciente, si la hay."""
+    if est["estatus"] != "en_proyecto" and not est["proyecto_en_curso"]:
+        return None
+    avisos = [e for e in s.eventos if e.tipo in INICIOS and e.comentarios_hasta]
+    if not avisos:
+        return None
+    a = avisos[-1]
+    return {
+        "clave": a.clave,
+        "aviso": a.fecha.isoformat(),
+        "hasta": a.comentarios_hasta.isoformat(),
+        "abierta": a.comentarios_hasta >= hoy,
+        "url": a.url,
+    }
+
+
+def vigencias(s: Serie, vigor: dict[str, Any], est: dict[str, Any]) -> list[dict[str, Any]]:
+    """Periodo en que rigió cada edición publicada: desde su entrada en vigor hasta el día en que
+    dejó de regir (cancelación, sustitución por una edición posterior o vencimiento si es de
+    emergencia). ``hasta`` es el primer día en que ya no rige; ``null`` si sigue en vigor."""
+    pubs: list[Evento] = []
+    for e in s.eventos:
+        if (
+            e.tipo in PUBLICACIONES
+            and not e.derivado
+            and e.edicion not in {p.edicion for p in pubs}
+        ):
+            pubs.append(e)
+    salida = []
+    for i, p in enumerate(pubs):
+        desde, estimada = _vigor(p, vigor)
+        aproximado = desde is None
+        desde = desde or p.fecha
+        fines: list[tuple[date, str]] = []
+        for c in s.eventos:
+            if c.tipo == "cancelacion" and c.edicion == p.edicion and c.fecha >= p.fecha:
+                efecto = c.efecto or (None if c.por else c.fecha)
+                if efecto:
+                    fines.append((efecto, f"cancelada por {c.por}" if c.por else "cancelada"))
+        for q in pubs[i + 1 :]:
+            entra = _vigor(q, vigor)[0] or q.fecha
+            if entra > desde:
+                fines.append((entra, f"sustituida por {q.clave}"))
+                break
+        if p.tipo == "emergencia":
+            prorrogas = [c for c in s.eventos if c.tipo == "prorroga" and c.edicion == p.edicion]
+            vence = suma_meses(desde, MESES_EMERGENCIA * (1 + min(len(prorrogas), 1)))
+            fines.append((vence, "venció (norma de emergencia) [ESTIMADO]"))
+        hasta, motivo = min(fines) if fines else (None, None)
+        sin_fin = hasta is None and i == len(pubs) - 1 and est["estatus"] == "cancelada"
+        salida.append(
+            {
+                "clave": p.clave,
+                "desde": desde.isoformat(),
+                "desde_aproximado": aproximado or estimada,
+                "hasta": hasta.isoformat() if hasta else None,
+                "motivo_fin": motivo,
+                "fin_sin_fecha": sin_fin,
+            }
+        )
+    return salida
 
 
 def _ficha_json(ficha: dict[str, Any] | None, catalogo: dict[str, Any] | None) -> Any:

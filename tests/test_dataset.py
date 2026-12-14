@@ -86,3 +86,18 @@ def test_cache_de_vigor(raiz: Path) -> None:
         assert set(dato) == {"fecha", "regla", "frase", "estimada"}
         if dato["fecha"] is None:
             assert dato["regla"] in {"sin texto", "sin frase", "sin regla"}
+
+
+def test_cache_de_consulta(raiz: Path) -> None:
+    consulta = json.loads((raiz / "data" / "consulta.json").read_text(encoding="utf-8"))
+    for nota, dato in consulta.items():
+        assert nota.isdigit()
+        assert set(dato) == {"hasta", "dias", "regla", "frase", "estimada"}
+
+
+def test_feeds_al_dia(raiz: Path, catalogo: dict[str, Any]) -> None:
+    from normas_mx.feeds import atom
+
+    for sector in [None, *catalogo["etiquetas"]["sectores"]]:
+        archivo = raiz / "docs" / "feeds" / f"{sector or 'todas'}.xml"
+        assert archivo.read_text(encoding="utf-8") == atom(catalogo, sector)
