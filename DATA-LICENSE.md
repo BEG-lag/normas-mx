@@ -49,7 +49,8 @@ validarse con la autoridad competente.
   a la vez con pausa, sin cuenta ni token y sin tocar lo que `robots.txt` excluye.
 
 Para que la Dirección General de Normas confirme la reutilización hay un borrador de escrito en
-[`docs/solicitud-dgn.md`](docs/solicitud-dgn.md), pendiente de presentar.
+[`docs/solicitud-dgn.md`](docs/solicitud-dgn.md). Por decisión del autor (14-12-2026) queda guardado y se
+presentará si la Secretaría objeta o si hace falta su confirmación.
 
 ### Licencia
 

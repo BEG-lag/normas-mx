@@ -1,6 +1,7 @@
 # Borrador: escrito a la Dirección General de Normas
 
-Borrador para que BEG lo presente con sus datos. No se ha enviado. Hay que confirmar el nombre de
+Borrador guardado, sin presentar: por decisión de BEG (14-12-2026) se usará solo si la Secretaría
+objeta el uso de sus datos o si hace falta su confirmación. Hay que confirmar el nombre de
 la persona titular de la Dirección General de Normas antes de presentarlo **[BRECHA DE DATO]**.
 Puede presentarse como escrito de petición (artículo 8 constitucional) y, en paralelo, la parte del
 punto 4 como solicitud de acceso a la información en la Plataforma Nacional de Transparencia.

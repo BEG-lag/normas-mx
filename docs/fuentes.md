@@ -98,8 +98,8 @@ y fuera del alcance de las restricciones; el fundamento completo está en
 
 **Reserva.** Queda por validar si el artículo 108 de la Ley Federal del Derecho de Autor (bases de
 datos no originales) alcanza a una compilación de actos publicados en el DOF que hace una autoridad.
-El escrito para pedir a la Dirección General de Normas que confirme la reutilización está en
-[`solicitud-dgn.md`](solicitud-dgn.md). Este documento no constituye opinión legal.
+El escrito para pedir a la Dirección General de Normas que confirme la reutilización está guardado
+en [`solicitud-dgn.md`](solicitud-dgn.md), sin presentar por decisión de BEG. Este documento no constituye opinión legal.
 
 **Calidad de los datos.** Cinco ligas del historial traen la fecha vacía `31/12/1969` y se
 descartan; 22 fichas no traen fecha de publicación (se usa la fecha de su liga al DOF cuando la
