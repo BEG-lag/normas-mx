@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from .catalogo import construye, hoy_mx, lee_dof
+from .catalogo_se import descarga, normaliza
 from .clasifica import PUBLICACIONES, tipo
 from .sidof import Sidof, SidofError
 from .vigor import busca_vigor, texto_de_html
@@ -128,13 +129,31 @@ def build(args: argparse.Namespace) -> int:
         print(f"Textos leídos en SIDOF: {leidas}")
         _json(ruta_vigor, dict(sorted(cache.items())))
     hoy = date.fromisoformat(args.today) if args.today else hoy_mx()
-    catalogo = construye(notas, meta, cache, hoy)
+    ruta_se = raiz / "data" / "catalogo_se.json"
+    se = json.loads(ruta_se.read_text(encoding="utf-8")) if ruta_se.exists() else None
+    catalogo = construye(notas, meta, cache, hoy, se)
     escribe(catalogo, raiz)
     t = catalogo["totales"]
     print(
         f"{t['normas']} normas, {t['eventos']} eventos, estatus al {hoy.isoformat()}: "
         + ", ".join(f"{k} {v}" for k, v in t["por_estatus"].items())
     )
+    return 0
+
+
+def catalogo_se(args: argparse.Namespace) -> int:
+    """Descarga las fichas de NOM del Catálogo Mexicano de Normas a data/catalogo_se.json."""
+    raiz = Path(args.root).resolve()
+    posts = descarga(delay=args.delay)
+    datos = normaliza(posts, hoy_mx())
+    if len(datos["normas"]) < 500:
+        print(
+            f"Solo {len(datos['normas'])} fichas de NOM; no se reemplaza el archivo.",
+            file=sys.stderr,
+        )
+        return 1
+    _json(raiz / "data" / "catalogo_se.json", datos)
+    print(f"Catálogo: {datos['fichas_leidas']} fichas leídas, {len(datos['normas'])} de NOM.")
     return 0
 
 
@@ -153,6 +172,10 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--limit", type=int, default=60, help="máximo de textos a leer por corrida")
     b.add_argument("--delay", type=float, default=1.0, help="segundos entre peticiones a SIDOF")
     b.set_defaults(func=build)
+    c = sub.add_parser("catalogo", help="descarga las fichas de NOM del Catálogo de la SE")
+    c.add_argument("--root", default=str(RAIZ))
+    c.add_argument("--delay", type=float, default=1.5, help="segundos entre páginas")
+    c.set_defaults(func=catalogo_se)
     args = parser.parse_args(argv)
     return int(args.func(args))
 

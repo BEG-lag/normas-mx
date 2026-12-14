@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/BEG-lag/normas-mx/main/schema/normas.schema.json",
   "title": "Catálogo de Normas Oficiales Mexicanas",
-  "description": "Una entrada por serie de NOM (número y autoridad, sin año) con su historial en el Diario Oficial de la Federación y su estatus calculado. Se guarda en data/normas.json y, compacto, en docs/data/normas.json.",
+  "description": "Una entrada por serie de NOM (número y autoridad, sin año) con su historial en el Diario Oficial de la Federación y su estatus calculado. Desde 2025 el historial sale del sumario archivado del DOF; antes, de las fichas del Catálogo Mexicano de Normas de la Secretaría de Economía. Se guarda en data/normas.json y, compacto, en docs/data/normas.json.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -29,7 +29,8 @@
       "required": [
         "dof_diario",
         "cobertura_desde",
-        "cobertura_hasta"
+        "cobertura_hasta",
+        "catalogo_se"
       ],
       "properties": {
         "dof_diario": {
@@ -39,13 +40,40 @@
           "type": "string",
           "format": "date",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-          "description": "Primer día del sumario del DOF leído. Lo anterior es [BRECHA DE DATO]."
+          "description": "Primer día del sumario del DOF leído. Lo anterior viene del Catálogo de la SE o es [BRECHA DE DATO]."
         },
         "cobertura_hasta": {
           "type": "string",
           "format": "date",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
           "description": "Última edición del DOF leída."
+        },
+        "catalogo_se": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "consultado",
+            "fichas_nom"
+          ],
+          "properties": {
+            "url": {
+              "type": "string"
+            },
+            "consultado": {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+              "description": "Fecha en que se leyeron las fichas del Catálogo."
+            },
+            "fichas_nom": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
         }
       }
     },
@@ -56,7 +84,10 @@
         "normas",
         "eventos",
         "por_estatus",
-        "energia"
+        "energia",
+        "con_actividad_en_dof",
+        "con_ficha_se",
+        "discrepancias"
       ],
       "properties": {
         "normas": {
@@ -103,6 +134,18 @@
               "minimum": 0
             }
           }
+        },
+        "con_actividad_en_dof": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "con_ficha_se": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "discrepancias": {
+          "type": "integer",
+          "minimum": 0
         }
       }
     },
@@ -162,17 +205,20 @@
         "ediciones",
         "eventos",
         "catalogo_se",
-        "radar_energia"
+        "radar_energia",
+        "discrepancia",
+        "fuentes",
+        "catalogo_se_url"
       ],
       "properties": {
         "serie": {
           "type": "string",
-          "pattern": "^NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+$",
+          "pattern": "^NOM-(EM-)?\\d{3}(-\\d{1,2})?-[A-Z0-9/]+$",
           "description": "Número y autoridad sin año. Las siglas anteriores (SCFI, SCT, SAGARPA) se llevan a las actuales (SE, SICT, SAG)."
         },
         "clave": {
           "type": "string",
-          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$",
+          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(-\\d{1,2})?-[A-Z0-9/]+-\\d{4}$",
           "description": "Clave de la edición a la que se refiere el estatus, tal como la publicó el DOF (normalizada)."
         },
         "titulo": {
@@ -202,7 +248,8 @@
             "acto_posterior",
             "proyecto_cancelado",
             "solo_proyecto",
-            "sin_evidencia"
+            "sin_evidencia",
+            "catalogo_se"
           ]
         },
         "confianza": {
@@ -317,7 +364,7 @@
             "properties": {
               "clave": {
                 "type": "string",
-                "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$"
+                "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(-\\d{1,2})?-[A-Z0-9/]+-\\d{4}$"
               },
               "tipo": {
                 "enum": [
@@ -343,8 +390,77 @@
           }
         },
         "catalogo_se": {
-          "type": "string",
-          "pattern": "^https://platiica\\.economia\\.gob\\.mx/normalizacion/\\?s="
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "description": "Hechos de la ficha del Catálogo Mexicano de Normas (Secretaría de Economía) para la edición a la que se refiere el estatus, con su liga y fecha de consulta.",
+          "required": [
+            "clave",
+            "estado",
+            "publicada",
+            "entrada_en_vigor",
+            "dependencia",
+            "comite",
+            "producto",
+            "ficha",
+            "consultado"
+          ],
+          "properties": {
+            "clave": {
+              "type": "string"
+            },
+            "estado": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "publicada": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "entrada_en_vigor": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            "dependencia": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "comite": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "producto": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "ficha": {
+              "type": "string",
+              "pattern": "^https://platiica\\.economia\\.gob\\.mx/normalizacion/"
+            },
+            "consultado": {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
         },
         "radar_energia": {
           "type": [
@@ -352,6 +468,26 @@
             "null"
           ],
           "pattern": "^https://beg-lag\\.github\\.io/radar-energia/\\?q="
+        },
+        "discrepancia": {
+          "type": "boolean",
+          "description": "El estatus calculado con publicaciones de confianza alta no coincide con el estado del Catálogo de la SE."
+        },
+        "fuentes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "dof_diario",
+              "catalogo_se"
+            ]
+          }
+        },
+        "catalogo_se_url": {
+          "type": "string",
+          "pattern": "^https://platiica\\.economia\\.gob\\.mx/normalizacion/",
+          "description": "La ficha de la norma en el Catálogo o, si no tiene, una búsqueda."
         }
       }
     },
@@ -366,7 +502,8 @@
         "dependencia",
         "url",
         "nota",
-        "derivado"
+        "derivado",
+        "fuente"
       ],
       "properties": {
         "fecha": {
@@ -395,7 +532,7 @@
         },
         "clave": {
           "type": "string",
-          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$"
+          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(-\\d{1,2})?-[A-Z0-9/]+-\\d{4}$"
         },
         "titulo": {
           "type": "string",
@@ -407,7 +544,7 @@
         },
         "url": {
           "type": "string",
-          "pattern": "^https://dof\\.gob\\.mx/nota_detalle\\.php\\?codigo=\\d+&fecha=\\d{2}/\\d{2}/\\d{4}$"
+          "pattern": "^(https://dof\\.gob\\.mx/nota_detalle\\.php\\?codigo=\\d+&fecha=\\d{2}/\\d{2}/\\d{4}|https://platiica\\.economia\\.gob\\.mx/normalizacion/.+)$"
         },
         "nota": {
           "type": [
@@ -425,13 +562,20 @@
         },
         "por": {
           "type": "string",
-          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(/\\d)?-[A-Z0-9/]+-\\d{4}$",
+          "pattern": "^(PROY-)?NOM-(EM-)?\\d{3}(-\\d{1,2})?-[A-Z0-9/]+-\\d{4}$",
           "description": "En una cancelación: la norma o el proyecto que la produce."
         },
         "surte_efectos": {
           "type": "string",
           "format": "date",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "fuente": {
+          "enum": [
+            "dof_diario",
+            "catalogo_se"
+          ],
+          "description": "dof_diario: nota del sumario archivado; catalogo_se: publicación tomada del historial de la ficha del Catálogo."
         }
       }
     }

@@ -13,14 +13,17 @@ import re
 from dataclasses import dataclass
 
 # Una autoridad se escribe como siglas con un dígito opcional (SSA1, SCT3, SICT2) y puede ser
-# conjunta (ENER/SE, SCFI/SSA1, SAG/ZOO). "SCT-2" es una variante vieja de "SCT2".
-_CODE = r"[A-Z]{2,9}\d?(?:/[A-Z]{2,9}\d?)*(?:-\d(?=-\d{4}))?"
+# conjunta, con diagonal o con guion (ENER/SE, SCFI/SSA1, SAG-ZOO, SCT-SEMAR-ARTF). "SCT-2" es
+# una variante vieja de "SCT2".
+_SIGLA = r"[A-Z]{2,12}\d?(?:-\d(?=[-/]))?"
+_CODE = rf"{_SIGLA}(?:[-/]{_SIGLA})*"
 
 _CLAVE_RE = re.compile(
     r"(?<![A-Z0-9])"
     r"(?P<proy>PROY-?)?"
     r"NOM-?(?P<em>EM-?)?"
-    r"(?P<num>\d{1,3}(?:/\d)?)-?"
+    # La parte de una norma va con guion o diagonal: NOM-036-1-STPS-2018, NOM-021/3-SCT3-2010.
+    r"(?P<num>\d{1,3}(?:[/-]\d{1,2}(?=-[A-Z]))?)-?"
     rf"(?P<code>{_CODE})"
     r"[-/]?(?P<year>(?:19|20)\d{2})(?!\d)"
 )
@@ -36,6 +39,7 @@ ALIAS = {
     "SCT4": "SICT4",
     "SAGARPA": "SAG",
     "SAGAR": "SAG",
+    "SECOFI": "SE",
 }
 
 
@@ -72,14 +76,16 @@ class Clave:
 
 
 def _numero(raw: str) -> str:
-    base, _, sub = raw.partition("/")
+    base, _, sub = raw.replace("/", "-").partition("-")
     base = base.zfill(3)
-    return f"{base}/{sub}" if sub else base
+    return f"{base}-{sub}" if sub else base
 
 
 def _autoridad(raw: str) -> str:
-    # "SCT-2" (con guion) es la grafía antigua de "SCT2".
-    return re.sub(r"-(\d)$", r"\1", raw)
+    # "SCT-2" (con guion) es la grafía antigua de "SCT2"; las autoridades conjuntas se unen con
+    # diagonal, como las escribe el DOF desde 2025 (ENER/SE).
+    raw = re.sub(r"-(\d)(?=$|[-/])", r"\1", raw)
+    return "/".join(p for p in re.split(r"[-/]", raw) if p)
 
 
 def serie_autoridad(autoridad: str) -> str:
@@ -89,6 +95,7 @@ def serie_autoridad(autoridad: str) -> str:
 def _limpia(texto: str) -> str:
     """Quita los espacios que la captura del DOF mete dentro de las claves."""
     texto = texto.replace("‐", "-").replace("‑", "-").replace("–", "-")
+    texto = texto.replace(chr(0xAD), "")  # guion suave
     # "NOM- 059", "SCT3- 2011", "SEMARNAT -2025", "Auto- tanque": junta guion y palabra.
     texto = re.sub(r"(?<=[A-Z0-9])\s*-\s+(?=[A-Z0-9])", "-", texto)
     texto = re.sub(r"(?<=[A-Z0-9])\s+-(?=[A-Z0-9])", "-", texto)

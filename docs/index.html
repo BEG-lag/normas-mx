@@ -22,14 +22,14 @@
  "@type": "Dataset",
  "name": "Catálogo de Normas Oficiales Mexicanas con su historial en el DOF",
  "alternateName": "normas-mx",
- "description": "Una entrada por Norma Oficial Mexicana mencionada en el Diario Oficial de la Federación desde el 1 de enero de 2025, con cada publicación (proyecto, respuesta a comentarios, publicación definitiva, entrada en vigor, modificación, aclaración, prórroga y cancelación), su fecha y la liga al DOF, más un estatus calculado con reglas publicadas. Se reconstruye cada día con GitHub Actions a partir de dof-diario. Réplica no oficial; solo la publicación en el DOF tiene validez.",
+ "description": "Una entrada por Norma Oficial Mexicana del Catálogo Mexicano de Normas o mencionada en el Diario Oficial de la Federación desde el 1 de enero de 2025, con cada publicación (proyecto, respuesta a comentarios, publicación definitiva, entrada en vigor, modificación, aclaración, prórroga y cancelación), su fecha y la liga al DOF, más un estatus calculado con reglas publicadas. Se reconstruye cada día con GitHub Actions a partir de dof-diario. Réplica no oficial; solo la publicación en el DOF tiene validez.",
  "url": "https://beg-lag.github.io/normas-mx/",
  "sameAs": "https://github.com/BEG-lag/normas-mx",
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "isAccessibleForFree": true,
  "creator": {"@type": "Person", "name": "Benjamín Esponda García", "url": "https://pivotek.mx/", "sameAs": ["https://github.com/BEG-lag"]},
  "inLanguage": "es",
- "temporalCoverage": "2025-01-01/..",
+ "temporalCoverage": "1993-01-01/..",
  "spatialCoverage": {"@type": "Place", "name": "México"},
  "keywords": ["México", "Normas Oficiales Mexicanas", "NOM", "Diario Oficial de la Federación", "regulación", "datos abiertos"],
  "distribution": [
@@ -67,7 +67,7 @@
         <div class="tile"><b id="t-proyecto">·</b><span data-i18n="tile.drafts">en proyecto</span></div>
         <div class="tile live"><b id="t-hasta">·</b><span data-i18n="tile.through">DOF leído hasta</span></div>
       </div>
-      <p class="coverage" id="coverage" data-i18n-html="hero.coverage">Historial completo desde el <b>1 de enero de 2025</b>. Lo anterior a esa fecha es <span class="tag">[BRECHA DE DATO]</span> y cada norma afectada lo indica.</p>
+      <p class="coverage" id="coverage" data-i18n-html="hero.coverage">Desde el <b>1 de enero de 2025</b>, cada publicación sale del sumario archivado del DOF. Lo anterior viene de las fichas del <b>Catálogo Mexicano de Normas</b> de la Secretaría de Economía, cada paso con su liga al DOF; lo que ninguna de las dos fuentes trae se marca <span class="tag">[BRECHA DE DATO]</span>.</p>
     </div>
 
     <section id="catalogo">
@@ -87,6 +87,12 @@
             </label>
             <label><span data-i18n="filter.status">Estatus</span>
               <select id="est" name="est"><option value="" data-i18n="filter.all">Todos</option></select>
+            </label>
+            <label><span data-i18n="filter.activity">Actividad</span>
+              <select id="act" name="act">
+                <option value="" data-i18n="filter.allNorms">Todas</option>
+                <option value="dof" data-i18n="filter.dof">En el DOF desde 2025</option>
+              </select>
             </label>
             <button class="btn ghost reset" type="reset" data-i18n="filter.reset">Limpiar</button>
           </div>
@@ -145,7 +151,7 @@
             <p data-i18n-html="rules.cancel">Hay un aviso de cancelación, o una norma nueva dice que la cancela y ya entró en vigor (sustitución), o es una norma de emergencia que cumplió seis meses, más seis si se prorrogó (<span class="tag">[ESTIMADO]</span>).</p>
           </div>
         </div>
-        <p class="hint" data-i18n-html="rules.note">Las siglas viejas se unen con las nuevas (SCFI con SE, SCT con SICT, SAGARPA con SAG) para seguir una misma serie; la clave original se conserva. Cada norma trae una liga al <a href="https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/">Catálogo Mexicano de Normas</a> de la Secretaría de Economía para cotejar; sus datos no se copian (ver <a href="https://github.com/BEG-lag/normas-mx/blob/main/docs/fuentes.md">fuentes</a>).</p>
+        <p class="hint" data-i18n-html="rules.note"><b>Catálogo Mexicano de Normas.</b> Cuando el cálculo con publicaciones es de confianza media o baja (norma anterior a 2025 sin publicación definitiva a la vista, o sin fecha de entrada en vigor), manda el estado que la Secretaría de Economía da a la misma edición en su <a href="https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/">Catálogo</a>. Si el cálculo es de confianza alta y no coincide, se conserva y se anota la discrepancia. Las siglas viejas se unen con las nuevas (SCFI con SE, SCT con SICT, SAGARPA con SAG) para seguir una misma serie; la clave original se conserva. Ver <a href="https://github.com/BEG-lag/normas-mx/blob/main/docs/fuentes.md">fuentes</a>.</p>
       </div>
     </section>
 
@@ -168,7 +174,7 @@ schema/normas.schema.json</pre>
           </div>
           <div class="chart-card">
             <h3 data-i18n="data.source">De dónde sale</h3>
-            <p data-i18n-html="data.sourceNote">Del sumario archivado por <a href="https://github.com/BEG-lag/dof-diario">dof-diario</a> y del texto de cada norma en SIDOF. Se rehace cada día con GitHub Actions.</p>
+            <p data-i18n-html="data.sourceNote">Del sumario archivado por <a href="https://github.com/BEG-lag/dof-diario">dof-diario</a>, del texto de cada norma en SIDOF y de las fichas del Catálogo Mexicano de Normas. Se rehace cada día; el Catálogo se vuelve a leer cada semana.</p>
             <pre>uv run normas-mx build --fetch \
   --dof-dir ../dof-diario</pre>
           </div>
@@ -181,7 +187,7 @@ schema/normas.schema.json</pre>
     <div class="wrap">
       <div>
         <p class="disclaimer" data-i18n="footer.disclaimer">Proyecto independiente y no oficial. No constituye opinión legal. La única versión con validez oficial es la publicada en el Diario Oficial de la Federación; el estatus es un cálculo y debe validarse con la autoridad normalizadora.</p>
-        <p data-i18n-html="footer.source">Datos del sumario del DOF (API pública de SIDOF, Secretaría de Gobernación) vía <a href="https://github.com/BEG-lag/dof-diario">dof-diario</a>. <a href="https://github.com/BEG-lag/normas-mx">Código y datos en GitHub</a>.</p>
+        <p data-i18n-html="footer.source">Datos del sumario del DOF (API pública de SIDOF, Secretaría de Gobernación) vía <a href="https://github.com/BEG-lag/dof-diario">dof-diario</a> y del <a href="https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/">Catálogo Mexicano de Normas</a> (Secretaría de Economía), citado con su fecha de consulta. <a href="https://github.com/BEG-lag/normas-mx">Código y datos en GitHub</a>.</p>
       </div>
       <div>
         <p class="sig">Benjamín Esponda García</p>

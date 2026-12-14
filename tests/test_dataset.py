@@ -43,14 +43,14 @@ def test_eventos_en_orden_y_dentro_de_la_cobertura(catalogo: dict[str, Any]) -> 
         fechas = [e["fecha"] for e in n["eventos"]]
         assert fechas == sorted(fechas), n["serie"]
         for e in n["eventos"]:
-            if not e["derivado"]:
+            if not e["derivado"] and e["fuente"] == "dof_diario":
                 assert desde <= e["fecha"] <= hasta, (n["serie"], e["fecha"])
 
 
 def test_reglas_de_estatus_coherentes(catalogo: dict[str, Any]) -> None:
     hoy = catalogo["estatus_al"]
     for n in catalogo["normas"]:
-        if n["estatus"] == "por_entrar_en_vigor":
+        if n["estatus"] == "por_entrar_en_vigor" and n["estatus_regla"] != "catalogo_se":
             assert n["entrada_en_vigor"] > hoy
         if n["estatus_regla"] == "publicada_y_en_vigor":
             assert n["entrada_en_vigor"] <= hoy

@@ -17,6 +17,12 @@ Reglas de estatus (las mismas que explica el README, en este orden):
 
 Aparte, ``proyecto_en_curso`` dice si hay un proyecto publicado después de la última
 publicación definitiva (una nueva edición, una modificación o una cancelación en trámite).
+
+El Catálogo Mexicano de Normas de la Secretaría de Economía completa lo anterior a 2025: aporta
+las publicaciones de cada ficha (con su liga al DOF), la fecha de entrada en vigor, las claves que
+cada norma canceló y el estado que la Secretaría le asigna. Cuando el estatus que sale del DOF es
+de confianza media o baja, manda el estado del Catálogo; cuando es de confianza alta y no coincide,
+se conserva y se anota la discrepancia.
 """
 
 from __future__ import annotations
@@ -30,7 +36,7 @@ from typing import Any
 from urllib.parse import quote
 
 from .clasifica import PROYECTOS, PUBLICACIONES, TIPOS, separa, tipo, titulo_norma
-from .clave import Clave
+from .clave import Clave, busca
 from .etiquetas import SECTORES, dependencia, sectores
 from .vigor import suma_meses
 
@@ -78,6 +84,8 @@ class Evento:
     efecto: date | None = None
     titulo_norma: str = ""
     base: str | None = None  # edición vigente que un proyecto de modificación propone cambiar
+    fuente: str = "dof_diario"  # o "catalogo_se"
+    vigor: date | None = None  # entrada en vigor según el Catálogo, si el DOF no la dio
 
     def json(self) -> dict[str, Any]:
         out: dict[str, Any] = {
@@ -89,6 +97,7 @@ class Evento:
             "url": self.url,
             "nota": self.nota,
             "derivado": self.derivado,
+            "fuente": self.fuente,
         }
         if self.detalle:
             out["detalle"] = self.detalle
@@ -212,6 +221,8 @@ def _vigor(evento: Evento, vigor: dict[str, Any]) -> tuple[date | None, bool]:
     dato = vigor.get(str(evento.nota)) or {}
     if dato.get("fecha"):
         return date.fromisoformat(dato["fecha"]), bool(dato.get("estimada"))
+    if evento.vigor:
+        return evento.vigor, False
     return None, False
 
 
@@ -225,11 +236,14 @@ def _derivados(s: Serie, vigor: dict[str, Any], efectos: dict[str, date | None])
         fecha, estimada = _vigor(e, vigor)
         if fecha is None:
             continue
-        detalle = f"Regla: {dato.get('regla', '')}."
-        if estimada:
-            detalle += " [ESTIMADO]"
-        if dato.get("frase"):
-            detalle += f' Texto: "{dato["frase"]}"'
+        if dato.get("fecha"):
+            detalle = f"Regla: {dato.get('regla', '')}."
+            if estimada:
+                detalle += " [ESTIMADO]"
+            if dato.get("frase"):
+                detalle += f' Texto: "{dato["frase"]}"'
+        else:
+            detalle = "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
         nuevos.append(
             Evento(
                 fecha=fecha,
@@ -243,10 +257,20 @@ def _derivados(s: Serie, vigor: dict[str, Any], efectos: dict[str, date | None])
                 nota=e.nota,
                 derivado=True,
                 detalle=("De la modificación. " if e.tipo == "modificacion" else "") + detalle,
+                fuente=e.fuente if not dato.get("fecha") else "dof_diario",
             )
         )
     for e in s.eventos:
-        if e.tipo == "cancelacion" and e.por:
+        if e.tipo == "cancelacion" and e.por and e.fuente == "catalogo_se":
+            e.detalle = (
+                f"Según la ficha del Catálogo Mexicano de Normas de {e.por}, que la cancela."
+                + (
+                    f" Surte efectos con su entrada en vigor, el {e.efecto.isoformat()}."
+                    if e.efecto
+                    else ""
+                )
+            )
+        elif e.tipo == "cancelacion" and e.por:
             e.efecto = efectos.get(e.por) if e.por in efectos else e.fecha
             if e.efecto is None:
                 e.detalle = (
@@ -297,6 +321,20 @@ def estatus(s: Serie, vigor: dict[str, Any], hoy: date) -> dict[str, Any]:
             if e.tipo in PROYECTOS and e.fecha > ultima.fecha and not e.derivado
         ]
         resultado["proyecto_en_curso"] = bool(proyectos)
+        nuevos = [e for e in proyectos if baja and e.fecha > baja.fecha and e.proyecto]
+        if baja and nuevos:
+            # La edición se canceló y después se publicó el proyecto de una nueva.
+            return (
+                resultado
+                | {"clave": nuevos[-1].clave}
+                | _r(
+                    "en_proyecto",
+                    "solo_proyecto",
+                    "alta",
+                    f"{ultima.clave} se canceló ({baja.fecha.isoformat()}); "
+                    f"hay un proyecto posterior: {_paso(nuevos[-1])}.",
+                )
+            )
         if baja:
             return resultado | _r(
                 "cancelada",
@@ -357,6 +395,19 @@ def estatus(s: Serie, vigor: dict[str, Any], hoy: date) -> dict[str, Any]:
         ultima_ed = max((_ed(e) for e in citadas), key=lambda ed: ed[-4:])
         resultado["clave"] = ultima_ed
         baja = cancelada_en(ultima_ed, date.min)
+        nuevos = [e for e in s.eventos if baja and e.proyecto and e.fecha > baja.fecha]
+        if baja and nuevos:
+            return (
+                resultado
+                | {"clave": nuevos[-1].clave}
+                | _r(
+                    "en_proyecto",
+                    "solo_proyecto",
+                    "alta",
+                    f"{ultima_ed} se canceló ({baja.fecha.isoformat()}); "
+                    f"hay un proyecto posterior: {_paso(nuevos[-1])}.",
+                )
+            )
         if baja:
             return resultado | _r(
                 "cancelada",
@@ -407,6 +458,10 @@ def estatus(s: Serie, vigor: dict[str, Any], hoy: date) -> dict[str, Any]:
     )
 
 
+def _paso(e: Evento) -> str:
+    return f"{TIPOS[e.tipo].lower()}, {e.fecha.isoformat()}"
+
+
 def _ed(e: Evento) -> str:
     """La edición vigente a la que se refiere un acto (la base, si es un proyecto de cambio)."""
     return e.base if e.proyecto and e.base else e.edicion
@@ -419,6 +474,212 @@ def _r(estatus_: str, regla: str, confianza: str, detalle: str) -> dict[str, Any
         "confianza": confianza,
         "estatus_detalle": detalle,
     }
+
+
+# --------------------------------------------------------------- Catálogo de la Secretaría
+
+
+def _nota_de(url: str | None) -> int | None:
+    if url and "codigo=" in url:
+        return int(url.split("codigo=")[1].split("&")[0])
+    return None
+
+
+def fichas_por_serie(catalogo: dict[str, Any] | None) -> dict[str, list[dict[str, Any]]]:
+    """Las fichas del Catálogo agrupadas por serie, sin claves repetidas."""
+    por_clave: dict[str, dict[str, Any]] = {}
+    for f in (catalogo or {}).get("normas", []):
+        previa = por_clave.get(f["clave"])
+        if previa is None or (f.get("modificada") or "") > (previa.get("modificada") or ""):
+            por_clave[f["clave"]] = f
+    grupos: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for f in por_clave.values():
+        claves = busca(f["clave"])
+        if claves:
+            grupos[claves[0].serie].append(f)
+    for lista in grupos.values():
+        lista.sort(key=lambda f: (f.get("publicada") or "", f["clave"]))
+    return grupos
+
+
+def integra_catalogo(
+    series: dict[str, Serie], grupos: dict[str, list[dict[str, Any]]], desde: date
+) -> None:
+    """Agrega a cada serie lo que el Catálogo sabe de ella y el DOF archivado no tiene.
+
+    De las series con actividad en el DOF desde ``desde`` solo se toman las publicaciones
+    anteriores a esa fecha; las demás series se arman completas con las fichas. Toda
+    publicación del Catálogo apunta a su nota del DOF cuando la ficha la liga.
+    """
+
+    def nueva(serie: str, autoridad: str) -> Serie:
+        return series.setdefault(serie, Serie(serie, autoridad=autoridad))
+
+    for serie, fichas in grupos.items():
+        en_dof = serie in series and any(e.fuente == "dof_diario" for e in series[serie].eventos)
+        for f in fichas:
+            clave = busca(f["clave"])[0]
+            s = nueva(serie, clave.autoridad)
+            notas = {e.nota for e in s.eventos if e.nota}
+            dep = (f.get("dependencias") or [""])[0] or "Sin dato"
+            for h in f.get("historial", []):
+                fecha = date.fromisoformat(h["fecha"])
+                if (en_dof and fecha >= desde) or h["nota"] in notas:
+                    continue
+                objeto, _ = separa(h["titulo"])
+                c = next((x for x in objeto if x.serie == serie), clave)
+                t = tipo(h["titulo"])
+                s.eventos.append(
+                    Evento(
+                        fecha=fecha,
+                        tipo=t,
+                        clave=c.canonica,
+                        edicion=c.edicion,
+                        proyecto=c.proyecto or t in {"proyecto", "respuesta_comentarios"},
+                        titulo=h["titulo"],
+                        dependencia=dep,
+                        url=h["url"],
+                        nota=h["nota"],
+                        titulo_norma=titulo_norma(h["titulo"], c) if t != "referencia" else "",
+                        fuente="catalogo_se",
+                    )
+                )
+                notas.add(h["nota"])
+            # La publicación de la propia edición: si el historial no la trae, se arma con la
+            # ficha. Lleva la fecha de entrada en vigor que da la Secretaría.
+            pubs = [e for e in s.eventos if e.tipo in PUBLICACIONES and e.edicion == clave.edicion]
+            publicada = f.get("publicada") or _fecha_url(f.get("publicacion_dof"))
+            if not pubs and publicada:
+                url = f.get("publicacion_dof")
+                if not url or f"fecha={_dma(publicada)}" not in url:
+                    url = f["ficha"]
+                pubs = [
+                    Evento(
+                        fecha=date.fromisoformat(publicada),
+                        tipo="emergencia" if clave.emergencia else "definitiva",
+                        clave=clave.canonica,
+                        edicion=clave.edicion,
+                        proyecto=False,
+                        titulo=f"{clave.canonica}, {f.get('titulo') or ''}".strip(" ,"),
+                        dependencia=dep,
+                        url=url,
+                        nota=_nota_de(url),
+                        detalle="Publicación según la ficha del Catálogo Mexicano de Normas.",
+                        titulo_norma=f.get("titulo") or "",
+                        fuente="catalogo_se",
+                    )
+                ]
+                s.eventos.extend(pubs)
+            if f.get("entrada_en_vigor"):
+                for e in pubs:
+                    e.vigor = date.fromisoformat(f["entrada_en_vigor"])
+            # Las claves que esta norma canceló (sección "Histórico de cancelaciones").
+            for cancelada in f.get("cancela", []):
+                objetivo = busca(cancelada)
+                if not objetivo or objetivo[0].edicion == clave.edicion or not f.get("publicada"):
+                    continue
+                o = objetivo[0]
+                t_s = nueva(o.serie, o.autoridad)
+                if any(
+                    e.tipo == "cancelacion" and e.edicion == o.edicion and e.por == clave.canonica
+                    for e in t_s.eventos
+                ):
+                    continue
+                url = f.get("publicacion_dof") or f["ficha"]
+                t_s.eventos.append(
+                    Evento(
+                        fecha=date.fromisoformat(f["publicada"]),
+                        tipo="cancelacion",
+                        clave=o.canonica,
+                        edicion=o.edicion,
+                        proyecto=o.proyecto,
+                        titulo=f"{clave.canonica}, {f.get('titulo') or ''}".strip(" ,"),
+                        dependencia=dep,
+                        url=url,
+                        nota=_nota_de(url),
+                        por=clave.canonica,
+                        efecto=(
+                            date.fromisoformat(f["entrada_en_vigor"])
+                            if f.get("entrada_en_vigor")
+                            else date.fromisoformat(f["publicada"])
+                        ),
+                        fuente="catalogo_se",
+                    )
+                )
+    # Fichas sin fecha de publicación ni historial: no hay evento fechado que registrar.
+    for serie in [k for k, v in series.items() if not v.eventos]:
+        del series[serie]
+    for s in series.values():
+        if not s.autoridad:
+            s.autoridad = busca(s.eventos[0].clave)[0].autoridad
+
+
+def _fecha_url(url: str | None) -> str | None:
+    if url and "fecha=" in url:
+        d, m, a = url.split("fecha=")[1][:10].split("/")
+        return f"{a}-{m}-{d}"
+    return None
+
+
+def _dma(iso: str) -> str:
+    a, m, d = iso.split("-")
+    return f"{d}/{m}/{a}"
+
+
+_ESTADO_SE = {"vigente": "vigente", "pendiente": "por_entrar_en_vigor", "cancelada": "cancelada"}
+_DEBILES = {"acto_posterior", "sin_evidencia", "publicada_sin_fecha_de_vigor"}
+
+
+def ficha_de(fichas: list[dict[str, Any]], clave: str) -> dict[str, Any] | None:
+    """La ficha de la edición a la que se refiere el estatus, o la más reciente de la serie."""
+    if not fichas:
+        return None
+    edicion = clave.removeprefix("PROY-")
+    for f in fichas:
+        if busca(f["clave"])[0].edicion == edicion:
+            return f
+    return fichas[-1]
+
+
+def aplica_ficha(
+    est: dict[str, Any], ficha: dict[str, Any] | None, hoy: date, solo_catalogo: bool
+) -> dict[str, Any]:
+    """Ajusta el estatus calculado con el estado que la Secretaría da a la misma edición."""
+    if ficha is None:
+        return est
+    misma = busca(ficha["clave"])[0].edicion == est["clave"].removeprefix("PROY-")
+    estado = ficha.get("estado")
+    if estado == "no vigente":
+        estado = "cancelada"
+    segun = _ESTADO_SE.get(estado or "")
+    entra = ficha.get("entrada_en_vigor")
+    if segun == "por_entrar_en_vigor" and entra and entra <= hoy.isoformat():
+        segun = "vigente"
+    texto = f"El Catálogo Mexicano de Normas la marca «{ficha.get('estado_texto')}»."
+    if not misma or segun is None:
+        return est
+    if est.get("entrada_en_vigor") is None and ficha.get("entrada_en_vigor"):
+        est["entrada_en_vigor"] = date.fromisoformat(ficha["entrada_en_vigor"])
+    if est["estatus_regla"] in _DEBILES or solo_catalogo:
+        if segun == est["estatus"]:
+            est["confianza"] = "alta"
+            if est["estatus_regla"] in _DEBILES:
+                est["estatus_regla"] = "catalogo_se"
+                est["estatus_detalle"] = (
+                    texto + " " + est["estatus_detalle"].replace(" [SUPUESTO]", "")
+                )
+            return est
+        return est | {
+            "estatus": segun,
+            "estatus_regla": "catalogo_se",
+            "confianza": "alta",
+            "estatus_detalle": texto
+            + f" Lo calculado con las publicaciones era «{ESTATUS[est['estatus']]}».",
+        }
+    if segun != est["estatus"]:
+        est["estatus_detalle"] += f" Discrepancia: {texto}"
+        est["discrepancia"] = True
+    return est
 
 
 # --------------------------------------------------------------------------- catálogo
@@ -439,14 +700,14 @@ def _brecha(s: Serie) -> tuple[bool, str]:
         if previos:
             return False, ""
         return True, (
-            "El proyecto que dio origen a la publicación definitiva es anterior a 2025 y no está "
-            "en el archivo. [BRECHA DE DATO]"
+            "El proyecto que dio origen a la publicación definitiva no está en el archivo del DOF "
+            "(desde 2025) ni en el historial de la ficha del Catálogo. [BRECHA DE DATO]"
         )
     if any(e.tipo in inicio for e in s.eventos):
         return False, ""
     return True, (
-        "La norma se publicó antes de 2025; su proyecto, publicación y entrada en vigor no "
-        "están en el archivo. [BRECHA DE DATO]"
+        "La norma se publicó antes de 2025; su proyecto y su publicación no están en el archivo "
+        "del DOF ni en el historial del Catálogo. [BRECHA DE DATO]"
     )
 
 
@@ -455,8 +716,11 @@ def construye(
     meta_dof: dict[str, Any],
     vigor: dict[str, Any],
     hoy: date,
+    catalogo: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     series = eventos(notas)
+    grupos = fichas_por_serie(catalogo)
+    integra_catalogo(series, grupos, date.fromisoformat(meta_dof["coverage_from"]))
     # Fecha en que surte efectos cada norma que cancela a otra: su entrada en vigor.
     efectos: dict[str, date | None] = {}
     for s in series.values():
@@ -468,7 +732,11 @@ def construye(
         s.eventos.extend(_derivados(s, vigor, efectos))
         s.eventos.sort(key=lambda e: (e.fecha, e.derivado, e.nota or 0))
         est = estatus(s, vigor, hoy)
-        titulo = _titulo(s)
+        fichas = grupos.get(s.serie, [])
+        ficha = ficha_de(fichas, est["clave"])
+        solo_catalogo = not any(e.fuente == "dof_diario" for e in s.eventos)
+        est = aplica_ficha(est, ficha, hoy, solo_catalogo)
+        titulo = _titulo(s) or (ficha.get("titulo") if ficha else "") or ""
         secs = sectores(s.autoridad, titulo + " " + " ".join(e.titulo for e in s.eventos))
         brecha, motivo = _brecha(s)
         ediciones: dict[str, dict[str, Any]] = {}
@@ -505,7 +773,10 @@ def construye(
             "brecha_motivo": motivo or None,
             "ediciones": list(ediciones.values()),
             "eventos": [e.json() for e in s.eventos],
-            "catalogo_se": CATALOGO_SE + quote(s.serie),
+            "discrepancia": bool(est.get("discrepancia")),
+            "fuentes": sorted({e.fuente for e in reales}),
+            "catalogo_se": _ficha_json(ficha, catalogo),
+            "catalogo_se_url": ficha["ficha"] if ficha else CATALOGO_SE + quote(s.serie),
             "radar_energia": _radar(reales) if "energia" in secs else None,
         }
         normas.append(norma)
@@ -520,15 +791,43 @@ def construye(
             "dof_diario": "https://github.com/BEG-lag/dof-diario",
             "cobertura_desde": meta_dof["coverage_from"],
             "cobertura_hasta": meta_dof["last_publication"],
+            "catalogo_se": (
+                {
+                    "url": catalogo["url"],
+                    "consultado": catalogo["consultado"],
+                    "fichas_nom": len(catalogo["normas"]),
+                }
+                if catalogo
+                else None
+            ),
         },
         "totales": {
             "normas": len(normas),
             "eventos": sum(len(n["eventos"]) for n in normas),
             "por_estatus": {k: conteo.get(k, 0) for k in ESTATUS},
             "energia": sum(1 for n in normas if n["energia"]),
+            "con_actividad_en_dof": sum(1 for n in normas if "dof_diario" in n["fuentes"]),
+            "con_ficha_se": sum(1 for n in normas if n["catalogo_se"]),
+            "discrepancias": sum(1 for n in normas if n["discrepancia"]),
         },
         "etiquetas": {"estatus": ESTATUS, "tipos": TIPOS, "sectores": SECTORES},
         "normas": normas,
+    }
+
+
+def _ficha_json(ficha: dict[str, Any] | None, catalogo: dict[str, Any] | None) -> Any:
+    if not ficha or not catalogo:
+        return None
+    return {
+        "clave": ficha["clave"],
+        "estado": ficha.get("estado_texto"),
+        "publicada": ficha.get("publicada"),
+        "entrada_en_vigor": ficha.get("entrada_en_vigor"),
+        "dependencia": (ficha.get("dependencias") or [None])[0],
+        "comite": ficha.get("comite"),
+        "producto": ficha.get("producto"),
+        "ficha": ficha["ficha"],
+        "consultado": catalogo["consultado"],
     }
 
 

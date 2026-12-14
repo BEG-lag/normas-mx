@@ -21,9 +21,9 @@ cuenta, no se resolvió ningún CAPTCHA y no se usó ninguna API que pida token.
 
 | Semáforo | Fuente | Emisor | Uso en normas-mx |
 | --- | --- | --- | --- |
-| VERDE | Sumario diario del DOF, ya archivado en [dof-diario](https://github.com/BEG-lag/dof-diario) | Segob (SIDOF) | Base del catálogo: cada nota que menciona una NOM |
+| VERDE | Sumario diario del DOF, ya archivado en [dof-diario](https://github.com/BEG-lag/dof-diario) | Segob (SIDOF) | Desde 2025: cada nota que menciona una NOM |
 | VERDE | Texto de cada nota, API de SIDOF (`/notas/nota/{id}`) | Segob (SIDOF) | Solo publicaciones definitivas, de emergencia y modificaciones: se lee la frase de entrada en vigor |
-| AMARILLO | Catálogo Mexicano de Normas en PLATIICA (`platiica.economia.gob.mx/normalizacion/`) | Secretaría de Economía | Liga de búsqueda por norma; no se descarga ni se republica |
+| VERDE (con reserva) | Catálogo Mexicano de Normas en PLATIICA (`platiica.economia.gob.mx/normalizacion/`) | Secretaría de Economía | Cada semana: hechos de cada ficha de NOM (estado, fechas, publicaciones con liga al DOF, claves canceladas), con liga y fecha de consulta |
 | ROJO | SINEC (`www.sinec.gob.mx`), sede anterior del Catálogo | Secretaría de Economía | No se usa: el dominio no resuelve (`NXDOMAIN`) |
 
 ## Detalle por fuente
@@ -37,10 +37,10 @@ Los textos legislativos, reglamentarios y administrativos no son objeto de prote
 autor (artículo 14, fracción VIII, de la Ley Federal del Derecho de Autor), según la misma lectura
 que usa `dof-diario` en su [DATA-LICENSE](https://github.com/BEG-lag/dof-diario/blob/main/DATA-LICENSE.md).
 
-**Cobertura.** Con historial completo: todo lo publicado del 1 de enero de 2025 a la fecha de la
-última edición archivada (`fuente.cobertura_hasta` en `data/meta.json`). Lo publicado antes, es
-decir, el proyecto, la publicación y la entrada en vigor de cualquier norma anterior a 2025, es
-**[BRECHA DE DATO]**; cada norma afectada lo dice en `brecha_de_dato` y `brecha_motivo`.
+**Cobertura.** Desde el 1 de enero de 2025 hasta la última edición archivada
+(`fuente.cobertura_hasta` en `data/meta.json`), cada nota del DOF que menciona una NOM. Lo anterior
+viene del Catálogo de la Secretaría de Economía (abajo); lo que ninguna de las dos fuentes trae es
+**[BRECHA DE DATO]** y cada norma lo dice en `brecha_de_dato` y `brecha_motivo`.
 
 ### VERDE · Texto de la nota (SIDOF `/notas/nota/{id}`)
 
@@ -55,20 +55,20 @@ Cálculo comprobado contra la ficha oficial del Catálogo: NOM-035-ENER-2025, pu
 agosto de 2025 con 180 días naturales, entra en vigor el 16 de febrero de 2026 según el Catálogo, la
 misma fecha que calcula normas-mx.
 
-### AMARILLO · Catálogo Mexicano de Normas (PLATIICA, Secretaría de Economía)
+### VERDE (con reserva) · Catálogo Mexicano de Normas (PLATIICA, Secretaría de Economía)
 
 El Catálogo Mexicano de Normas dejó de estar en SINEC y hoy vive en la plataforma PLATIICA de la
 Secretaría de Economía:
 [platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/](https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/).
 
-**Qué hay.** Una ficha por norma (5,301 entradas entre NOM y NMX el 14-12-2026) con clave, título,
-estado, fecha de publicación, fecha de entrada en vigor, dependencia y comité. Técnicamente es
-legible: el sitio es WordPress y su API REST pública (`/normalizacion/wp-json/wp/v2/posts`) devuelve
-las fichas sin cuenta, y `robots.txt` solo excluye `/wp-admin/`.
+**Qué hay.** Una ficha por norma (5,301 entradas entre NOM y NMX el 14-12-2026; 826 son NOM) con
+clave, título, estado, fecha de publicación, fecha de entrada en vigor, dependencia, comité, el
+historial de publicaciones con su liga al DOF y las claves que cada norma canceló. El sitio es
+WordPress y su API REST pública (`/normalizacion/wp-json/wp/v2/posts`) devuelve las fichas sin
+cuenta; `robots.txt` solo excluye `/wp-admin/`.
 
-**Términos.** PLATIICA no publica términos propios; su pie de página remite a los
-[términos y condiciones de gob.mx](https://www.gob.mx/terminos). Ese texto tiene dos cláusulas que
-apuntan en sentidos distintos:
+**Términos.** PLATIICA remite a los [términos y condiciones de gob.mx](https://www.gob.mx/terminos),
+que tienen dos cláusulas que apuntan en sentidos distintos:
 
 1. La sección de obligaciones del usuario autoriza ver y descargar los materiales "solamente para
    su uso personal y no para un uso comercial", y prohíbe reproducirlos, mostrarlos públicamente o
@@ -77,19 +77,34 @@ apuntan en sentidos distintos:
    se indique lo contrario" y pide a quien la reproduzca o procese citar la dirección electrónica y
    la fecha de consulta.
 
-**Decisión.** Republicar el Catálogo (descargarlo y redistribuirlo en un repositorio público) choca
-con la primera cláusula, y el Catálogo no está publicado con una licencia de datos abiertos (no
-aparece en datos.gob.mx con Licencia de Libre Uso MX). Mientras eso no se aclare, normas-mx **no
-descarga ni republica** el Catálogo: cada norma lleva solo una liga de búsqueda
-(`catalogo_se`, por ejemplo
-`https://platiica.economia.gob.mx/normalizacion/?s=NOM-035-ENER`) para que quien consulta
-compare el estatus calculado con la ficha oficial. Enlazar no reproduce contenido.
+**Decisión (BEG, 14-12-2026): se integra.** El 14-12-2026 se cambió el primer criterio (solo
+enlazar) por integrar los datos con estas medidas, que buscan quedar dentro de la segunda cláusula
+y fuera del alcance de las restricciones; el fundamento completo está en
+[`DATA-LICENSE.md`](../DATA-LICENSE.md):
 
-**Pendiente.** [BRECHA DE DATO] Pedir a la Dirección General de Normas de la Secretaría de Economía
-que confirme si los datos del Catálogo pueden reutilizarse con atribución (o que los publique en
-datos.gob.mx). Si lo autoriza, el Catálogo daría el estado y la fecha de entrada en vigor de las
-normas anteriores a 2025, que hoy son la principal brecha del proyecto. Debe validarse con la
-propia Secretaría; este documento no constituye opinión legal.
+- **Solo hechos de NOM.** Clave, título, estado, fechas, dependencia, comité, producto, las
+  publicaciones del historial (título y liga al DOF) y las claves canceladas. Nunca el texto de una
+  norma, la concordancia internacional, la bibliografía, los PDF que aloja la Secretaría ni nada de
+  las Normas Mexicanas (NMX), que pueden tener derechos de los organismos que las elaboran.
+- **Cita en cada dato.** Cada norma lleva la liga a su ficha (`catalogo_se.ficha`) y la fecha de
+  consulta (`catalogo_se.consultado`); cada evento dice si vino del DOF archivado o del Catálogo
+  (`fuente`).
+- **Verificable en el DOF.** Lo que se toma del historial son publicaciones del DOF con su liga
+  oficial; el Catálogo sirve como índice de ellas.
+- **Sin carga para el servidor.** Una lectura por semana, una página de 100 fichas a la vez con 1.5
+  segundos entre páginas (54 peticiones), User-Agent que identifica al proyecto, sin cuenta ni
+  token, nada que `robots.txt` excluya.
+- **Retiro a petición.** Si la Secretaría pide quitar sus datos, se retiran (ver `DATA-LICENSE.md`).
+
+**Reserva.** Queda por validar si el artículo 108 de la Ley Federal del Derecho de Autor (bases de
+datos no originales) alcanza a una compilación de actos publicados en el DOF que hace una autoridad.
+El escrito para pedir a la Dirección General de Normas que confirme la reutilización está en
+[`solicitud-dgn.md`](solicitud-dgn.md). Este documento no constituye opinión legal.
+
+**Calidad de los datos.** Cinco ligas del historial traen la fecha vacía `31/12/1969` y se
+descartan; 22 fichas no traen fecha de publicación (se usa la fecha de su liga al DOF cuando la
+hay) y 4 no traen ningún dato fechado, así que no entran. Siete claves aparecen dos veces; se
+conserva la ficha modificada más recientemente.
 
 ### ROJO · SINEC
 

@@ -18,7 +18,8 @@
 </p>
 
 **normas-mx** es un catálogo abierto de las Normas Oficiales Mexicanas (NOM) armado con lo que
-publica el *Diario Oficial de la Federación* (DOF). Por cada norma junta su ciclo de vida:
+publica el *Diario Oficial de la Federación* (DOF) y con el *Catálogo Mexicano de Normas* de la
+Secretaría de Economía. Por cada norma junta su ciclo de vida:
 proyecto, respuesta a comentarios, publicación definitiva, entrada en vigor, modificaciones,
 aclaraciones, prórrogas y cancelación, cada paso con su fecha y su liga a la nota oficial. Encima de
 eso calcula un **estatus** (vigente, por entrar en vigor, en proyecto o cancelada) con reglas
@@ -36,36 +37,37 @@ publicadas en este README. GitHub Actions lo rehace cada día.
 
 ## Qué contiene
 
-Carga inicial del 14 de diciembre de 2026, con el sumario del DOF del 1 de enero de 2025 al 14 de
-diciembre de 2026:
+Carga del 14 de diciembre de 2026: el sumario del DOF del 1 de enero de 2025 al 14 de diciembre de
+2026 y las 826 fichas de NOM del Catálogo Mexicano de Normas consultadas ese día.
 
 | | |
 | --- | --- |
-| Normas (series) | **110**, de 10 dependencias |
-| Eventos en el historial | **195** (159 publicaciones del DOF y 36 entradas en vigor calculadas) |
-| Estatus | 46 vigentes, 8 por entrar en vigor, 44 en proyecto, 12 canceladas |
-| Con un proyecto de cambio en trámite | 52 |
-| Energía (SENER, ASEA, CNSNS, CRE y materia energética de otras dependencias) | **54** |
-| Con parte del ciclo anterior a 2025 | 46, marcadas `brecha_de_dato` |
+| Normas (series) | **942**, de 36 dependencias |
+| Estatus | 764 vigentes, 10 por entrar en vigor, 28 en proyecto, 140 canceladas |
+| Con actividad en el DOF desde 2025 | 110 |
+| Con ficha en el Catálogo de la SE | 789 |
+| Eventos en el historial | **3,054**: 159 notas del sumario del DOF, 2,081 publicaciones del DOF tomadas del historial de las fichas del Catálogo y 814 entradas en vigor |
+| Historial más antiguo | 14-10-1993 |
+| Con un proyecto de cambio en trámite | 60 |
+| Energía (SENER, ASEA, CNSNS, CRE y materia energética de otras dependencias) | **183** (128 vigentes, 5 por entrar en vigor, 16 en proyecto, 34 canceladas) |
 
 Los distintivos de arriba leen `data/meta.json`, así que se actualizan solos.
 
-## Cobertura: qué rango tiene historial completo
+## Cobertura: de dónde sale cada tramo
 
-normas-mx lee el archivo de [dof-diario](https://github.com/BEG-lag/dof-diario), que empieza el
-**1 de enero de 2025**.
-
-- **Historial completo:** todo lo publicado en el DOF del 1 de enero de 2025 a la última edición
-  archivada (`fuente.cobertura_hasta`). Una norma cuyo proyecto se publicó en ese rango tiene su
-  ciclo entero. Hoy son 13 normas con proyecto y publicación definitiva dentro del archivo
-  (por ejemplo, NOM-035-ENER: proyecto el 06-01-2025, respuesta a comentarios el 16-07-2025,
-  publicación el 20-08-2025 y entrada en vigor el 16-02-2026); otras 22 tienen su publicación
-  definitiva en el archivo pero su proyecto es anterior a 2025.
-- **[BRECHA DE DATO]:** todo lo anterior a 2025. Si una norma vigente se publicó en 2016 y el
-  archivo solo registra una modificación de 2025, su publicación original y su entrada en vigor no
-  están aquí. Cada norma lo dice en `brecha_de_dato` y `brecha_motivo`, y el sitio la marca.
-- Las normas que el DOF no menciona desde 2025 no aparecen. El catálogo **no** es todavía la lista
-  completa de NOM vigentes del país: es la lista de NOM con actividad en el DOF desde 2025.
+- **Desde el 1 de enero de 2025:** cada nota del sumario del DOF que menciona una NOM, leída del
+  archivo de [dof-diario](https://github.com/BEG-lag/dof-diario) hasta su última edición
+  (`fuente.cobertura_hasta`). Historial completo para todo lo publicado en ese rango.
+- **Antes de 2025:** las publicaciones que la ficha de cada norma en el **Catálogo Mexicano de
+  Normas** registra en su historial, cada una con su liga al DOF, más la fecha de publicación, la
+  de entrada en vigor, el estado y las claves que la norma canceló. Cada evento dice de qué fuente
+  vino (`fuente`: `dof_diario` o `catalogo_se`).
+- **[BRECHA DE DATO]:** lo que ninguna de las dos trae. Hoy, 462 normas no tienen a la vista el
+  proyecto que dio origen a su publicación definitiva (el Catálogo no siempre lo registra) o solo se
+  conocen porque otra norma dice que las canceló. Cada una lo dice en `brecha_de_dato` y
+  `brecha_motivo`.
+- Quedan fuera las Normas Mexicanas (NMX), que no son obligatorias, y 4 fichas del Catálogo sin
+  ningún dato fechado.
 
 ## Reglas del estatus
 
@@ -78,6 +80,13 @@ Se aplican en este orden, con la fecha de corte `estatus_al` (hora de la Ciudad 
 | **Vigente** | La publicación definitiva más reciente ya entró en vigor y no hay cancelación posterior. Si la norma es anterior a 2025, basta con que el DOF registre después un acto que la supone en vigor (modificación, aclaración, criterio de interpretación, prórroga, aviso de vigencia, programa o convocatoria que la aplica, proyecto de modificación o de cancelación) y ninguna cancelación: se marca **[SUPUESTO]**. | alta; media si es anterior a 2025 o falta la fecha de vigor |
 | **En proyecto** | Solo hay proyecto, aviso de consulta pública o respuesta a comentarios, sin publicación definitiva. | alta |
 | **Sin determinar** | El archivo la menciona pero no alcanza para decidir. **[BRECHA DE DATO]** | baja |
+
+**Catálogo de la SE.** Después se compara con el estado que la Secretaría de Economía da a la misma
+edición en su ficha. Si el cálculo es de confianza media o baja (una norma anterior a 2025 sin
+publicación definitiva a la vista, o sin fecha de entrada en vigor), manda el Catálogo
+(`estatus_regla: catalogo_se`, confianza alta). Si el cálculo es de confianza alta y no coincide, se
+conserva y se marca `discrepancia` (hoy, ninguna). Si una edición se canceló y después se publicó
+el proyecto de una nueva, la serie queda *en proyecto*.
 
 Además, `proyecto_en_curso` es `true` si hay un proyecto publicado después de la última publicación
 definitiva: una nueva edición, una modificación o una cancelación en trámite. En el sitio, el filtro
@@ -108,12 +117,13 @@ conserva en cada evento. Las normas de emergencia (`NOM-EM-`) son series aparte.
 El detalle, con semáforo, está en [`docs/fuentes.md`](docs/fuentes.md). En resumen:
 
 - **VERDE · DOF vía dof-diario:** el sumario diario desde 2025 y el texto de cada nota en SIDOF.
-- **AMARILLO · Catálogo Mexicano de Normas** (Secretaría de Economía, hoy en
-  [PLATIICA](https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/)): técnicamente
-  legible, pero sus términos (los de gob.mx) limitan la descarga a uso personal y no comercial y
-  prohíben redistribuir. Por eso **no se copia**: cada norma trae solo una liga de búsqueda al
-  Catálogo (`catalogo_se`) para cotejar. Queda pendiente pedir a la Dirección General de Normas que
-  confirme si sus datos pueden reutilizarse. **[BRECHA DE DATO]**
+- **VERDE (con reserva) · Catálogo Mexicano de Normas** (Secretaría de Economía, hoy en
+  [PLATIICA](https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/)): se lee
+  cada semana por su API pública. Se toman solo hechos de cada NOM, con la liga a su ficha y la
+  fecha de consulta, como piden los términos de gob.mx. El fundamento, la reserva sobre el artículo
+  108 de la LFDA y el procedimiento de retiro están en [`DATA-LICENSE.md`](DATA-LICENSE.md); el
+  borrador del escrito a la Dirección General de Normas, en
+  [`docs/solicitud-dgn.md`](docs/solicitud-dgn.md).
 - **ROJO · SINEC:** el dominio anterior del Catálogo ya no resuelve.
 
 ## Usa los datos
@@ -124,6 +134,7 @@ El detalle, con semáforo, está en [`docs/fuentes.md`](docs/fuentes.md). En res
 | [`data/normas.csv`](data/normas.csv) | Una fila por norma, para hojas de cálculo |
 | [`data/eventos.csv`](data/eventos.csv) | Una fila por evento del historial |
 | [`data/vigor.json`](data/vigor.json) | La frase de entrada en vigor leída de cada publicación |
+| [`data/catalogo_se.json`](data/catalogo_se.json) | Los hechos de cada ficha de NOM del Catálogo, con su liga y fecha de consulta |
 | [`data/meta.json`](data/meta.json) | Totales y cobertura |
 
 ```bash
@@ -137,7 +148,9 @@ curl -s https://raw.githubusercontent.com/BEG-lag/normas-mx/main/data/normas.jso
 ```
 
 Cada evento trae `fecha`, `tipo`, `clave`, el título tal cual lo publicó el DOF, la dependencia, la
-liga oficial (`url`) y el número de nota de SIDOF. Los eventos de tipo `entrada_en_vigor` son
+liga oficial (`url`), el número de nota de SIDOF y su `fuente`. Cada norma trae además
+`catalogo_se` (estado, fechas, comité y producto según su ficha, con `ficha` y `consultado`),
+`catalogo_se_url` y `discrepancia`. Los eventos de tipo `entrada_en_vigor` son
 calculados (`"derivado": true`) y su `detalle` cita la frase del transitorio.
 
 **Tipos de evento:** `proyecto`, `proyecto_modificacion`, `proyecto_cancelacion`,
@@ -149,7 +162,8 @@ calculados (`"derivado": true`) y su `detalle` cita la frase del transitorio.
 
 HTML, CSS y JavaScript simples en [`docs/`](docs), sin compilación ni scripts de terceros. Busca por
 clave o palabras (sin acentos ni mayúsculas), filtra por **dependencia**, **sector** y **estatus**,
-y abre el historial de cada norma con sus ligas al DOF. La vista de **energía** resume las normas
+y por **actividad** (solo las que aparecen en el DOF desde 2025), y abre el historial de cada norma
+con sus ligas al DOF y a su ficha del Catálogo. La vista de **energía** resume las normas
 del sector, las próximas entradas en vigor y los proyectos en trámite, y liga a
 [radar-energia](https://beg-lag.github.io/radar-energia/) (`?q=NOM-...`) las normas con
 publicaciones dentro de su archivo, que empieza el 20-08-2026. En español e inglés, con
@@ -174,6 +188,7 @@ flowchart LR
 | --- | --- | --- |
 | `30 15 * * *` | 09:30 | después de que dof-diario guarda la edición matutina (08:15) |
 | `30 5 * * *` | 23:30 | después de que guarda las vespertinas (22:15) |
+| `0 16 * * 1` | lunes 10:00 | vuelve a leer el Catálogo Mexicano de Normas (`normas-mx catalogo`) |
 
 Aunque no haya notas nuevas, el estatus se recalcula cada día: una norma pasa sola de *por entrar en
 vigor* a *vigente* cuando llega su fecha.
@@ -183,6 +198,7 @@ vigor* a *vigente* cuando llega su fecha.
 ```bash
 git clone https://github.com/BEG-lag/dof-diario ../dof-diario
 uv sync
+uv run normas-mx catalogo                                # lee el Catálogo de la SE (opcional)
 uv run normas-mx build --fetch --dof-dir ../dof-diario   # lee en SIDOF solo lo nuevo
 uv run pytest                                            # pruebas + validación del dataset
 python -m http.server 8000 --directory docs              # abre http://localhost:8000
@@ -196,6 +212,7 @@ src/normas_mx/
   clasifica.py   tipo de acto de cada nota y normas que cancela
   vigor.py       frase de entrada en vigor y cálculo de la fecha
   catalogo.py    une por serie, ordena el historial y calcula el estatus
+  catalogo_se.py lee las fichas de NOM del Catálogo Mexicano de Normas
   etiquetas.py   dependencias, sectores y materia energética
   sidof.py       cliente SIDOF: secuencial, reintentos, User-Agent
   cli.py         normas-mx build
@@ -207,15 +224,21 @@ tests/           pruebas con notas reales del DOF y validación del dataset
 
 ## Límites conocidos
 
-- Todo sale de los **títulos** del sumario más el primer transitorio. Si una norma se cancela en el
-  cuerpo de otra sin decirlo en el título, el catálogo no lo ve.
+- Lo que sale del DOF desde 2025 se basa en los **títulos** del sumario más el primer transitorio:
+  si una norma se cancela en el cuerpo de otra sin decirlo en el título, el cálculo no lo ve (el
+  Catálogo suele corregirlo después).
+- Antes de 2025, el historial es el que registra cada ficha del Catálogo; no siempre incluye el
+  proyecto ni las aclaraciones. **[BRECHA DE DATO]**
 - El cálculo de días hábiles no descuenta días inhábiles oficiales. **[ESTIMADO]**
 - La vigencia de las normas de emergencia se calcula en seis meses más una prórroga; si un
   instrumento fija otro plazo, hay que leerlo. **[ESTIMADO]**
-- Las normas sin actividad en el DOF desde 2025 no están. **[BRECHA DE DATO]**
+- Algunas fichas del Catálogo marcan *Pendiente* normas de 1999 a 2001 sin fecha de entrada en
+  vigor; se respeta ese estado.
 
 ## Licencia
 
-Código bajo [MIT](LICENSE). Datos en dominio público ([CC0 1.0](DATA-LICENSE.md)); los textos del
-DOF no son objeto de derecho de autor. Hecho por Benjamín Esponda García ·
+Código bajo [MIT](LICENSE). Lo que agrega el proyecto, en dominio público
+([CC0 1.0](DATA-LICENSE.md)); los textos del DOF no son objeto de derecho de autor; los hechos del
+Catálogo de la SE se publican con atribución, liga y fecha de consulta. Detalle en
+[`DATA-LICENSE.md`](DATA-LICENSE.md). Hecho por Benjamín Esponda García ·
 [pivotek.mx](https://pivotek.mx).

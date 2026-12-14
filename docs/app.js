@@ -11,11 +11,12 @@
     "hero.kicker": "Open catalog · rebuilt daily",
     "hero.title": "Mexico's official standards (NOM), <em>with their history.</em>",
     "hero.lede": "Every <strong>Norma Oficial Mexicana</strong> that appears in the <strong>Diario Oficial de la Federación</strong>: draft, response to comments, final publication, entry into force, amendments, corrections, extensions and cancellation, each step with its date and a link to the official gazette.",
-    "hero.coverage": "Complete history since <b>1 January 2025</b>. Anything earlier is <span class=\"tag\">[BRECHA DE DATO]</span> (data gap) and each affected standard says so.",
+    "hero.coverage": "Since <b>1 January 2025</b>, every publication comes from the archived DOF table of contents. Earlier steps come from the Secretaría de Economía's <b>Catálogo Mexicano de Normas</b>, each with its DOF link; what neither source has is flagged <span class=\"tag\">[BRECHA DE DATO]</span> (data gap).",
     "tile.norms": "standards", "tile.inForce": "in force", "tile.drafts": "drafts", "tile.through": "DOF read through",
     "catalog.heading": "Catalog", "search.label": "Code or words",
     "search.placeholder": "NOM-035-ENER, natural gas, labeling…",
     "filter.agency": "Agency", "filter.sector": "Sector", "filter.status": "Status", "filter.all": "All", "filter.reset": "Clear",
+    "filter.activity": "Activity", "filter.allNorms": "All", "filter.dof": "In the DOF since 2025",
     "search.hint": "Accents and case are ignored. The <b>Draft</b> filter also includes standards in force with a pending draft amendment.",
     "status.loading": "Loading the catalog…", "results.more": "Show more",
     "energy.heading": "Energy",
@@ -28,12 +29,12 @@
     "rules.soon": "Published in the DOF with an entry-into-force date after today. The date comes from the first transitory article: <i>N calendar days</i> are added to the publication date; business days only skip weekends and are flagged <span class=\"tag\">[ESTIMADO]</span> (estimate).",
     "rules.draft": "Only a draft, public consultation notice or response to comments, with no final publication. The <b>draft in progress</b> flag also marks standards in force with a later draft.",
     "rules.cancel": "There is a cancellation notice, or a new standard says it cancels it and is already in force (replacement), or it is an emergency standard that reached six months, plus six if extended (<span class=\"tag\">[ESTIMADO]</span>).",
-    "rules.note": "Old agency codes are merged with the new ones (SCFI with SE, SCT with SICT, SAGARPA with SAG) to follow one series; the original code is kept. Each standard links to the Secretaría de Economía's <a href=\"https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/\">Catálogo Mexicano de Normas</a> for cross-checking; its data is not copied (see <a href=\"https://github.com/BEG-lag/normas-mx/blob/main/docs/fuentes.md\">sources</a>).",
+    "rules.note": "<b>Catálogo Mexicano de Normas.</b> When the computation from publications has medium or low confidence (a pre-2025 standard with no final publication in view, or no entry-into-force date), the status the Secretaría de Economía gives the same edition in its <a href=\"https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/\">Catálogo</a> prevails. If the computation has high confidence and disagrees, it is kept and the discrepancy is noted. Old agency codes are merged with the new ones (SCFI with SE, SCT with SICT, SAGARPA with SAG) to follow one series; the original code is kept. See <a href=\"https://github.com/BEG-lag/normas-mx/blob/main/docs/fuentes.md\">sources</a>.",
     "data.heading": "Use the data", "data.json": "One JSON with everything", "data.jsonNote": "Each standard with its status, editions and full history.",
     "data.csv": "Two CSVs for spreadsheets", "data.csvNote": "One row per standard and one row per event.",
-    "data.source": "Where it comes from", "data.sourceNote": "From the table of contents archived by <a href=\"https://github.com/BEG-lag/dof-diario\">dof-diario</a> and the text of each standard in SIDOF. Rebuilt daily by GitHub Actions.",
+    "data.source": "Where it comes from", "data.sourceNote": "From the table of contents archived by <a href=\"https://github.com/BEG-lag/dof-diario\">dof-diario</a>, the text of each standard in SIDOF and the records of the Catálogo Mexicano de Normas. Rebuilt daily; the Catálogo is read again every week.",
     "footer.disclaimer": "Independent, unofficial project. Not legal advice. The only official version is the one published in the Diario Oficial de la Federación; the status is a computation and must be checked with the standardizing authority.",
-    "footer.source": "Data from the DOF table of contents (public SIDOF API, Secretaría de Gobernación) via <a href=\"https://github.com/BEG-lag/dof-diario\">dof-diario</a>. <a href=\"https://github.com/BEG-lag/normas-mx\">Code and data on GitHub</a>.",
+    "footer.source": "Data from the DOF table of contents (public SIDOF API, Secretaría de Gobernación) via <a href=\"https://github.com/BEG-lag/dof-diario\">dof-diario</a> and from the <a href=\"https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/\">Catálogo Mexicano de Normas</a> (Secretaría de Economía), cited with its consultation date. <a href=\"https://github.com/BEG-lag/normas-mx\">Code and data on GitHub</a>.",
     "footer.more": "more tools"
   };
   var ES = {};
@@ -59,7 +60,8 @@
       none: "Ninguna norma coincide con los filtros.",
       error: "No se pudo cargar el catálogo. Recarga la página.",
       history: function (n) { return "Historial: " + n + (n === 1 ? " paso" : " pasos"); },
-      dof: "DOF", se: "Catálogo SE", radar: "radar-energia", copy: "Copiar liga", copied: "Copiada",
+      dof: "DOF", se: "Ficha en el Catálogo SE", seSearch: "Buscar en el Catálogo SE", radar: "radar-energia", copy: "Copiar liga", copied: "Copiada",
+      via: "vía Catálogo SE", discrepancy: "discrepancia con el Catálogo", seState: "Catálogo SE", consulted: "consultado",
       derived: "calculado", project: "proyecto en curso", emergency: "emergencia", gap: "[BRECHA DE DATO]",
       untitled: "Título no disponible en el sumario del DOF. [BRECHA DE DATO]",
       published: "Publicada", inForce: "En vigor", entersForce: "Entra en vigor", expires: "Vence",
@@ -73,7 +75,8 @@
       none: "No standard matches the filters.",
       error: "The catalog could not be loaded. Reload the page.",
       history: function (n) { return "History: " + n + (n === 1 ? " step" : " steps"); },
-      dof: "DOF", se: "SE catalog", radar: "radar-energia", copy: "Copy link", copied: "Copied",
+      dof: "DOF", se: "SE catalog record", seSearch: "Search the SE catalog", radar: "radar-energia", copy: "Copy link", copied: "Copied",
+      via: "via SE catalog", discrepancy: "differs from the SE catalog", seState: "SE catalog", consulted: "consulted",
       derived: "computed", project: "draft in progress", emergency: "emergency", gap: "[BRECHA DE DATO]",
       untitled: "Title not available in the DOF table of contents. [BRECHA DE DATO]",
       published: "Published", inForce: "In force", entersForce: "Enters into force", expires: "Expires",
@@ -85,7 +88,7 @@
   };
 
   var $ = function (id) { return document.getElementById(id); };
-  var q = $("q"), dep = $("dep"), sec = $("sec"), est = $("est"), form = $("filtros");
+  var q = $("q"), dep = $("dep"), sec = $("sec"), est = $("est"), act = $("act"), form = $("filtros");
   var results = $("results"), count = $("count"), more = $("more"), share = $("share");
   var lang = "es", data = null, shown = PAGE, matches = [];
 
@@ -184,7 +187,8 @@
 
   function haystack(n) {
     if (!n._f) {
-      n._f = fold([n.serie, n.clave, n.titulo, n.dependencia, n.autoridad].concat(n.ediciones.map(function (e) { return e.clave; })).concat(n.eventos.map(function (e) { return e.titulo; })).join(" "));
+      var se = n.catalogo_se || {};
+      n._f = fold([n.serie, n.clave, n.titulo, n.dependencia, n.autoridad, se.producto, se.comite, se.dependencia].concat(n.ediciones.map(function (e) { return e.clave; })).concat(n.eventos.map(function (e) { return e.titulo; })).join(" "));
     }
     return n._f;
   }
@@ -193,6 +197,7 @@
     var ws = words(q.value);
     matches = data.normas.filter(function (n) {
       if (dep.value && n.dependencia !== dep.value) { return false; }
+      if (act.value === "dof" && n.fuentes.indexOf("dof_diario") === -1) { return false; }
       if (sec.value && n.sectores.indexOf(sec.value) === -1) { return false; }
       if (est.value) {
         var ok = n.estatus === est.value || (est.value === "en_proyecto" && n.proyecto_en_curso);
@@ -206,7 +211,7 @@
 
   function syncUrl() {
     var params = new URLSearchParams(window.location.search);
-    [["q", q.value.trim()], ["dep", dep.value], ["sec", sec.value], ["est", est.value]].forEach(function (p) {
+    [["q", q.value.trim()], ["dep", dep.value], ["sec", sec.value], ["est", est.value], ["act", act.value]].forEach(function (p) {
       if (p[1]) { params.set(p[0], p[1]); } else { params.delete(p[0]); }
     });
     var s = params.toString();
@@ -229,6 +234,7 @@
     if (e.por) { extra.push(t.by + " " + esc(e.por)); }
     if (e.surte_efectos) { extra.push(t.effect + " " + fecha(e.surte_efectos)); }
     if (e.derivado) { extra.push(t.derived); }
+    if (e.fuente === "catalogo_se") { extra.push("<span class=\"via\">" + t.via + "</span>"); }
     return "<li class=\"" + claseEvento(e.tipo) + "\"><div class=\"ev\"><time datetime=\"" + e.fecha + "\">" + fecha(e.fecha) + "</time>" +
       "<span class=\"tipo\">" + esc(tipoLabel(e.tipo)) + "</span>" +
       "<a href=\"" + esc(e.url) + "\" rel=\"noopener\">" + t.dof + "</a>" +
@@ -251,8 +257,9 @@
     chips.unshift("<button type=\"button\" class=\"chip\" data-dep=\"" + esc(n.dependencia) + "\">" + esc(n.dependencia) + "</button>");
     if (n.proyecto_en_curso && n.estatus !== "en_proyecto") { chips.push("<span class=\"chip info\">" + t.project + "</span>"); }
     if (n.emergencia) { chips.push("<span class=\"chip info\">" + t.emergency + "</span>"); }
+    if (n.discrepancia) { chips.push("<span class=\"chip warn\">" + t.discrepancy + "</span>"); }
     if (n.brecha_de_dato) { chips.push("<span class=\"chip warn\" title=\"" + esc(n.brecha_motivo) + "\">" + t.gap + "</span>"); }
-    var links = "<a href=\"" + esc(n.catalogo_se) + "\" rel=\"noopener\">" + t.se + "</a>";
+    var links = "<a href=\"" + esc(n.catalogo_se_url) + "\" rel=\"noopener\">" + (n.catalogo_se ? t.se : t.seSearch) + "</a>";
     if (n.radar_energia) { links += "<a href=\"" + esc(n.radar_energia) + "\">" + t.radar + "</a>"; }
     links += "<button type=\"button\" class=\"chip\" data-copy=\"" + esc(n.serie) + "\">" + t.copy + "</button>";
     return "<li class=\"norma\" id=\"" + esc(n.serie) + "\">" +
@@ -261,6 +268,7 @@
       "<span class=\"conf\">" + CONF[lang][n.confianza] + "</span></div>" +
       (n.titulo ? "<h3>" + mark(n.titulo, ws) + "</h3>" : "<h3 class=\"sin\">" + t.untitled + "</h3>") +
       "<p class=\"detalle\">" + (fechas.length ? esc(fechas.join(" · ")) + ". " : "") + (conFechas ? "" : esc(n.estatus_detalle)) + "</p>" +
+      (n.catalogo_se ? "<p class=\"detalle\">" + t.seState + ": " + esc(n.catalogo_se.estado || "") + (n.catalogo_se.producto ? " · " + esc(n.catalogo_se.producto) : "") + " (" + t.consulted + " " + fecha(n.catalogo_se.consultado) + ")</p>" : "") +
       "<div class=\"chips\">" + chips.join("") + "</div>" +
       "<details class=\"hist\"><summary>" + t.history(n.eventos.length) + "</summary><ol class=\"timeline\">" +
       n.eventos.map(evento).join("") + "</ol>" +
@@ -318,7 +326,7 @@
   }
 
   function go(serie) {
-    q.value = ""; dep.value = ""; sec.value = ""; est.value = "";
+    q.value = ""; dep.value = ""; sec.value = ""; est.value = ""; act.value = "";
     shown = data.normas.length;
     render();
     var el = document.getElementById(serie);
@@ -336,13 +344,13 @@
 
   var timer = null;
   q.addEventListener("input", function () { window.clearTimeout(timer); timer = window.setTimeout(function () { shown = PAGE; render(); }, 120); });
-  [dep, sec, est].forEach(function (el) { el.addEventListener("change", function () { shown = PAGE; render(); }); });
+  [dep, sec, est, act].forEach(function (el) { el.addEventListener("change", function () { shown = PAGE; render(); }); });
   form.addEventListener("submit", function (ev) { ev.preventDefault(); });
   form.addEventListener("reset", function () { window.setTimeout(function () { shown = PAGE; render(); }, 0); });
   more.addEventListener("click", function () { shown += PAGE; render(); });
   $("lang").addEventListener("click", function () { lang = lang === "en" ? "es" : "en"; store("normas-lang", lang); applyLang(); });
   $("ver-energia").addEventListener("click", function () {
-    q.value = ""; dep.value = ""; est.value = ""; sec.value = "energia"; shown = PAGE; render();
+    q.value = ""; dep.value = ""; est.value = ""; act.value = ""; sec.value = "energia"; shown = PAGE; render();
     $("catalogo").scrollIntoView();
   });
 
@@ -351,7 +359,7 @@
     if (!el || !data) { return; }
     if (el.hasAttribute("data-go")) { ev.preventDefault(); go(el.getAttribute("data-go")); return; }
     if (el.hasAttribute("data-energy")) {
-      q.value = ""; dep.value = ""; sec.value = "energia"; est.value = el.getAttribute("data-energy"); shown = PAGE; render();
+      q.value = ""; dep.value = ""; act.value = ""; sec.value = "energia"; est.value = el.getAttribute("data-energy"); shown = PAGE; render();
       $("catalogo").scrollIntoView();
       return;
     }
@@ -390,6 +398,7 @@
       dep.value = params.get("dep") || "";
       sec.value = params.get("sec") || "";
       est.value = params.get("est") || "";
+      act.value = params.get("act") || "";
       tiles();
       energy();
       var hash = decodeURIComponent(window.location.hash.slice(1));

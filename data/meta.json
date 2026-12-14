@@ -4,18 +4,26 @@
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-14"
+  "cobertura_hasta": "2026-12-14",
+  "catalogo_se": {
+   "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
+   "consultado": "2026-12-14",
+   "fichas_nom": 826
+  }
  },
  "totales": {
-  "normas": 110,
-  "eventos": 195,
+  "normas": 942,
+  "eventos": 3054,
   "por_estatus": {
-   "vigente": 46,
-   "por_entrar_en_vigor": 8,
-   "en_proyecto": 44,
-   "cancelada": 12,
+   "vigente": 764,
+   "por_entrar_en_vigor": 10,
+   "en_proyecto": 28,
+   "cancelada": 140,
    "sin_determinar": 0
   },
-  "energia": 54
+  "energia": 183,
+  "con_actividad_en_dof": 110,
+  "con_ficha_se": 789,
+  "discrepancias": 0
  }
 }

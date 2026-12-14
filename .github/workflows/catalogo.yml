@@ -1,0 +1,67 @@
+name: Catálogo SE
+
+# Lee las fichas de NOM del Catálogo Mexicano de Normas una vez por semana (lunes 10:00 en la
+# Ciudad de México) y rehace el catálogo. 54 peticiones con 1.5 s entre ellas.
+on:
+  schedule:
+    - cron: "0 16 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-catalog
+  cancel-in-progress: false
+
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check out the DOF archive (BEG-lag/dof-diario, data only)
+        uses: actions/checkout@v7
+        with:
+          repository: BEG-lag/dof-diario
+          path: dof-diario
+          sparse-checkout: data
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Read the Catálogo Mexicano de Normas
+        run: uv run --frozen normas-mx catalogo
+
+      - name: Rebuild the catalog
+        run: uv run --frozen normas-mx build --fetch --dof-dir dof-diario
+
+      - name: Validate
+        run: uv run --frozen pytest -q
+
+      - name: Commit if anything changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          fichas=$(jq -r .fuente.catalogo_se.fichas_nom data/meta.json)
+          git commit -m "chore(data): refresh Catálogo Mexicano de Normas (${fichas} NOM records)"
+          git pull --rebase origin main
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: catalogo
+    if: needs.catalogo.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

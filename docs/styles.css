@@ -107,7 +107,7 @@ h2::before { content: ""; width: 18px; height: 1px; background: var(--lime); }
 }
 .search-row input::placeholder { color: #626a7a; }
 .search-row input:focus { border-color: var(--lime); outline: none; box-shadow: 0 0 0 3px rgba(207, 255, 69, 0.15); }
-.filters { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 10px; margin-top: 12px; align-items: end; }
+.filters { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr auto; gap: 10px; margin-top: 12px; align-items: end; }
 .filters label { display: grid; gap: 4px; font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; min-width: 0; }
 .filters select {
   font: inherit; font-size: 13px; color: var(--paper); background: var(--ink);
@@ -172,6 +172,7 @@ details.hist[open] summary::before { content: "- "; }
 .timeline time { font-family: var(--mono); font-size: 12px; color: var(--paper); }
 .timeline .tipo { font-weight: 600; color: var(--paper); }
 .timeline .titulo { color: var(--muted); margin: 2px 0 0; overflow-wrap: anywhere; }
+.timeline .via { font-size: 11px; color: var(--amber); }
 .timeline .nota-det { color: #7d8595; font-size: 12px; margin: 2px 0 0; overflow-wrap: anywhere; }
 .more { display: flex; justify-content: center; margin-top: 16px; }
 .empty { color: var(--muted); font-family: var(--sans); padding: 24px; text-align: center; border: 1px dashed var(--line); border-radius: 12px; list-style: none; }

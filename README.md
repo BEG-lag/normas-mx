@@ -19,7 +19,8 @@
 
 **normas-mx** is an open catalog of Mexico's mandatory technical standards, the *Normas Oficiales
 Mexicanas* (NOM), built from what the *Diario Oficial de la Federación* (DOF, the official federal
-gazette) publishes. For each standard it gathers the life cycle: draft, response to public
+gazette) publishes and from the Secretaría de Economía's *Catálogo Mexicano de Normas*. For each
+standard it gathers the life cycle: draft, response to public
 comments, final publication, entry into force, amendments, corrections, extensions and
 cancellation, each step with its date and a link to the official note. On top of that it computes a
 **status** (in force, not yet in force, draft or cancelled) with rules documented below. GitHub
@@ -37,37 +38,35 @@ Actions rebuilds it every day.
 
 ## What it contains
 
-Initial load on 14 December 2026, from the DOF table of contents of 1 January 2025 through
-14 December 2026:
+Load of 14 December 2026: the DOF table of contents from 1 January 2025 through 14 December 2026
+and the 826 NOM records of the Catálogo Mexicano de Normas consulted that day.
 
 | | |
 | --- | --- |
-| Standards (series) | **110**, from 10 agencies |
-| History events | **195** (159 DOF publications and 36 computed entries into force) |
-| Status | 46 in force, 8 not yet in force, 44 drafts, 12 cancelled |
-| With a pending draft change | 52 |
-| Energy (SENER, ASEA, CNSNS, CRE and energy topics from other agencies) | **54** |
-| With part of their cycle before 2025 | 46, flagged `brecha_de_dato` |
+| Standards (series) | **942**, from 36 agencies |
+| Status | 764 in force, 10 not yet in force, 28 drafts, 140 cancelled |
+| With DOF activity since 2025 | 110 |
+| With a record in the SE catalog | 789 |
+| History events | **3,054**: 159 DOF table-of-contents notes, 2,081 DOF publications taken from the catalog records' history and 814 entries into force |
+| Oldest history | 1993-10-14 |
+| With a pending draft change | 60 |
+| Energy (SENER, ASEA, CNSNS, CRE and energy topics from other agencies) | **183** (128 in force, 5 not yet in force, 16 drafts, 34 cancelled) |
 
 The badges above read `data/meta.json`, so they update themselves.
 
-## Coverage: which range has a complete history
+## Coverage: where each stretch comes from
 
-normas-mx reads the archive kept by [dof-diario](https://github.com/BEG-lag/dof-diario), which
-starts on **1 January 2025**.
-
-- **Complete history:** everything the DOF published from 1 January 2025 to the last archived
-  edition (`fuente.cobertura_hasta`). A standard whose draft was published in that range has its
-  whole cycle. Today 13 standards have both their draft and their final publication in the archive
-  (for example NOM-035-ENER: draft on 2025-01-06, response to comments on 2025-07-16, publication
-  on 2025-08-20, in force on 2026-02-16); another 22 have their final publication in the archive
-  but a draft from before 2025.
-- **[BRECHA DE DATO] (data gap):** anything before 2025. If a standard in force was published in
-  2016 and the archive only records a 2025 amendment, its original publication and entry into force
-  are not here. Each standard says so in `brecha_de_dato` and `brecha_motivo`, and the site flags
-  it.
-- Standards the DOF has not mentioned since 2025 are not included. The catalog is **not** yet the
-  complete list of NOMs in force: it is the list of NOMs with DOF activity since 2025.
+- **Since 1 January 2025:** every DOF table-of-contents note that mentions a NOM, read from the
+  [dof-diario](https://github.com/BEG-lag/dof-diario) archive through its last edition
+  (`fuente.cobertura_hasta`). Complete history for everything published in that range.
+- **Before 2025:** the publications that each standard's record in the **Catálogo Mexicano de
+  Normas** lists in its history, each with its DOF link, plus publication date, entry-into-force
+  date, status and the codes the standard cancelled. Each event says where it came from (`fuente`:
+  `dof_diario` or `catalogo_se`).
+- **[BRECHA DE DATO] (data gap):** what neither source has. Today 462 standards lack the draft that
+  led to their final publication (the catalog does not always list it) or are only known because
+  another standard says it cancelled them. Each says so in `brecha_de_dato` and `brecha_motivo`.
+- Voluntary standards (NMX) are left out, as are 4 catalog records with no dated data at all.
 
 ## Status rules
 
@@ -80,6 +79,13 @@ Applied in this order, as of the cut-off date `estatus_al` (Mexico City time):
 | **vigente** (in force) | The latest final publication is already in force and nothing cancelled it. For standards older than 2025 it is enough that the DOF later records an act that presumes it is in force (amendment, correction, interpretation, extension, notice that it remains in force, a program or call that applies it, a draft amendment or cancellation) and no cancellation; it is flagged **[SUPUESTO]** (assumption). | high; medium if older than 2025 or the date is missing |
 | **en_proyecto** (draft) | Only a draft, public consultation notice or response to comments, with no final publication. | high |
 | **sin_determinar** (undetermined) | Mentioned, but not enough to decide. **[BRECHA DE DATO]** | low |
+
+**SE catalog.** The result is then compared with the status the Secretaría de Economía gives the
+same edition in its record. If the computation has medium or low confidence (a pre-2025 standard
+with no final publication in view, or no entry-into-force date), the catalog prevails
+(`estatus_regla: catalogo_se`, high confidence). If the computation has high confidence and
+disagrees, it is kept and flagged `discrepancia` (none today). If an edition was cancelled and a
+draft of a new one was published afterwards, the series is *en_proyecto*.
 
 `proyecto_en_curso` is `true` when a draft was published after the latest final publication: a new
 edition, an amendment or a cancellation in progress. On the site, the *Draft* filter includes those
@@ -112,13 +118,14 @@ Details, with a traffic light, in [`docs/fuentes.md`](docs/fuentes.md). In short
 
 - **GREEN · DOF via dof-diario:** the daily table of contents since 2025 and each note's text in
   SIDOF.
-- **YELLOW · Catálogo Mexicano de Normas** (Secretaría de Economía, now on
-  [PLATIICA](https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/)):
-  technically readable, but its terms (gob.mx's) limit downloads to personal, non-commercial use and
-  forbid redistribution. So it is **not copied**: each standard only carries a search link to the
-  Catálogo (`catalogo_se`) for cross-checking. Asking the Dirección General de Normas to confirm
-  whether its data may be reused is pending. **[BRECHA DE DATO]**
-- **RED · SINEC:** the Catálogo's former domain no longer resolves.
+- **GREEN (with a caveat) · Catálogo Mexicano de Normas** (Secretaría de Economía, now on
+  [PLATIICA](https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/)): read
+  weekly through its public API. Only facts about each NOM are taken, with the link to its record
+  and the consultation date, as the gob.mx terms ask. The legal basis, the caveat about article 108
+  of the Ley Federal del Derecho de Autor and the takedown procedure are in
+  [`DATA-LICENSE.md`](DATA-LICENSE.md); the draft letter to the Dirección General de Normas is in
+  [`docs/solicitud-dgn.md`](docs/solicitud-dgn.md).
+- **RED · SINEC:** the catalog's former domain no longer resolves.
 
 ## Use the data
 
@@ -128,6 +135,7 @@ Details, with a traffic light, in [`docs/fuentes.md`](docs/fuentes.md). In short
 | [`data/normas.csv`](data/normas.csv) | One row per standard, for spreadsheets |
 | [`data/eventos.csv`](data/eventos.csv) | One row per history event |
 | [`data/vigor.json`](data/vigor.json) | The entry-into-force phrase read from each publication |
+| [`data/catalogo_se.json`](data/catalogo_se.json) | The facts of each NOM record in the SE catalog, with its link and consultation date |
 | [`data/meta.json`](data/meta.json) | Totals and coverage |
 
 ```bash
@@ -142,7 +150,9 @@ curl -s https://raw.githubusercontent.com/BEG-lag/normas-mx/main/data/normas.jso
 
 Field names and labels are in Spanish, as in the DOF. Each event has `fecha` (date), `tipo` (type),
 `clave` (code), the title exactly as the DOF published it, the agency, the official link (`url`) and
-the SIDOF note number. Events of type `entrada_en_vigor` are computed (`"derivado": true`) and their
+the SIDOF note number and its `fuente` (source). Each standard also has `catalogo_se` (status,
+dates, committee and product per its record, with `ficha` and `consultado`), `catalogo_se_url` and
+`discrepancia`. Events of type `entrada_en_vigor` are computed (`"derivado": true`) and their
 `detalle` quotes the transitory phrase.
 
 **Event types:** `proyecto`, `proyecto_modificacion`, `proyecto_cancelacion`,
@@ -154,7 +164,8 @@ the SIDOF note number. Events of type `entrada_en_vigor` are computed (`"derivad
 
 Plain HTML, CSS and JavaScript in [`docs/`](docs), no build step and no third-party scripts. Search
 by code or words (accents and case ignored), filter by **agency**, **sector** and **status**, and
-open each standard's history with links to the DOF. The **energy** view summarizes the sector's
+**activity** (only those in the DOF since 2025), and open each standard's history with links to the
+DOF and to its catalog record. The **energy** view summarizes the sector's
 standards, upcoming entries into force and drafts in progress, and links to
 [radar-energia](https://beg-lag.github.io/radar-energia/) (`?q=NOM-...`) the standards with
 publications inside its archive, which starts on 2026-08-20. Spanish and English,
@@ -179,6 +190,7 @@ flowchart LR
 | --- | --- | --- |
 | `30 15 * * *` | 09:30 | after dof-diario stores the morning edition (08:15) |
 | `30 5 * * *` | 23:30 | after it stores the evening editions (22:15) |
+| `0 16 * * 1` | Monday 10:00 | reads the Catálogo Mexicano de Normas again (`normas-mx catalogo`) |
 
 Even with no new notes, status is recomputed daily: a standard moves from *not yet in force* to
 *in force* on its own when its date arrives.
@@ -188,6 +200,7 @@ Even with no new notes, status is recomputed daily: a standard moves from *not y
 ```bash
 git clone https://github.com/BEG-lag/dof-diario ../dof-diario
 uv sync
+uv run normas-mx catalogo                                # reads the SE catalog (optional)
 uv run normas-mx build --fetch --dof-dir ../dof-diario   # reads only new texts from SIDOF
 uv run pytest                                            # tests + dataset validation
 python -m http.server 8000 --directory docs              # open http://localhost:8000
@@ -201,6 +214,7 @@ src/normas_mx/
   clasifica.py   type of act of each note and the standards it cancels
   vigor.py       entry-into-force phrase and date computation
   catalogo.py    groups by series, orders the history and computes status
+  catalogo_se.py reads the NOM records of the Catálogo Mexicano de Normas
   etiquetas.py   agencies, sectors and energy topics
   sidof.py       SIDOF client: sequential, retries, User-Agent
   cli.py         normas-mx build
@@ -212,15 +226,19 @@ tests/           tests with real DOF notes and dataset validation
 
 ## Known limits
 
-- Everything comes from the table of contents **titles** plus the first transitory article. If a
-  standard is cancelled in the body of another one without saying so in the title, the catalog does
-  not see it.
+- What comes from the DOF since 2025 relies on table-of-contents **titles** plus the first
+  transitory article: if a standard is cancelled in the body of another without saying so in the
+  title, the computation misses it (the catalog usually corrects it later).
+- Before 2025, history is what each catalog record lists; it does not always include the draft or
+  corrections. **[BRECHA DE DATO]**
 - Business-day arithmetic ignores official holidays. **[ESTIMADO]**
-- Emergency standards are assumed to last six months plus one extension; if an instrument sets a
-  different term, read it. **[ESTIMADO]**
-- Standards with no DOF activity since 2025 are missing. **[BRECHA DE DATO]**
+- Emergency standards are assumed to last six months plus one extension. **[ESTIMADO]**
+- A few catalog records mark 1999 to 2001 standards as *Pendiente* with no entry-into-force date;
+  that status is kept.
 
 ## License
 
-Code under [MIT](LICENSE). Data in the public domain ([CC0 1.0](DATA-LICENSE.md)); DOF texts are not
-subject to copyright. Made by Benjamín Esponda García · [pivotek.mx](https://pivotek.mx).
+Code under [MIT](LICENSE). What this project adds is in the public domain
+([CC0 1.0](DATA-LICENSE.md)); DOF texts are not subject to copyright; facts from the SE catalog are
+published with attribution, link and consultation date. Details in
+[`DATA-LICENSE.md`](DATA-LICENSE.md). Made by Benjamín Esponda García · [pivotek.mx](https://pivotek.mx).
