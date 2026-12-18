@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-17",
+ "estatus_al": "2026-12-18",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-17",
+  "cobertura_hasta": "2026-12-18",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
    "consultado": "2026-12-14",
@@ -13,11 +13,11 @@
  },
  "totales": {
   "normas": 942,
-  "eventos": 3054,
+  "eventos": 3056,
   "por_estatus": {
    "vigente": 764,
-   "por_entrar_en_vigor": 10,
-   "en_proyecto": 28,
+   "por_entrar_en_vigor": 11,
+   "en_proyecto": 27,
    "cancelada": 140,
    "sin_determinar": 0
   },
@@ -66,6 +66,98 @@
   }
  },
  "normas": [
+  {
+   "serie": "NOM-045-SSA",
+   "clave": "NOM-045-SSA-2026",
+   "titulo": "Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.",
+   "estatus": "por_entrar_en_vigor",
+   "estatus_regla": "publicada",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 2026-12-18; entra en vigor el 2027-06-16.",
+   "proyecto_en_curso": false,
+   "emergencia": false,
+   "autoridad": "SSA",
+   "dependencia": "Secretaría de Salud",
+   "sectores": [
+    "salud"
+   ],
+   "energia": false,
+   "publicada": "2026-12-18",
+   "entrada_en_vigor": "2027-06-16",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2026-04-20",
+   "ultima_mencion": "2026-12-18",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-045-SSA-2026",
+     "tipo": "proyecto"
+    },
+    {
+     "clave": "NOM-045-SSA-2026",
+     "tipo": "definitiva",
+     "publicada": "2026-12-18"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2026-04-20",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-045-SSA-2026",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-045-SSA-2026, Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.",
+     "dependencia": "Secretaría de Salud",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5785290&fecha=20/04/2026",
+     "nota": 5785290,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2026-06-18 (60 días naturales contados desde el día de la publicación).",
+     "comentarios_hasta": "2026-06-18"
+    },
+    {
+     "fecha": "2026-12-18",
+     "tipo": "definitiva",
+     "clave": "NOM-045-SSA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-045-SSA-2026, Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.",
+     "dependencia": "Secretaría de Salud",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808136&fecha=18/12/2026",
+     "nota": 5808136,
+     "derivado": false,
+     "fuente": "dof_diario"
+    },
+    {
+     "fecha": "2027-06-16",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-045-SSA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-045-SSA-2026, Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.",
+     "dependencia": "Secretaría de Salud",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808136&fecha=18/12/2026",
+     "nota": 5808136,
+     "derivado": true,
+     "fuente": "dof_diario",
+     "detalle": "Regla: 180 días naturales. Texto: \"Esta Norma entrará en vigor a los 180 días naturales posteriores al día de su publicación en el Diario Oficial de la Federación\""
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-045-SSA-2026",
+     "desde": "2027-06-16",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": null,
+   "fuentes": [
+    "dof_diario"
+   ],
+   "catalogo_se": null,
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-045-SSA",
+   "radar_energia": null
+  },
   {
    "serie": "NOM-267-SE",
    "clave": "PROY-NOM-267-SE-2026",
@@ -7147,67 +7239,6 @@
    ],
    "catalogo_se": null,
    "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-175-SEMARNAT",
-   "radar_energia": null
-  },
-  {
-   "serie": "NOM-045-SSA",
-   "clave": "PROY-NOM-045-SSA-2026",
-   "titulo": "Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.",
-   "estatus": "en_proyecto",
-   "estatus_regla": "solo_proyecto",
-   "confianza": "alta",
-   "estatus_detalle": "Último paso: proyecto o aviso de consulta pública, 2026-04-20. No hay publicación definitiva en el archivo.",
-   "proyecto_en_curso": true,
-   "emergencia": false,
-   "autoridad": "SSA",
-   "dependencia": "Secretaría de Salud",
-   "sectores": [
-    "salud"
-   ],
-   "energia": false,
-   "publicada": null,
-   "entrada_en_vigor": null,
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2026-04-20",
-   "ultima_mencion": "2026-04-20",
-   "brecha_de_dato": false,
-   "brecha_motivo": null,
-   "ediciones": [
-    {
-     "clave": "PROY-NOM-045-SSA-2026",
-     "tipo": "proyecto"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2026-04-20",
-     "tipo": "proyecto",
-     "clave": "PROY-NOM-045-SSA-2026",
-     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-045-SSA-2026, Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.",
-     "dependencia": "Secretaría de Salud",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5785290&fecha=20/04/2026",
-     "nota": 5785290,
-     "derivado": false,
-     "fuente": "dof_diario",
-     "detalle": "Comentarios hasta el 2026-06-18 (60 días naturales contados desde el día de la publicación).",
-     "comentarios_hasta": "2026-06-18"
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [],
-   "consulta": {
-    "clave": "PROY-NOM-045-SSA-2026",
-    "aviso": "2026-04-20",
-    "hasta": "2026-06-18",
-    "abierta": false,
-    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5785290&fecha=20/04/2026"
-   },
-   "fuentes": [
-    "dof_diario"
-   ],
-   "catalogo_se": null,
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-045-SSA",
    "radar_energia": null
   },
   {

@@ -5,8 +5,17 @@
   <link rel="self" href="https://beg-lag.github.io/normas-mx/feeds/todas.xml"/>
   <link rel="alternate" href="https://beg-lag.github.io/normas-mx/"/>
   <id>https://beg-lag.github.io/normas-mx/feeds/todas.xml</id>
-  <updated>2026-12-09T12:00:00-06:00</updated>
+  <updated>2026-12-18T12:00:00-06:00</updated>
   <author><name>normas-mx (PIVOTEK)</name><uri>https://pivotek.mx</uri></author>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-045-SSA/definitiva/2026-12-18/5808136</id>
+    <title>Publicación definitiva: NOM-045-SSA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-045-SSA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5808136&amp;fecha=18/12/2026"/>
+    <updated>2026-12-18T12:00:00-06:00</updated>
+    <author><name>Secretaría de Salud</name></author>
+    <summary>Norma Oficial Mexicana NOM-045-SSA-2026, Para la vigilancia epidemiológica, prevención y control de las infecciones asociadas a la atención de la salud.</summary>
+  </entry>
   <entry>
     <id>tag:beg-lag.github.io,2026:normas-mx/NOM-267-SE/proyecto/2026-12-09/5807131</id>
     <title>Proyecto o aviso de consulta pública: PROY-NOM-267-SE-2026</title>
@@ -717,14 +726,5 @@
     <updated>2026-04-27T12:00:00-06:00</updated>
     <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
     <summary>Comentarios hasta el 2026-06-26. Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-026-ASEA-2026, Sustancias sujetas a reporte de competencia federal del Sector Hidrocarburos para el Registro de Emisiones y Transferencia de Contaminantes - Listado, Umbrales de reporte para el Sector Hidrocarburos y criterios técnicos para incluir y excluir sustancias o modificar sus Umbrales de reporte.</summary>
-  </entry>
-  <entry>
-    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-174-SEMARNAT/respuesta_comentarios/2026-04-24/5785840</id>
-    <title>Respuesta a comentarios: PROY-NOM-174-SEMARNAT-2024</title>
-    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-174-SEMARNAT"/>
-    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5785840&amp;fecha=24/04/2026"/>
-    <updated>2026-04-24T12:00:00-06:00</updated>
-    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
-    <summary>Respuesta a los comentarios recibidos al Proyecto de Norma Oficial Mexicana PROY-NOM-174-SEMARNAT-2024, Límites máximos permisibles de emisión de contaminantes provenientes del escape de los motores nuevos incorporados o a ser instalados en maquinaria móvil nueva no de carretera, que usan diésel como combustible, publicado el 7 de junio de 2024.</summary>
   </entry>
 </feed>
