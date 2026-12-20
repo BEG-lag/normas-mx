@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-19",
+ "estatus_al": "2026-12-20",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-18",
+  "cobertura_hasta": "2026-12-19",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
    "consultado": "2026-12-14",
@@ -25,7 +25,7 @@
   "con_actividad_en_dof": 110,
   "con_ficha_se": 789,
   "discrepancias": 0,
-  "consultas_abiertas": 10
+  "consultas_abiertas": 8
  },
  "etiquetas": {
   "estatus": {
@@ -2768,7 +2768,7 @@
     "clave": "NOM-078-SSA1-1994",
     "aviso": "2026-10-21",
     "hasta": "2026-12-19",
-    "abierta": true,
+    "abierta": false,
     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801698&fecha=21/10/2026"
    },
    "fuentes": [
@@ -2874,7 +2874,7 @@
     "clave": "NOM-077-SSA1-1994",
     "aviso": "2026-10-21",
     "hasta": "2026-12-19",
-    "abierta": true,
+    "abierta": false,
     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5801697&fecha=21/10/2026"
    },
    "fuentes": [
