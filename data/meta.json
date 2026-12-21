@@ -7,7 +7,7 @@
   "cobertura_hasta": "2026-12-21",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
-   "consultado": "2026-12-14",
+   "consultado": "2026-12-21",
    "fichas_nom": 826
   }
  },
@@ -15,10 +15,10 @@
   "normas": 942,
   "eventos": 3057,
   "por_estatus": {
-   "vigente": 764,
+   "vigente": 763,
    "por_entrar_en_vigor": 11,
    "en_proyecto": 27,
-   "cancelada": 140,
+   "cancelada": 141,
    "sin_determinar": 0
   },
   "energia": 183,
