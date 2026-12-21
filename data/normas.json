@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-20",
+ "estatus_al": "2026-12-21",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-19",
+  "cobertura_hasta": "2026-12-21",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
    "consultado": "2026-12-14",
@@ -13,7 +13,7 @@
  },
  "totales": {
   "normas": 942,
-  "eventos": 3056,
+  "eventos": 3057,
   "por_estatus": {
    "vigente": 764,
    "por_entrar_en_vigor": 11,
@@ -66,6 +66,161 @@
   }
  },
  "normas": [
+  {
+   "serie": "NOM-059-SEMARNAT",
+   "clave": "NOM-059-SEMARNAT-2026",
+   "titulo": "Protección Ambiental-Especies Nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio.",
+   "estatus": "vigente",
+   "estatus_regla": "publicada_sin_fecha_de_vigor",
+   "confianza": "media",
+   "estatus_detalle": "Publicada en el DOF; la fecha de entrada en vigor no se pudo leer del texto. [BRECHA DE DATO]",
+   "proyecto_en_curso": false,
+   "emergencia": false,
+   "autoridad": "SEMARNAT",
+   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+   "sectores": [
+    "ambiente"
+   ],
+   "energia": false,
+   "publicada": "2026-12-21",
+   "entrada_en_vigor": null,
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2010-09-06",
+   "ultima_mencion": "2026-12-21",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "NOM-059-SEMARNAT-2001",
+     "tipo": "citada"
+    },
+    {
+     "clave": "NOM-059-SEMARNAT-2010",
+     "tipo": "definitiva",
+     "publicada": "2010-12-30"
+    },
+    {
+     "clave": "PROY-NOM-059-SEMARNAT-2025",
+     "tipo": "proyecto"
+    },
+    {
+     "clave": "NOM-059-SEMARNAT-2026",
+     "tipo": "definitiva",
+     "publicada": "2026-12-21"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2010-09-06",
+     "tipo": "proyecto_modificacion",
+     "clave": "NOM-059-SEMARNAT-2001",
+     "titulo": "Proyecto de Modificación a la Norma Oficial Mexicana NOM-059- SEMARNAT-2001, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5158031&fecha=06/09/2010",
+     "nota": 5158031,
+     "derivado": false,
+     "fuente": "catalogo_se"
+    },
+    {
+     "fecha": "2010-12-30",
+     "tipo": "definitiva",
+     "clave": "NOM-059-SEMARNAT-2010",
+     "titulo": "NOM-059-SEMARNAT-2010, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173091&fecha=30/12/2010",
+     "nota": 5173091,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Publicación según la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2010-12-30",
+     "tipo": "cancelacion",
+     "clave": "NOM-059-SEMARNAT-2001",
+     "titulo": "NOM-059-SEMARNAT-2010, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173091&fecha=30/12/2010",
+     "nota": 5173091,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-059-SEMARNAT-2010, que la cancela. Surte efectos con su entrada en vigor, el 2011-02-28.",
+     "por": "NOM-059-SEMARNAT-2010",
+     "surte_efectos": "2011-02-28"
+    },
+    {
+     "fecha": "2011-02-28",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-059-SEMARNAT-2010",
+     "titulo": "NOM-059-SEMARNAT-2010, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173091&fecha=30/12/2010",
+     "nota": 5173091,
+     "derivado": true,
+     "fuente": "catalogo_se",
+     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2025-04-14",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-059-SEMARNAT-2025",
+     "titulo": "Proyecto de Norma Oficial Mexicana PROY-NOM-059- SEMARNAT-2025, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5754858&fecha=14/04/2025",
+     "nota": 5754858,
+     "derivado": false,
+     "fuente": "dof_diario"
+    },
+    {
+     "fecha": "2026-12-21",
+     "tipo": "definitiva",
+     "clave": "NOM-059-SEMARNAT-2026",
+     "titulo": "Norma Oficial Mexicana NOM-059-SEMARNAT-2026, Protección Ambiental-Especies Nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808289&fecha=21/12/2026",
+     "nota": 5808289,
+     "derivado": false,
+     "fuente": "dof_diario"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-059-SEMARNAT-2010",
+     "desde": "2011-02-28",
+     "desde_aproximado": false,
+     "hasta": "2026-12-21",
+     "motivo_fin": "sustituida por NOM-059-SEMARNAT-2026",
+     "fin_sin_fecha": false
+    },
+    {
+     "clave": "NOM-059-SEMARNAT-2026",
+     "desde": "2026-12-21",
+     "desde_aproximado": true,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": null,
+   "fuentes": [
+    "catalogo_se",
+    "dof_diario"
+   ],
+   "catalogo_se": {
+    "clave": "NOM-059-SEMARNAT-2010",
+    "estado": "Vigente",
+    "publicada": "2010-12-30",
+    "entrada_en_vigor": "2011-02-28",
+    "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+    "comite": "Comité Consultivo Nacional de Normalización de Medio Ambiente y Recursos Naturales",
+    "producto": "Protección ambiental",
+    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-059-semarnat-2010/",
+    "consultado": "2026-12-14"
+   },
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-059-semarnat-2010/",
+   "radar_energia": null
+  },
   {
    "serie": "NOM-045-SSA",
    "clave": "NOM-045-SSA-2026",
@@ -12613,137 +12768,6 @@
     "consultado": "2026-12-14"
    },
    "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-004-ener-2025/",
-   "radar_energia": null
-  },
-  {
-   "serie": "NOM-059-SEMARNAT",
-   "clave": "NOM-059-SEMARNAT-2010",
-   "titulo": "Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo.",
-   "estatus": "vigente",
-   "estatus_regla": "publicada_y_en_vigor",
-   "confianza": "alta",
-   "estatus_detalle": "Publicada el 2010-12-30; en vigor desde el 2011-02-28.",
-   "proyecto_en_curso": true,
-   "emergencia": false,
-   "autoridad": "SEMARNAT",
-   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-   "sectores": [
-    "ambiente"
-   ],
-   "energia": false,
-   "publicada": "2010-12-30",
-   "entrada_en_vigor": "2011-02-28",
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2010-09-06",
-   "ultima_mencion": "2025-04-14",
-   "brecha_de_dato": false,
-   "brecha_motivo": null,
-   "ediciones": [
-    {
-     "clave": "NOM-059-SEMARNAT-2001",
-     "tipo": "citada"
-    },
-    {
-     "clave": "NOM-059-SEMARNAT-2010",
-     "tipo": "definitiva",
-     "publicada": "2010-12-30"
-    },
-    {
-     "clave": "PROY-NOM-059-SEMARNAT-2025",
-     "tipo": "proyecto"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2010-09-06",
-     "tipo": "proyecto_modificacion",
-     "clave": "NOM-059-SEMARNAT-2001",
-     "titulo": "Proyecto de Modificación a la Norma Oficial Mexicana NOM-059- SEMARNAT-2001, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5158031&fecha=06/09/2010",
-     "nota": 5158031,
-     "derivado": false,
-     "fuente": "catalogo_se"
-    },
-    {
-     "fecha": "2010-12-30",
-     "tipo": "definitiva",
-     "clave": "NOM-059-SEMARNAT-2010",
-     "titulo": "NOM-059-SEMARNAT-2010, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173091&fecha=30/12/2010",
-     "nota": 5173091,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Publicación según la ficha del Catálogo Mexicano de Normas."
-    },
-    {
-     "fecha": "2010-12-30",
-     "tipo": "cancelacion",
-     "clave": "NOM-059-SEMARNAT-2001",
-     "titulo": "NOM-059-SEMARNAT-2010, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173091&fecha=30/12/2010",
-     "nota": 5173091,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-059-SEMARNAT-2010, que la cancela. Surte efectos con su entrada en vigor, el 2011-02-28.",
-     "por": "NOM-059-SEMARNAT-2010",
-     "surte_efectos": "2011-02-28"
-    },
-    {
-     "fecha": "2011-02-28",
-     "tipo": "entrada_en_vigor",
-     "clave": "NOM-059-SEMARNAT-2010",
-     "titulo": "NOM-059-SEMARNAT-2010, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio-Lista de especies en riesgo.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173091&fecha=30/12/2010",
-     "nota": 5173091,
-     "derivado": true,
-     "fuente": "catalogo_se",
-     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
-    },
-    {
-     "fecha": "2025-04-14",
-     "tipo": "proyecto",
-     "clave": "PROY-NOM-059-SEMARNAT-2025",
-     "titulo": "Proyecto de Norma Oficial Mexicana PROY-NOM-059- SEMARNAT-2025, Protección ambiental-Especies nativas de México de flora y fauna silvestres-Categorías de riesgo y especificaciones para su inclusión, exclusión o cambio.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5754858&fecha=14/04/2025",
-     "nota": 5754858,
-     "derivado": false,
-     "fuente": "dof_diario"
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [
-    {
-     "clave": "NOM-059-SEMARNAT-2010",
-     "desde": "2011-02-28",
-     "desde_aproximado": false,
-     "hasta": null,
-     "motivo_fin": null,
-     "fin_sin_fecha": false
-    }
-   ],
-   "consulta": null,
-   "fuentes": [
-    "catalogo_se",
-    "dof_diario"
-   ],
-   "catalogo_se": {
-    "clave": "NOM-059-SEMARNAT-2010",
-    "estado": "Vigente",
-    "publicada": "2010-12-30",
-    "entrada_en_vigor": "2011-02-28",
-    "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-    "comite": "Comité Consultivo Nacional de Normalización de Medio Ambiente y Recursos Naturales",
-    "producto": "Protección ambiental",
-    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-059-semarnat-2010/",
-    "consultado": "2026-12-14"
-   },
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-059-semarnat-2010/",
    "radar_energia": null
   },
   {

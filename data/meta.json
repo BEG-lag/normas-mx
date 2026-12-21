@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-20",
+ "estatus_al": "2026-12-21",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-19",
+  "cobertura_hasta": "2026-12-21",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
    "consultado": "2026-12-14",
@@ -13,7 +13,7 @@
  },
  "totales": {
   "normas": 942,
-  "eventos": 3056,
+  "eventos": 3057,
   "por_estatus": {
    "vigente": 764,
    "por_entrar_en_vigor": 11,
