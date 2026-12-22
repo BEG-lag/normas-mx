@@ -5,8 +5,17 @@
   <link rel="self" href="https://beg-lag.github.io/normas-mx/feeds/energia.xml"/>
   <link rel="alternate" href="https://beg-lag.github.io/normas-mx/"/>
   <id>https://beg-lag.github.io/normas-mx/feeds/energia.xml</id>
-  <updated>2026-12-09T12:00:00-06:00</updated>
+  <updated>2026-12-22T12:00:00-06:00</updated>
   <author><name>normas-mx (PIVOTEK)</name><uri>https://pivotek.mx</uri></author>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-025-ASEA/definitiva/2026-12-22/5808349</id>
+    <title>Publicación definitiva: NOM-025-ASEA-2026</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-025-ASEA"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5808349&amp;fecha=22/12/2026"/>
+    <updated>2026-12-22T12:00:00-06:00</updated>
+    <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
+    <summary>Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.</summary>
+  </entry>
   <entry>
     <id>tag:beg-lag.github.io,2026:normas-mx/NOM-267-SE/proyecto/2026-12-09/5807131</id>
     <title>Proyecto o aviso de consulta pública: PROY-NOM-267-SE-2026</title>

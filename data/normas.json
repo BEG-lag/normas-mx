@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-21",
+ "estatus_al": "2026-12-22",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-21",
+  "cobertura_hasta": "2026-12-22",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
    "consultado": "2026-12-21",
@@ -13,11 +13,11 @@
  },
  "totales": {
   "normas": 942,
-  "eventos": 3057,
+  "eventos": 3059,
   "por_estatus": {
    "vigente": 763,
-   "por_entrar_en_vigor": 11,
-   "en_proyecto": 27,
+   "por_entrar_en_vigor": 12,
+   "en_proyecto": 26,
    "cancelada": 141,
    "sin_determinar": 0
   },
@@ -66,6 +66,98 @@
   }
  },
  "normas": [
+  {
+   "serie": "NOM-025-ASEA",
+   "clave": "NOM-025-ASEA-2026",
+   "titulo": "Distribución de Petrolíferos para Aeronaves en Aeródromos.",
+   "estatus": "por_entrar_en_vigor",
+   "estatus_regla": "publicada",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 2026-12-22; entra en vigor el 2027-06-20.",
+   "proyecto_en_curso": false,
+   "emergencia": false,
+   "autoridad": "ASEA",
+   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+   "sectores": [
+    "energia"
+   ],
+   "energia": true,
+   "publicada": "2026-12-22",
+   "entrada_en_vigor": "2027-06-20",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2025-12-26",
+   "ultima_mencion": "2026-12-22",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-025-ASEA-2025",
+     "tipo": "proyecto"
+    },
+    {
+     "clave": "NOM-025-ASEA-2026",
+     "tipo": "definitiva",
+     "publicada": "2026-12-22"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2025-12-26",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-025-ASEA-2025",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-025-ASEA-2025, Distribución de petrolíferos para aeronaves en aeródromos.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777129&fecha=26/12/2025",
+     "nota": 5777129,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2026-02-24 (60 días naturales siguientes a la publicación).",
+     "comentarios_hasta": "2026-02-24"
+    },
+    {
+     "fecha": "2026-12-22",
+     "tipo": "definitiva",
+     "clave": "NOM-025-ASEA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808349&fecha=22/12/2026",
+     "nota": 5808349,
+     "derivado": false,
+     "fuente": "dof_diario"
+    },
+    {
+     "fecha": "2027-06-20",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-025-ASEA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808349&fecha=22/12/2026",
+     "nota": 5808349,
+     "derivado": true,
+     "fuente": "dof_diario",
+     "detalle": "Regla: 180 días naturales. Texto: \"La presente Norma Oficial Mexicana, NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos, entrará en vigor a los 180 días naturales posteriores a su publicación en el Diario Oficial de la Federación\""
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-025-ASEA-2026",
+     "desde": "2027-06-20",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": null,
+   "fuentes": [
+    "dof_diario"
+   ],
+   "catalogo_se": null,
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-025-ASEA",
+   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-025-ASEA"
+  },
   {
    "serie": "NOM-059-SEMARNAT",
    "clave": "NOM-059-SEMARNAT-2026",
@@ -9392,67 +9484,6 @@
     "consultado": "2026-12-21"
    },
    "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-143-semarnat-2003/",
-   "radar_energia": null
-  },
-  {
-   "serie": "NOM-025-ASEA",
-   "clave": "PROY-NOM-025-ASEA-2025",
-   "titulo": "Distribución de petrolíferos para aeronaves en aeródromos.",
-   "estatus": "en_proyecto",
-   "estatus_regla": "solo_proyecto",
-   "confianza": "alta",
-   "estatus_detalle": "Último paso: proyecto o aviso de consulta pública, 2025-12-26. No hay publicación definitiva en el archivo.",
-   "proyecto_en_curso": true,
-   "emergencia": false,
-   "autoridad": "ASEA",
-   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-   "sectores": [
-    "energia"
-   ],
-   "energia": true,
-   "publicada": null,
-   "entrada_en_vigor": null,
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2025-12-26",
-   "ultima_mencion": "2025-12-26",
-   "brecha_de_dato": false,
-   "brecha_motivo": null,
-   "ediciones": [
-    {
-     "clave": "PROY-NOM-025-ASEA-2025",
-     "tipo": "proyecto"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2025-12-26",
-     "tipo": "proyecto",
-     "clave": "PROY-NOM-025-ASEA-2025",
-     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-025-ASEA-2025, Distribución de petrolíferos para aeronaves en aeródromos.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777129&fecha=26/12/2025",
-     "nota": 5777129,
-     "derivado": false,
-     "fuente": "dof_diario",
-     "detalle": "Comentarios hasta el 2026-02-24 (60 días naturales siguientes a la publicación).",
-     "comentarios_hasta": "2026-02-24"
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [],
-   "consulta": {
-    "clave": "PROY-NOM-025-ASEA-2025",
-    "aviso": "2025-12-26",
-    "hasta": "2026-02-24",
-    "abierta": false,
-    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777129&fecha=26/12/2025"
-   },
-   "fuentes": [
-    "dof_diario"
-   ],
-   "catalogo_se": null,
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-025-ASEA",
    "radar_energia": null
   },
   {
