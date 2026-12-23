@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-22",
+ "estatus_al": "2026-12-23",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-22",
+  "cobertura_hasta": "2026-12-23",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
    "consultado": "2026-12-21",
@@ -13,7 +13,7 @@
  },
  "totales": {
   "normas": 942,
-  "eventos": 3059,
+  "eventos": 3061,
   "por_estatus": {
    "vigente": 763,
    "por_entrar_en_vigor": 12,
@@ -66,6 +66,232 @@
   }
  },
  "normas": [
+  {
+   "serie": "NOM-022-ASEA",
+   "clave": "NOM-022-ASEA-2026",
+   "titulo": "Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores.",
+   "estatus": "vigente",
+   "estatus_regla": "publicada_y_en_vigor",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 2026-05-06; en vigor desde el 2026-11-02.",
+   "proyecto_en_curso": false,
+   "emergencia": false,
+   "autoridad": "ASEA",
+   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+   "sectores": [
+    "energia"
+   ],
+   "energia": true,
+   "publicada": "2026-05-06",
+   "entrada_en_vigor": "2026-11-02",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2025-07-29",
+   "ultima_mencion": "2026-12-23",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-022-ASEA-2025",
+     "tipo": "proyecto"
+    },
+    {
+     "clave": "NOM-022-ASEA-2026",
+     "tipo": "definitiva",
+     "publicada": "2026-05-06"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2025-07-29",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-022-ASEA-2025",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-022-ASEA-2025, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC)). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5764003&fecha=29/07/2025",
+     "nota": 5764003,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2025-09-27 (60 días naturales siguientes a la publicación).",
+     "comentarios_hasta": "2025-09-27"
+    },
+    {
+     "fecha": "2026-05-06",
+     "tipo": "definitiva",
+     "clave": "NOM-022-ASEA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786625&fecha=06/05/2026",
+     "nota": 5786625,
+     "derivado": false,
+     "fuente": "dof_diario"
+    },
+    {
+     "fecha": "2026-11-02",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-022-ASEA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786625&fecha=06/05/2026",
+     "nota": 5786625,
+     "derivado": true,
+     "fuente": "dof_diario",
+     "detalle": "Regla: 180 días naturales. Texto: \"La presente Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y T\""
+    },
+    {
+     "fecha": "2026-12-23",
+     "tipo": "referencia",
+     "clave": "NOM-022-ASEA-2026",
+     "titulo": "Convocatoria dirigida a las unidades de inspección interesadas en obtener la Aprobación para evaluar la conformidad de la Norma Oficial Mexicana NOM-022-ASEA- 2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808808&fecha=23/12/2026",
+     "nota": 5808808,
+     "derivado": false,
+     "fuente": "dof_diario"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-022-ASEA-2026",
+     "desde": "2026-11-02",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": null,
+   "fuentes": [
+    "dof_diario"
+   ],
+   "catalogo_se": {
+    "clave": "NOM-022-ASEA-2026",
+    "estado": "Vigente",
+    "publicada": "2026-05-06",
+    "entrada_en_vigor": "2026-11-02",
+    "dependencia": "Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
+    "comite": "Comité Consultivo Nacional de Normalización de Seguridad Industrial y Operativa y Protección al Medio Ambiente del Sector Hidrocarburos",
+    "producto": "Instalaciones de Compresión de Gas Natural",
+    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-022-asea-2026/",
+    "consultado": "2026-12-21"
+   },
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-022-asea-2026/",
+   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-022-ASEA"
+  },
+  {
+   "serie": "NOM-021-ASEA",
+   "clave": "NOM-021-ASEA-2026",
+   "titulo": "Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
+   "estatus": "vigente",
+   "estatus_regla": "publicada_y_en_vigor",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 2026-05-04; en vigor desde el 2026-10-31.",
+   "proyecto_en_curso": false,
+   "emergencia": false,
+   "autoridad": "ASEA",
+   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+   "sectores": [
+    "energia"
+   ],
+   "energia": true,
+   "publicada": "2026-05-04",
+   "entrada_en_vigor": "2026-10-31",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2025-07-29",
+   "ultima_mencion": "2026-12-23",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-021-ASEA-2025",
+     "tipo": "proyecto"
+    },
+    {
+     "clave": "NOM-021-ASEA-2026",
+     "tipo": "definitiva",
+     "publicada": "2026-05-04"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2025-07-29",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-021-ASEA-2025",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-021-ASEA-2025, Prospecciones Sísmicas Marinas para el Reconocimiento y Exploración Superficial.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5764002&fecha=29/07/2025",
+     "nota": 5764002,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2025-09-27 (60 días naturales siguientes a la publicación).",
+     "comentarios_hasta": "2025-09-27"
+    },
+    {
+     "fecha": "2026-05-04",
+     "tipo": "definitiva",
+     "clave": "NOM-021-ASEA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786566&fecha=04/05/2026",
+     "nota": 5786566,
+     "derivado": false,
+     "fuente": "dof_diario"
+    },
+    {
+     "fecha": "2026-10-31",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-021-ASEA-2026",
+     "titulo": "Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786566&fecha=04/05/2026",
+     "nota": 5786566,
+     "derivado": true,
+     "fuente": "dof_diario",
+     "detalle": "Regla: 180 días naturales. Texto: \"La presente Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial, entrará en vigor a los ciento ochenta días naturales posteriores a su publicación en el Diario Oficial de la Federación\""
+    },
+    {
+     "fecha": "2026-12-23",
+     "tipo": "referencia",
+     "clave": "NOM-021-ASEA-2026",
+     "titulo": "Convocatoria dirigida a las unidades de inspección interesadas en obtener la Aprobación para evaluar la conformidad de la Norma Oficial Mexicana NOM-021-ASEA- 2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
+     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808807&fecha=23/12/2026",
+     "nota": 5808807,
+     "derivado": false,
+     "fuente": "dof_diario"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-021-ASEA-2026",
+     "desde": "2026-10-31",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": null,
+   "fuentes": [
+    "dof_diario"
+   ],
+   "catalogo_se": {
+    "clave": "NOM-021-ASEA-2026",
+    "estado": "Vigente",
+    "publicada": "2026-05-04",
+    "entrada_en_vigor": "2026-10-31",
+    "dependencia": "Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
+    "comite": "Comité Consultivo Nacional de Normalización de Seguridad Industrial y Operativa y Protección al Medio Ambiente del Sector Hidrocarburos",
+    "producto": "Prospecciones Sísmicas",
+    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-021-asea-2026/",
+    "consultado": "2026-12-21"
+   },
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-021-asea-2026/",
+   "radar_energia": "https://beg-lag.github.io/radar-energia/?q=NOM-021-ASEA"
+  },
   {
    "serie": "NOM-025-ASEA",
    "clave": "NOM-025-ASEA-2026",
@@ -121,8 +347,8 @@
      "clave": "NOM-025-ASEA-2026",
      "titulo": "Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.",
      "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808349&fecha=22/12/2026",
-     "nota": 5808349,
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808630&fecha=22/12/2026",
+     "nota": 5808630,
      "derivado": false,
      "fuente": "dof_diario"
     },
@@ -132,8 +358,8 @@
      "clave": "NOM-025-ASEA-2026",
      "titulo": "Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.",
      "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808349&fecha=22/12/2026",
-     "nota": 5808349,
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808630&fecha=22/12/2026",
+     "nota": 5808630,
      "derivado": true,
      "fuente": "dof_diario",
      "detalle": "Regla: 180 días naturales. Texto: \"La presente Norma Oficial Mexicana, NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos, entrará en vigor a los 180 días naturales posteriores a su publicación en el Diario Oficial de la Federación\""
@@ -6878,108 +7104,6 @@
    "radar_energia": null
   },
   {
-   "serie": "NOM-022-ASEA",
-   "clave": "NOM-022-ASEA-2026",
-   "titulo": "Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores.",
-   "estatus": "vigente",
-   "estatus_regla": "publicada_y_en_vigor",
-   "confianza": "alta",
-   "estatus_detalle": "Publicada el 2026-05-06; en vigor desde el 2026-11-02.",
-   "proyecto_en_curso": false,
-   "emergencia": false,
-   "autoridad": "ASEA",
-   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-   "sectores": [
-    "energia"
-   ],
-   "energia": true,
-   "publicada": "2026-05-06",
-   "entrada_en_vigor": "2026-11-02",
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2025-07-29",
-   "ultima_mencion": "2026-05-06",
-   "brecha_de_dato": false,
-   "brecha_motivo": null,
-   "ediciones": [
-    {
-     "clave": "PROY-NOM-022-ASEA-2025",
-     "tipo": "proyecto"
-    },
-    {
-     "clave": "NOM-022-ASEA-2026",
-     "tipo": "definitiva",
-     "publicada": "2026-05-06"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2025-07-29",
-     "tipo": "proyecto",
-     "clave": "PROY-NOM-022-ASEA-2025",
-     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-022-ASEA-2025, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC)). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5764003&fecha=29/07/2025",
-     "nota": 5764003,
-     "derivado": false,
-     "fuente": "dof_diario",
-     "detalle": "Comentarios hasta el 2025-09-27 (60 días naturales siguientes a la publicación).",
-     "comentarios_hasta": "2025-09-27"
-    },
-    {
-     "fecha": "2026-05-06",
-     "tipo": "definitiva",
-     "clave": "NOM-022-ASEA-2026",
-     "titulo": "Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786625&fecha=06/05/2026",
-     "nota": 5786625,
-     "derivado": false,
-     "fuente": "dof_diario"
-    },
-    {
-     "fecha": "2026-11-02",
-     "tipo": "entrada_en_vigor",
-     "clave": "NOM-022-ASEA-2026",
-     "titulo": "Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786625&fecha=06/05/2026",
-     "nota": 5786625,
-     "derivado": true,
-     "fuente": "dof_diario",
-     "detalle": "Regla: 180 días naturales. Texto: \"La presente Norma Oficial Mexicana NOM-022-ASEA-2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y T\""
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [
-    {
-     "clave": "NOM-022-ASEA-2026",
-     "desde": "2026-11-02",
-     "desde_aproximado": false,
-     "hasta": null,
-     "motivo_fin": null,
-     "fin_sin_fecha": false
-    }
-   ],
-   "consulta": null,
-   "fuentes": [
-    "dof_diario"
-   ],
-   "catalogo_se": {
-    "clave": "NOM-022-ASEA-2026",
-    "estado": "Vigente",
-    "publicada": "2026-05-06",
-    "entrada_en_vigor": "2026-11-02",
-    "dependencia": "Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
-    "comite": "Comité Consultivo Nacional de Normalización de Seguridad Industrial y Operativa y Protección al Medio Ambiente del Sector Hidrocarburos",
-    "producto": "Instalaciones de Compresión de Gas Natural",
-    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-022-asea-2026/",
-    "consultado": "2026-12-21"
-   },
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-022-asea-2026/",
-   "radar_energia": null
-  },
-  {
    "serie": "NOM-010-ASEA",
    "clave": "NOM-010-ASEA-2016",
    "titulo": "Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores.",
@@ -7104,108 +7228,6 @@
     "consultado": "2026-12-21"
    },
    "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-010-asea-2016/",
-   "radar_energia": null
-  },
-  {
-   "serie": "NOM-021-ASEA",
-   "clave": "NOM-021-ASEA-2026",
-   "titulo": "Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
-   "estatus": "vigente",
-   "estatus_regla": "publicada_y_en_vigor",
-   "confianza": "alta",
-   "estatus_detalle": "Publicada el 2026-05-04; en vigor desde el 2026-10-31.",
-   "proyecto_en_curso": false,
-   "emergencia": false,
-   "autoridad": "ASEA",
-   "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-   "sectores": [
-    "energia"
-   ],
-   "energia": true,
-   "publicada": "2026-05-04",
-   "entrada_en_vigor": "2026-10-31",
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2025-07-29",
-   "ultima_mencion": "2026-05-04",
-   "brecha_de_dato": false,
-   "brecha_motivo": null,
-   "ediciones": [
-    {
-     "clave": "PROY-NOM-021-ASEA-2025",
-     "tipo": "proyecto"
-    },
-    {
-     "clave": "NOM-021-ASEA-2026",
-     "tipo": "definitiva",
-     "publicada": "2026-05-04"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2025-07-29",
-     "tipo": "proyecto",
-     "clave": "PROY-NOM-021-ASEA-2025",
-     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-021-ASEA-2025, Prospecciones Sísmicas Marinas para el Reconocimiento y Exploración Superficial.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5764002&fecha=29/07/2025",
-     "nota": 5764002,
-     "derivado": false,
-     "fuente": "dof_diario",
-     "detalle": "Comentarios hasta el 2025-09-27 (60 días naturales siguientes a la publicación).",
-     "comentarios_hasta": "2025-09-27"
-    },
-    {
-     "fecha": "2026-05-04",
-     "tipo": "definitiva",
-     "clave": "NOM-021-ASEA-2026",
-     "titulo": "Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786566&fecha=04/05/2026",
-     "nota": 5786566,
-     "derivado": false,
-     "fuente": "dof_diario"
-    },
-    {
-     "fecha": "2026-10-31",
-     "tipo": "entrada_en_vigor",
-     "clave": "NOM-021-ASEA-2026",
-     "titulo": "Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
-     "dependencia": "Secretaría de Medio Ambiente y Recursos Naturales",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5786566&fecha=04/05/2026",
-     "nota": 5786566,
-     "derivado": true,
-     "fuente": "dof_diario",
-     "detalle": "Regla: 180 días naturales. Texto: \"La presente Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial, entrará en vigor a los ciento ochenta días naturales posteriores a su publicación en el Diario Oficial de la Federación\""
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [
-    {
-     "clave": "NOM-021-ASEA-2026",
-     "desde": "2026-10-31",
-     "desde_aproximado": false,
-     "hasta": null,
-     "motivo_fin": null,
-     "fin_sin_fecha": false
-    }
-   ],
-   "consulta": null,
-   "fuentes": [
-    "dof_diario"
-   ],
-   "catalogo_se": {
-    "clave": "NOM-021-ASEA-2026",
-    "estado": "Vigente",
-    "publicada": "2026-05-04",
-    "entrada_en_vigor": "2026-10-31",
-    "dependencia": "Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos",
-    "comite": "Comité Consultivo Nacional de Normalización de Seguridad Industrial y Operativa y Protección al Medio Ambiente del Sector Hidrocarburos",
-    "producto": "Prospecciones Sísmicas",
-    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-021-asea-2026/",
-    "consultado": "2026-12-21"
-   },
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-021-asea-2026/",
    "radar_energia": null
   },
   {
