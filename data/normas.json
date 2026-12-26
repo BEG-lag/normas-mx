@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-25",
+ "estatus_al": "2026-12-26",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
