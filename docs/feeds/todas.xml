@@ -5,8 +5,26 @@
   <link rel="self" href="https://beg-lag.github.io/normas-mx/feeds/todas.xml"/>
   <link rel="alternate" href="https://beg-lag.github.io/normas-mx/"/>
   <id>https://beg-lag.github.io/normas-mx/feeds/todas.xml</id>
-  <updated>2026-12-22T12:00:00-06:00</updated>
+  <updated>2026-12-29T12:00:00-06:00</updated>
   <author><name>normas-mx (PIVOTEK)</name><uri>https://pivotek.mx</uri></author>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-001-CRE/SE/modificacion/2026-12-29/5809157</id>
+    <title>Modificación: NOM-001-CRE/SCFI-2019</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-001-CRE/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5809157&amp;fecha=29/12/2026"/>
+    <updated>2026-12-29T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Acuerdo por el que se modifican diversos artículos transitorios de la Norma Oficial Mexicana NOM-001-CRE/SCFI-2019, Sistemas de medición de energía eléctrica-Medidores y transformadores de medida-Especificaciones metrológicas, métodos de prueba y procedimiento para la evaluación de la conformidad.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-001-CRE/SE/entrada_en_vigor/2026-12-29/5809157</id>
+    <title>Entrada en vigor: NOM-001-CRE/SCFI-2019</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-001-CRE/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5809157&amp;fecha=29/12/2026"/>
+    <updated>2026-12-29T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Entró en vigor el 2026-12-29. De la modificación. Regla: día de la publicación. Texto: "El presente Acuerdo entra en vigor el día de su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
   <entry>
     <id>tag:beg-lag.github.io,2026:normas-mx/NOM-025-ASEA/definitiva/2026-12-22/5808630</id>
     <title>Publicación definitiva: NOM-025-ASEA-2026</title>
@@ -708,23 +726,5 @@
     <updated>2026-05-04T12:00:00-06:00</updated>
     <author><name>Secretaría de Medio Ambiente y Recursos Naturales</name></author>
     <summary>Norma Oficial Mexicana NOM-021-ASEA-2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.</summary>
-  </entry>
-  <entry>
-    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-036-ENER/SE/entrada_en_vigor/2026-05-03/5771767</id>
-    <title>Entrada en vigor: NOM-036-ENER/SE-2025</title>
-    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-036-ENER/SE"/>
-    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5771767&amp;fecha=04/11/2025"/>
-    <updated>2026-05-03T12:00:00-06:00</updated>
-    <author><name>Secretaría de Energía</name></author>
-    <summary>Entró en vigor el 2026-05-03. Regla: 180 días naturales. Texto: "Esta Norma Oficial Mexicana entrará en vigor 180 días naturales contados a partir del día natural siguiente a su publicación en el Diario Oficial de la Federación; por lo que, a partir de esa fecha todas las estufas que utilizan leña como combustible comprendidas dentro de su campo de aplicación, deben cumplir con las especificaciones establecidas en la presente"</summary>
-  </entry>
-  <entry>
-    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-004-SAG/aclaracion/2026-04-29/5786255</id>
-    <title>Aclaración o fe de erratas: NOM-004-SAGARPA-2018</title>
-    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-004-SAG"/>
-    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5786255&amp;fecha=29/04/2026"/>
-    <updated>2026-04-29T12:00:00-06:00</updated>
-    <author><name>Secretaría de Agricultura y Desarrollo Rural</name></author>
-    <summary>Nota aclaratoria a la Norma Oficial Mexicana NOM-004-SAGARPA- 2018, Carne de bovino-Clasificación de canales conforme a sus características de madurez fisiológica y marmoleo, publicada en el Diario Oficial de la Federación el 23 de noviembre de 2020.</summary>
   </entry>
 </feed>

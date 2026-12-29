@@ -5,8 +5,26 @@
   <link rel="self" href="https://beg-lag.github.io/normas-mx/feeds/economia.xml"/>
   <link rel="alternate" href="https://beg-lag.github.io/normas-mx/"/>
   <id>https://beg-lag.github.io/normas-mx/feeds/economia.xml</id>
-  <updated>2026-12-09T12:00:00-06:00</updated>
+  <updated>2026-12-29T12:00:00-06:00</updated>
   <author><name>normas-mx (PIVOTEK)</name><uri>https://pivotek.mx</uri></author>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-001-CRE/SE/modificacion/2026-12-29/5809157</id>
+    <title>Modificación: NOM-001-CRE/SCFI-2019</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-001-CRE/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5809157&amp;fecha=29/12/2026"/>
+    <updated>2026-12-29T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Acuerdo por el que se modifican diversos artículos transitorios de la Norma Oficial Mexicana NOM-001-CRE/SCFI-2019, Sistemas de medición de energía eléctrica-Medidores y transformadores de medida-Especificaciones metrológicas, métodos de prueba y procedimiento para la evaluación de la conformidad.</summary>
+  </entry>
+  <entry>
+    <id>tag:beg-lag.github.io,2026:normas-mx/NOM-001-CRE/SE/entrada_en_vigor/2026-12-29/5809157</id>
+    <title>Entrada en vigor: NOM-001-CRE/SCFI-2019</title>
+    <link rel="alternate" href="https://beg-lag.github.io/normas-mx/#NOM-001-CRE/SE"/>
+    <link rel="related" href="https://dof.gob.mx/nota_detalle.php?codigo=5809157&amp;fecha=29/12/2026"/>
+    <updated>2026-12-29T12:00:00-06:00</updated>
+    <author><name>Secretaría de Energía</name></author>
+    <summary>Entró en vigor el 2026-12-29. De la modificación. Regla: día de la publicación. Texto: "El presente Acuerdo entra en vigor el día de su publicación en el Diario Oficial de la Federación"</summary>
+  </entry>
   <entry>
     <id>tag:beg-lag.github.io,2026:normas-mx/NOM-267-SE/proyecto/2026-12-09/5807131</id>
     <title>Proyecto o aviso de consulta pública: PROY-NOM-267-SE-2026</title>
