@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "estatus_al": "2026-12-29",
+ "estatus_al": "2026-12-30",
  "fuente": {
   "dof_diario": "https://github.com/BEG-lag/dof-diario",
   "cobertura_desde": "2025-01-01",
-  "cobertura_hasta": "2026-12-29",
+  "cobertura_hasta": "2026-12-30",
   "catalogo_se": {
    "url": "https://platiica.economia.gob.mx/normalizacion/catalogo-mexicano-de-normas/",
    "consultado": "2026-12-28",
@@ -12,20 +12,20 @@
   }
  },
  "totales": {
-  "normas": 942,
-  "eventos": 3066,
+  "normas": 944,
+  "eventos": 3076,
   "por_estatus": {
    "vigente": 762,
    "por_entrar_en_vigor": 13,
-   "en_proyecto": 26,
+   "en_proyecto": 28,
    "cancelada": 141,
    "sin_determinar": 0
   },
   "energia": 183,
-  "con_actividad_en_dof": 110,
+  "con_actividad_en_dof": 116,
   "con_ficha_se": 791,
   "discrepancias": 0,
-  "consultas_abiertas": 7
+  "consultas_abiertas": 12
  },
  "etiquetas": {
   "estatus": {
@@ -66,6 +66,758 @@
   }
  },
  "normas": [
+  {
+   "serie": "NOM-269-SE",
+   "clave": "PROY-NOM-269-SE-2026",
+   "titulo": "Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto volumétrico máximo de 250 L/min-Especificaciones, métodos de prueba, inspección y verificación.",
+   "estatus": "en_proyecto",
+   "estatus_regla": "solo_proyecto",
+   "confianza": "alta",
+   "estatus_detalle": "Último paso: proyecto o aviso de consulta pública, 2026-12-30. No hay publicación definitiva en el archivo.",
+   "proyecto_en_curso": true,
+   "emergencia": false,
+   "autoridad": "SE",
+   "dependencia": "Secretaría de Economía",
+   "sectores": [
+    "economia"
+   ],
+   "energia": false,
+   "publicada": null,
+   "entrada_en_vigor": null,
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2026-12-30",
+   "ultima_mencion": "2026-12-30",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-269-SE-2026",
+     "tipo": "proyecto"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2026-12-30",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-269-SE-2026",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-269-SE-2026, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto volumétrico máximo de 250 L/min-Especificaciones, métodos de prueba, inspección y verificación (cancela al PROY-NOM-005-SE-2020 y cancela a la NOM-005-SCFI- 2017).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809930&fecha=30/12/2026",
+     "nota": 5809930,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2027-02-27 (60 días naturales contados desde el día de la publicación).",
+     "comentarios_hasta": "2027-02-27"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [],
+   "consulta": {
+    "clave": "PROY-NOM-269-SE-2026",
+    "aviso": "2026-12-30",
+    "hasta": "2027-02-27",
+    "abierta": true,
+    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809930&fecha=30/12/2026"
+   },
+   "fuentes": [
+    "dof_diario"
+   ],
+   "catalogo_se": null,
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-269-SE",
+   "radar_energia": null
+  },
+  {
+   "serie": "NOM-268-SE",
+   "clave": "PROY-NOM-268-SE-2026",
+   "titulo": "Electromovilidad-Vehículos eléctricos de baja y mediana velocidad-Requisitos de seguridad: especificaciones técnicas y dispositivos de seguridad.",
+   "estatus": "en_proyecto",
+   "estatus_regla": "solo_proyecto",
+   "confianza": "alta",
+   "estatus_detalle": "Último paso: proyecto o aviso de consulta pública, 2026-12-30. No hay publicación definitiva en el archivo.",
+   "proyecto_en_curso": true,
+   "emergencia": false,
+   "autoridad": "SE",
+   "dependencia": "Secretaría de Economía",
+   "sectores": [
+    "economia"
+   ],
+   "energia": false,
+   "publicada": null,
+   "entrada_en_vigor": null,
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2026-12-30",
+   "ultima_mencion": "2026-12-30",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-268-SE-2026",
+     "tipo": "proyecto"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2026-12-30",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-268-SE-2026",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-268-SE-2026, Electromovilidad-Vehículos eléctricos de baja y mediana velocidad-Requisitos de seguridad: especificaciones técnicas y dispositivos de seguridad.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809929&fecha=30/12/2026",
+     "nota": 5809929,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2027-02-27 (60 días naturales contados desde el día de la publicación).",
+     "comentarios_hasta": "2027-02-27"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [],
+   "consulta": {
+    "clave": "PROY-NOM-268-SE-2026",
+    "aviso": "2026-12-30",
+    "hasta": "2027-02-27",
+    "abierta": true,
+    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809929&fecha=30/12/2026"
+   },
+   "fuentes": [
+    "dof_diario"
+   ],
+   "catalogo_se": null,
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/?s=NOM-268-SE",
+   "radar_energia": null
+  },
+  {
+   "serie": "NOM-122-SE",
+   "clave": "NOM-122-SCFI-2010",
+   "titulo": "Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
+   "estatus": "vigente",
+   "estatus_regla": "publicada_y_en_vigor",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 2010-05-03; en vigor desde el 2010-07-02.",
+   "proyecto_en_curso": true,
+   "emergencia": false,
+   "autoridad": "SCFI",
+   "dependencia": "Secretaría de Economía",
+   "sectores": [
+    "economia"
+   ],
+   "energia": false,
+   "publicada": "2010-05-03",
+   "entrada_en_vigor": "2010-07-02",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2009-01-23",
+   "ultima_mencion": "2026-12-30",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-122-SCFI-2008",
+     "tipo": "proyecto"
+    },
+    {
+     "clave": "NOM-122-SCFI-2010",
+     "tipo": "definitiva",
+     "publicada": "2010-05-03"
+    },
+    {
+     "clave": "NOM-122-SCFI-2005",
+     "tipo": "citada"
+    },
+    {
+     "clave": "PROY-NOM-122-SE-2026",
+     "tipo": "proyecto"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2009-01-23",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-122-SCFI-2008",
+     "titulo": "PROYECTO de Norma Oficial Mexicana PROY-NOM-122-SCFI-2008, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5078312&fecha=23/01/2009",
+     "nota": 5078312,
+     "derivado": false,
+     "fuente": "catalogo_se"
+    },
+    {
+     "fecha": "2010-05-03",
+     "tipo": "definitiva",
+     "clave": "NOM-122-SCFI-2010",
+     "titulo": "NORMA Oficial Mexicana NOM-122-SCFI-2010, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5141411&fecha=03/05/2010",
+     "nota": 5141411,
+     "derivado": false,
+     "fuente": "catalogo_se"
+    },
+    {
+     "fecha": "2010-05-03",
+     "tipo": "cancelacion",
+     "clave": "NOM-122-SCFI-2005",
+     "titulo": "NOM-122-SCFI-2010, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5141411&fecha=03/05/2010",
+     "nota": 5141411,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-122-SCFI-2010, que la cancela. Surte efectos con su entrada en vigor, el 2010-07-02.",
+     "por": "NOM-122-SCFI-2010",
+     "surte_efectos": "2010-07-02"
+    },
+    {
+     "fecha": "2010-07-02",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-122-SCFI-2010",
+     "titulo": "NORMA Oficial Mexicana NOM-122-SCFI-2010, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5141411&fecha=03/05/2010",
+     "nota": 5141411,
+     "derivado": true,
+     "fuente": "catalogo_se",
+     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-122-SE-2026",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-122-SE-2026, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados (cancela a la NOM-122-SCFI-2010).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809928&fecha=30/12/2026",
+     "nota": 5809928,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2027-02-27 (60 días naturales contados desde el día de la publicación).",
+     "comentarios_hasta": "2027-02-27"
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "cancelacion_propuesta",
+     "clave": "NOM-122-SCFI-2010",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-122-SE-2026, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados (cancela a la NOM-122-SCFI-2010).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809928&fecha=30/12/2026",
+     "nota": 5809928,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "por": "PROY-NOM-122-SE-2026"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-122-SCFI-2010",
+     "desde": "2010-07-02",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": {
+    "clave": "PROY-NOM-122-SE-2026",
+    "aviso": "2026-12-30",
+    "hasta": "2027-02-27",
+    "abierta": true,
+    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809928&fecha=30/12/2026"
+   },
+   "fuentes": [
+    "catalogo_se",
+    "dof_diario"
+   ],
+   "catalogo_se": {
+    "clave": "NOM-122-SCFI-2010",
+    "estado": "Vigente",
+    "publicada": "2010-05-03",
+    "entrada_en_vigor": "2010-07-02",
+    "dependencia": "Secretaría de Economía",
+    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
+    "producto": "Comercialización de vehículos usados",
+    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-122-scfi-2010/",
+    "consultado": "2026-12-28"
+   },
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-122-scfi-2010/",
+   "radar_energia": null
+  },
+  {
+   "serie": "NOM-071-SE",
+   "clave": "NOM-071-SCFI-2008",
+   "titulo": "Prácticas comerciales-Atención médica por cobro directo.",
+   "estatus": "vigente",
+   "estatus_regla": "publicada_y_en_vigor",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 2008-12-10; en vigor desde el 2009-02-08.",
+   "proyecto_en_curso": true,
+   "emergencia": false,
+   "autoridad": "SCFI",
+   "dependencia": "Secretaría de Economía",
+   "sectores": [
+    "economia"
+   ],
+   "energia": false,
+   "publicada": "2008-12-10",
+   "entrada_en_vigor": "2009-02-08",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2008-12-10",
+   "ultima_mencion": "2026-12-30",
+   "brecha_de_dato": true,
+   "brecha_motivo": "El proyecto que dio origen a la publicación definitiva no está en el archivo del DOF (desde 2025) ni en el historial de la ficha del Catálogo. [BRECHA DE DATO]",
+   "ediciones": [
+    {
+     "clave": "NOM-071-SCFI-2008",
+     "tipo": "definitiva",
+     "publicada": "2008-12-10"
+    },
+    {
+     "clave": "NOM-071-SCFI-2001",
+     "tipo": "citada"
+    },
+    {
+     "clave": "PROY-NOM-071-SE-2026",
+     "tipo": "proyecto"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2008-12-10",
+     "tipo": "definitiva",
+     "clave": "NOM-071-SCFI-2008",
+     "titulo": "NOM-071-SCFI-2008, Prácticas comerciales-Atención médica por cobro directo.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5073045&fecha=10/12/2008",
+     "nota": 5073045,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Publicación según la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2008-12-10",
+     "tipo": "cancelacion",
+     "clave": "NOM-071-SCFI-2001",
+     "titulo": "NOM-071-SCFI-2008, Prácticas comerciales-Atención médica por cobro directo.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5073045&fecha=10/12/2008",
+     "nota": 5073045,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-071-SCFI-2008, que la cancela. Surte efectos con su entrada en vigor, el 2009-02-08.",
+     "por": "NOM-071-SCFI-2008",
+     "surte_efectos": "2009-02-08"
+    },
+    {
+     "fecha": "2009-02-08",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-071-SCFI-2008",
+     "titulo": "NOM-071-SCFI-2008, Prácticas comerciales-Atención médica por cobro directo.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5073045&fecha=10/12/2008",
+     "nota": 5073045,
+     "derivado": true,
+     "fuente": "catalogo_se",
+     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-071-SE-2026",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-071-SE-2026, Prácticas comerciales-Atención médica por cobro directo (cancelará a la NOM- 071-SCFI-2008).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809927&fecha=30/12/2026",
+     "nota": 5809927,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2027-02-27 (60 días naturales contados desde el día de la publicación).",
+     "comentarios_hasta": "2027-02-27"
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "cancelacion_propuesta",
+     "clave": "NOM-071-SCFI-2008",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-071-SE-2026, Prácticas comerciales-Atención médica por cobro directo (cancelará a la NOM- 071-SCFI-2008).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809927&fecha=30/12/2026",
+     "nota": 5809927,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "por": "PROY-NOM-071-SE-2026"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-071-SCFI-2008",
+     "desde": "2009-02-08",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": {
+    "clave": "PROY-NOM-071-SE-2026",
+    "aviso": "2026-12-30",
+    "hasta": "2027-02-27",
+    "abierta": true,
+    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809927&fecha=30/12/2026"
+   },
+   "fuentes": [
+    "catalogo_se",
+    "dof_diario"
+   ],
+   "catalogo_se": {
+    "clave": "NOM-071-SCFI-2008",
+    "estado": "Vigente",
+    "publicada": "2008-12-10",
+    "entrada_en_vigor": "2009-02-08",
+    "dependencia": "Secretaría de Economía",
+    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
+    "producto": "Atención médica",
+    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-071-scfi-2008/",
+    "consultado": "2026-12-28"
+   },
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-071-scfi-2008/",
+   "radar_energia": null
+  },
+  {
+   "serie": "NOM-048-SE",
+   "clave": "NOM-048-SCFI-1997",
+   "titulo": "Instrumentos de medición-Relojes registradores de tiempo-Alimentados con diferentes fuentes de energía (esta Norma cancela la NMX-J-382-1980).",
+   "estatus": "vigente",
+   "estatus_regla": "publicada_y_en_vigor",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 1998-11-30; en vigor desde el 2003-06-12.",
+   "proyecto_en_curso": true,
+   "emergencia": false,
+   "autoridad": "SCFI",
+   "dependencia": "Secretaría de Economía",
+   "sectores": [
+    "economia"
+   ],
+   "energia": false,
+   "publicada": "1998-11-30",
+   "entrada_en_vigor": "2003-06-12",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "1998-11-30",
+   "ultima_mencion": "2026-12-30",
+   "brecha_de_dato": true,
+   "brecha_motivo": "El proyecto que dio origen a la publicación definitiva no está en el archivo del DOF (desde 2025) ni en el historial de la ficha del Catálogo. [BRECHA DE DATO]",
+   "ediciones": [
+    {
+     "clave": "NOM-048-SCFI-1997",
+     "tipo": "definitiva",
+     "publicada": "1998-11-30"
+    },
+    {
+     "clave": "PROY-NOM-048-SE-2026",
+     "tipo": "proyecto"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "1998-11-30",
+     "tipo": "definitiva",
+     "clave": "NOM-048-SCFI-1997",
+     "titulo": "NOM-048-SCFI-1997, Instrumentos de medición-Relojes registradores de tiempo-Alimentados con diferentes fuentes de energía (esta Norma cancela la NMX-J-382-1980).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
+     "nota": null,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Publicación según la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2003-06-12",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-048-SCFI-1997",
+     "titulo": "NOM-048-SCFI-1997, Instrumentos de medición-Relojes registradores de tiempo-Alimentados con diferentes fuentes de energía (esta Norma cancela la NMX-J-382-1980).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
+     "nota": null,
+     "derivado": true,
+     "fuente": "catalogo_se",
+     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-048-SE-2026",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-048-SE-2026, Instrumentos de medición-Equipos registradores de tiempo-Requisitos de control metrológico, especificaciones metrológicas y métodos de prueba (cancelará a la NOM-048-SCFI- 1997).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809926&fecha=30/12/2026",
+     "nota": 5809926,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Comentarios hasta el 2027-02-27 (60 días naturales contados desde el día de la publicación).",
+     "comentarios_hasta": "2027-02-27"
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "cancelacion_propuesta",
+     "clave": "NOM-048-SCFI-1997",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-048-SE-2026, Instrumentos de medición-Equipos registradores de tiempo-Requisitos de control metrológico, especificaciones metrológicas y métodos de prueba (cancelará a la NOM-048-SCFI- 1997).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809926&fecha=30/12/2026",
+     "nota": 5809926,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "por": "PROY-NOM-048-SE-2026"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-048-SCFI-1997",
+     "desde": "2003-06-12",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": {
+    "clave": "PROY-NOM-048-SE-2026",
+    "aviso": "2026-12-30",
+    "hasta": "2027-02-27",
+    "abierta": true,
+    "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809926&fecha=30/12/2026"
+   },
+   "fuentes": [
+    "catalogo_se",
+    "dof_diario"
+   ],
+   "catalogo_se": {
+    "clave": "NOM-048-SCFI-1997",
+    "estado": "Vigente",
+    "publicada": "1998-11-30",
+    "entrada_en_vigor": "2003-06-12",
+    "dependencia": "Secretaría de Economía",
+    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
+    "producto": "Instrumentos de medición de tiempo",
+    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
+    "consultado": "2026-12-28"
+   },
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
+   "radar_energia": null
+  },
+  {
+   "serie": "NOM-005-SE",
+   "clave": "NOM-005-SCFI-2017",
+   "titulo": "Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 L/min-Especificaciones, métodos de prueba y de verificación.",
+   "estatus": "vigente",
+   "estatus_regla": "publicada_y_en_vigor",
+   "confianza": "alta",
+   "estatus_detalle": "Publicada el 2018-10-10; en vigor desde el 2019-04-08.",
+   "proyecto_en_curso": false,
+   "emergencia": false,
+   "autoridad": "SCFI",
+   "dependencia": "Secretaría de Economía",
+   "sectores": [
+    "economia"
+   ],
+   "energia": false,
+   "publicada": "2018-10-10",
+   "entrada_en_vigor": "2019-04-08",
+   "entrada_en_vigor_estimada": false,
+   "vence": null,
+   "primera_mencion": "2015-05-06",
+   "ultima_mencion": "2026-12-30",
+   "brecha_de_dato": false,
+   "brecha_motivo": null,
+   "ediciones": [
+    {
+     "clave": "PROY-NOM-005-SCFI-2015",
+     "tipo": "proyecto"
+    },
+    {
+     "clave": "NOM-005-SCFI-2017",
+     "tipo": "definitiva",
+     "publicada": "2018-10-10"
+    },
+    {
+     "clave": "NOM-005-SCFI-1993",
+     "tipo": "citada"
+    },
+    {
+     "clave": "NOM-005-SCFI-1994",
+     "tipo": "citada"
+    },
+    {
+     "clave": "NOM-005-SCFI-2005",
+     "tipo": "citada"
+    },
+    {
+     "clave": "NOM-005-SCFI-2011",
+     "tipo": "citada"
+    },
+    {
+     "clave": "PROY-NOM-005-SE-2020",
+     "tipo": "proyecto"
+    }
+   ],
+   "eventos": [
+    {
+     "fecha": "2015-05-06",
+     "tipo": "proyecto",
+     "clave": "PROY-NOM-005-SCFI-2015",
+     "titulo": "PROYECTO de Norma Oficial Mexicana PROY-NOM-005-SCFI-2015, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos-Especificaciones, métodos de prueba y de verificación.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5391176&fecha=06/05/2015",
+     "nota": 5391176,
+     "derivado": false,
+     "fuente": "catalogo_se"
+    },
+    {
+     "fecha": "2018-09-18",
+     "tipo": "respuesta_comentarios",
+     "clave": "PROY-NOM-005-SCFI-2015",
+     "titulo": "RESPUESTA a los comentarios del Proyecto de Norma Oficial Mexicana PROY-NOM-005-SCFI-2015, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos-Especificaciones, métodos de prueba y de verificación, publicado el 6 de mayo de 2015.",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5538194&fecha=18/09/2018",
+     "nota": 5538194,
+     "derivado": false,
+     "fuente": "catalogo_se"
+    },
+    {
+     "fecha": "2018-10-10",
+     "tipo": "definitiva",
+     "clave": "NOM-005-SCFI-2017",
+     "titulo": "NORMA Oficial Mexicana NOM-005-SCFI-2017, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 L/min-Especificaciones, métodos de prueba y de verificación (Cancela a la NOM-005-SCFI-2011).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
+     "nota": 5540597,
+     "derivado": false,
+     "fuente": "catalogo_se"
+    },
+    {
+     "fecha": "2018-10-10",
+     "tipo": "cancelacion",
+     "clave": "NOM-005-SCFI-1993",
+     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
+     "nota": 5540597,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
+     "por": "NOM-005-SCFI-2017",
+     "surte_efectos": "2019-04-08"
+    },
+    {
+     "fecha": "2018-10-10",
+     "tipo": "cancelacion",
+     "clave": "NOM-005-SCFI-1994",
+     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
+     "nota": 5540597,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
+     "por": "NOM-005-SCFI-2017",
+     "surte_efectos": "2019-04-08"
+    },
+    {
+     "fecha": "2018-10-10",
+     "tipo": "cancelacion",
+     "clave": "NOM-005-SCFI-2005",
+     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
+     "nota": 5540597,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
+     "por": "NOM-005-SCFI-2017",
+     "surte_efectos": "2019-04-08"
+    },
+    {
+     "fecha": "2018-10-10",
+     "tipo": "cancelacion",
+     "clave": "NOM-005-SCFI-2011",
+     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
+     "nota": 5540597,
+     "derivado": false,
+     "fuente": "catalogo_se",
+     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
+     "por": "NOM-005-SCFI-2017",
+     "surte_efectos": "2019-04-08"
+    },
+    {
+     "fecha": "2019-04-08",
+     "tipo": "entrada_en_vigor",
+     "clave": "NOM-005-SCFI-2017",
+     "titulo": "NORMA Oficial Mexicana NOM-005-SCFI-2017, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 L/min-Especificaciones, métodos de prueba y de verificación (Cancela a la NOM-005-SCFI-2011).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
+     "nota": 5540597,
+     "derivado": true,
+     "fuente": "catalogo_se",
+     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "cancelacion",
+     "clave": "PROY-NOM-005-SE-2020",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-269-SE-2026, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto volumétrico máximo de 250 L/min-Especificaciones, métodos de prueba, inspección y verificación (cancela al PROY-NOM-005-SE-2020 y cancela a la NOM-005-SCFI- 2017).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809930&fecha=30/12/2026",
+     "nota": 5809930,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "detalle": "Cancelación por sustitución por PROY-NOM-269-SE-2026.",
+     "por": "PROY-NOM-269-SE-2026",
+     "surte_efectos": "2026-12-30"
+    },
+    {
+     "fecha": "2026-12-30",
+     "tipo": "cancelacion_propuesta",
+     "clave": "NOM-005-SCFI-2017",
+     "titulo": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-269-SE-2026, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto volumétrico máximo de 250 L/min-Especificaciones, métodos de prueba, inspección y verificación (cancela al PROY-NOM-005-SE-2020 y cancela a la NOM-005-SCFI- 2017).",
+     "dependencia": "Secretaría de Economía",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809930&fecha=30/12/2026",
+     "nota": 5809930,
+     "derivado": false,
+     "fuente": "dof_diario",
+     "por": "PROY-NOM-269-SE-2026"
+    }
+   ],
+   "discrepancia": false,
+   "vigencias": [
+    {
+     "clave": "NOM-005-SCFI-2017",
+     "desde": "2019-04-08",
+     "desde_aproximado": false,
+     "hasta": null,
+     "motivo_fin": null,
+     "fin_sin_fecha": false
+    }
+   ],
+   "consulta": null,
+   "fuentes": [
+    "catalogo_se",
+    "dof_diario"
+   ],
+   "catalogo_se": {
+    "clave": "NOM-005-SCFI-2017",
+    "estado": "Vigente",
+    "publicada": "2018-10-10",
+    "entrada_en_vigor": "2019-04-08",
+    "dependencia": "Secretaría de Economía",
+    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
+    "producto": "Sistemas para medición y despacho de gasolina y otros combustibles líquidos",
+    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-005-scfi-2017/",
+    "consultado": "2026-12-28"
+   },
+   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-005-scfi-2017/",
+   "radar_energia": null
+  },
   {
    "serie": "NOM-001-CRE/SE",
    "clave": "NOM-001-CRE/SCFI-2019",
@@ -33118,189 +33870,6 @@
     "consultado": "2026-12-28"
    },
    "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-050-semarnat-2018/",
-   "radar_energia": null
-  },
-  {
-   "serie": "NOM-005-SE",
-   "clave": "NOM-005-SCFI-2017",
-   "titulo": "Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 L/min-Especificaciones, métodos de prueba y de verificación.",
-   "estatus": "vigente",
-   "estatus_regla": "publicada_y_en_vigor",
-   "confianza": "alta",
-   "estatus_detalle": "Publicada el 2018-10-10; en vigor desde el 2019-04-08.",
-   "proyecto_en_curso": false,
-   "emergencia": false,
-   "autoridad": "SCFI",
-   "dependencia": "Secretaría de Economía",
-   "sectores": [
-    "economia"
-   ],
-   "energia": false,
-   "publicada": "2018-10-10",
-   "entrada_en_vigor": "2019-04-08",
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2015-05-06",
-   "ultima_mencion": "2018-10-10",
-   "brecha_de_dato": false,
-   "brecha_motivo": null,
-   "ediciones": [
-    {
-     "clave": "PROY-NOM-005-SCFI-2015",
-     "tipo": "proyecto"
-    },
-    {
-     "clave": "NOM-005-SCFI-2017",
-     "tipo": "definitiva",
-     "publicada": "2018-10-10"
-    },
-    {
-     "clave": "NOM-005-SCFI-1993",
-     "tipo": "citada"
-    },
-    {
-     "clave": "NOM-005-SCFI-1994",
-     "tipo": "citada"
-    },
-    {
-     "clave": "NOM-005-SCFI-2005",
-     "tipo": "citada"
-    },
-    {
-     "clave": "NOM-005-SCFI-2011",
-     "tipo": "citada"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2015-05-06",
-     "tipo": "proyecto",
-     "clave": "PROY-NOM-005-SCFI-2015",
-     "titulo": "PROYECTO de Norma Oficial Mexicana PROY-NOM-005-SCFI-2015, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos-Especificaciones, métodos de prueba y de verificación.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5391176&fecha=06/05/2015",
-     "nota": 5391176,
-     "derivado": false,
-     "fuente": "catalogo_se"
-    },
-    {
-     "fecha": "2018-09-18",
-     "tipo": "respuesta_comentarios",
-     "clave": "PROY-NOM-005-SCFI-2015",
-     "titulo": "RESPUESTA a los comentarios del Proyecto de Norma Oficial Mexicana PROY-NOM-005-SCFI-2015, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos-Especificaciones, métodos de prueba y de verificación, publicado el 6 de mayo de 2015.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5538194&fecha=18/09/2018",
-     "nota": 5538194,
-     "derivado": false,
-     "fuente": "catalogo_se"
-    },
-    {
-     "fecha": "2018-10-10",
-     "tipo": "definitiva",
-     "clave": "NOM-005-SCFI-2017",
-     "titulo": "NORMA Oficial Mexicana NOM-005-SCFI-2017, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 L/min-Especificaciones, métodos de prueba y de verificación (Cancela a la NOM-005-SCFI-2011).",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
-     "nota": 5540597,
-     "derivado": false,
-     "fuente": "catalogo_se"
-    },
-    {
-     "fecha": "2018-10-10",
-     "tipo": "cancelacion",
-     "clave": "NOM-005-SCFI-1993",
-     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
-     "nota": 5540597,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
-     "por": "NOM-005-SCFI-2017",
-     "surte_efectos": "2019-04-08"
-    },
-    {
-     "fecha": "2018-10-10",
-     "tipo": "cancelacion",
-     "clave": "NOM-005-SCFI-1994",
-     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
-     "nota": 5540597,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
-     "por": "NOM-005-SCFI-2017",
-     "surte_efectos": "2019-04-08"
-    },
-    {
-     "fecha": "2018-10-10",
-     "tipo": "cancelacion",
-     "clave": "NOM-005-SCFI-2005",
-     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
-     "nota": 5540597,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
-     "por": "NOM-005-SCFI-2017",
-     "surte_efectos": "2019-04-08"
-    },
-    {
-     "fecha": "2018-10-10",
-     "tipo": "cancelacion",
-     "clave": "NOM-005-SCFI-2011",
-     "titulo": "NOM-005-SCFI-2017, Instrumentos de Medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 l/min-Especificaciones, Métodos de prueba y de Verificación (cancela a la NOM-005-SCFI-2011)",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
-     "nota": 5540597,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-005-SCFI-2017, que la cancela. Surte efectos con su entrada en vigor, el 2019-04-08.",
-     "por": "NOM-005-SCFI-2017",
-     "surte_efectos": "2019-04-08"
-    },
-    {
-     "fecha": "2019-04-08",
-     "tipo": "entrada_en_vigor",
-     "clave": "NOM-005-SCFI-2017",
-     "titulo": "NORMA Oficial Mexicana NOM-005-SCFI-2017, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto máximo de 250 L/min-Especificaciones, métodos de prueba y de verificación (Cancela a la NOM-005-SCFI-2011).",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5540597&fecha=10/10/2018",
-     "nota": 5540597,
-     "derivado": true,
-     "fuente": "catalogo_se",
-     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [
-    {
-     "clave": "NOM-005-SCFI-2017",
-     "desde": "2019-04-08",
-     "desde_aproximado": false,
-     "hasta": null,
-     "motivo_fin": null,
-     "fin_sin_fecha": false
-    }
-   ],
-   "consulta": null,
-   "fuentes": [
-    "catalogo_se"
-   ],
-   "catalogo_se": {
-    "clave": "NOM-005-SCFI-2017",
-    "estado": "Vigente",
-    "publicada": "2018-10-10",
-    "entrada_en_vigor": "2019-04-08",
-    "dependencia": "Secretaría de Economía",
-    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
-    "producto": "Sistemas para medición y despacho de gasolina y otros combustibles líquidos",
-    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-005-scfi-2017/",
-    "consultado": "2026-12-28"
-   },
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-005-scfi-2017/",
    "radar_energia": null
   },
   {
@@ -67326,124 +67895,6 @@
    "radar_energia": null
   },
   {
-   "serie": "NOM-122-SE",
-   "clave": "NOM-122-SCFI-2010",
-   "titulo": "Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
-   "estatus": "vigente",
-   "estatus_regla": "publicada_y_en_vigor",
-   "confianza": "alta",
-   "estatus_detalle": "Publicada el 2010-05-03; en vigor desde el 2010-07-02.",
-   "proyecto_en_curso": false,
-   "emergencia": false,
-   "autoridad": "SCFI",
-   "dependencia": "Secretaría de Economía",
-   "sectores": [
-    "economia"
-   ],
-   "energia": false,
-   "publicada": "2010-05-03",
-   "entrada_en_vigor": "2010-07-02",
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2009-01-23",
-   "ultima_mencion": "2010-05-03",
-   "brecha_de_dato": false,
-   "brecha_motivo": null,
-   "ediciones": [
-    {
-     "clave": "PROY-NOM-122-SCFI-2008",
-     "tipo": "proyecto"
-    },
-    {
-     "clave": "NOM-122-SCFI-2010",
-     "tipo": "definitiva",
-     "publicada": "2010-05-03"
-    },
-    {
-     "clave": "NOM-122-SCFI-2005",
-     "tipo": "citada"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2009-01-23",
-     "tipo": "proyecto",
-     "clave": "PROY-NOM-122-SCFI-2008",
-     "titulo": "PROYECTO de Norma Oficial Mexicana PROY-NOM-122-SCFI-2008, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5078312&fecha=23/01/2009",
-     "nota": 5078312,
-     "derivado": false,
-     "fuente": "catalogo_se"
-    },
-    {
-     "fecha": "2010-05-03",
-     "tipo": "definitiva",
-     "clave": "NOM-122-SCFI-2010",
-     "titulo": "NORMA Oficial Mexicana NOM-122-SCFI-2010, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5141411&fecha=03/05/2010",
-     "nota": 5141411,
-     "derivado": false,
-     "fuente": "catalogo_se"
-    },
-    {
-     "fecha": "2010-05-03",
-     "tipo": "cancelacion",
-     "clave": "NOM-122-SCFI-2005",
-     "titulo": "NOM-122-SCFI-2010, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5141411&fecha=03/05/2010",
-     "nota": 5141411,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-122-SCFI-2010, que la cancela. Surte efectos con su entrada en vigor, el 2010-07-02.",
-     "por": "NOM-122-SCFI-2010",
-     "surte_efectos": "2010-07-02"
-    },
-    {
-     "fecha": "2010-07-02",
-     "tipo": "entrada_en_vigor",
-     "clave": "NOM-122-SCFI-2010",
-     "titulo": "NORMA Oficial Mexicana NOM-122-SCFI-2010, Prácticas comerciales-Elementos normativos para la comercialización y/o consignación de vehículos usados.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5141411&fecha=03/05/2010",
-     "nota": 5141411,
-     "derivado": true,
-     "fuente": "catalogo_se",
-     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [
-    {
-     "clave": "NOM-122-SCFI-2010",
-     "desde": "2010-07-02",
-     "desde_aproximado": false,
-     "hasta": null,
-     "motivo_fin": null,
-     "fin_sin_fecha": false
-    }
-   ],
-   "consulta": null,
-   "fuentes": [
-    "catalogo_se"
-   ],
-   "catalogo_se": {
-    "clave": "NOM-122-SCFI-2010",
-    "estado": "Vigente",
-    "publicada": "2010-05-03",
-    "entrada_en_vigor": "2010-07-02",
-    "dependencia": "Secretaría de Economía",
-    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
-    "producto": "Comercialización de vehículos usados",
-    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-122-scfi-2010/",
-    "consultado": "2026-12-28"
-   },
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-122-scfi-2010/",
-   "radar_energia": null
-  },
-  {
    "serie": "NOM-232-SSA1",
    "clave": "NOM-232-SSA1-2009",
    "titulo": "Plaguicidas: que establece los requisitos del envase, embalaje y etiquetado de productos grado técnico y para uso agrícola, forestal, pecuario, jardinería, urbano, industrial y doméstico.",
@@ -70462,110 +70913,6 @@
     "consultado": "2026-12-28"
    },
    "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-025-stps-2008/",
-   "radar_energia": null
-  },
-  {
-   "serie": "NOM-071-SE",
-   "clave": "NOM-071-SCFI-2008",
-   "titulo": "Prácticas comerciales-Atención médica por cobro directo.",
-   "estatus": "vigente",
-   "estatus_regla": "publicada_y_en_vigor",
-   "confianza": "alta",
-   "estatus_detalle": "Publicada el 2008-12-10; en vigor desde el 2009-02-08.",
-   "proyecto_en_curso": false,
-   "emergencia": false,
-   "autoridad": "SCFI",
-   "dependencia": "Secretaría de Economía",
-   "sectores": [
-    "economia"
-   ],
-   "energia": false,
-   "publicada": "2008-12-10",
-   "entrada_en_vigor": "2009-02-08",
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "2008-12-10",
-   "ultima_mencion": "2008-12-10",
-   "brecha_de_dato": true,
-   "brecha_motivo": "El proyecto que dio origen a la publicación definitiva no está en el archivo del DOF (desde 2025) ni en el historial de la ficha del Catálogo. [BRECHA DE DATO]",
-   "ediciones": [
-    {
-     "clave": "NOM-071-SCFI-2008",
-     "tipo": "definitiva",
-     "publicada": "2008-12-10"
-    },
-    {
-     "clave": "NOM-071-SCFI-2001",
-     "tipo": "citada"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "2008-12-10",
-     "tipo": "definitiva",
-     "clave": "NOM-071-SCFI-2008",
-     "titulo": "NOM-071-SCFI-2008, Prácticas comerciales-Atención médica por cobro directo.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5073045&fecha=10/12/2008",
-     "nota": 5073045,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Publicación según la ficha del Catálogo Mexicano de Normas."
-    },
-    {
-     "fecha": "2008-12-10",
-     "tipo": "cancelacion",
-     "clave": "NOM-071-SCFI-2001",
-     "titulo": "NOM-071-SCFI-2008, Prácticas comerciales-Atención médica por cobro directo.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5073045&fecha=10/12/2008",
-     "nota": 5073045,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Según la ficha del Catálogo Mexicano de Normas de NOM-071-SCFI-2008, que la cancela. Surte efectos con su entrada en vigor, el 2009-02-08.",
-     "por": "NOM-071-SCFI-2008",
-     "surte_efectos": "2009-02-08"
-    },
-    {
-     "fecha": "2009-02-08",
-     "tipo": "entrada_en_vigor",
-     "clave": "NOM-071-SCFI-2008",
-     "titulo": "NOM-071-SCFI-2008, Prácticas comerciales-Atención médica por cobro directo.",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5073045&fecha=10/12/2008",
-     "nota": 5073045,
-     "derivado": true,
-     "fuente": "catalogo_se",
-     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [
-    {
-     "clave": "NOM-071-SCFI-2008",
-     "desde": "2009-02-08",
-     "desde_aproximado": false,
-     "hasta": null,
-     "motivo_fin": null,
-     "fin_sin_fecha": false
-    }
-   ],
-   "consulta": null,
-   "fuentes": [
-    "catalogo_se"
-   ],
-   "catalogo_se": {
-    "clave": "NOM-071-SCFI-2008",
-    "estado": "Vigente",
-    "publicada": "2008-12-10",
-    "entrada_en_vigor": "2009-02-08",
-    "dependencia": "Secretaría de Economía",
-    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
-    "producto": "Atención médica",
-    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-071-scfi-2008/",
-    "consultado": "2026-12-28"
-   },
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-071-scfi-2008/",
    "radar_energia": null
   },
   {
@@ -85215,92 +85562,6 @@
     "consultado": "2026-12-28"
    },
    "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-041-scfi-1997/",
-   "radar_energia": null
-  },
-  {
-   "serie": "NOM-048-SE",
-   "clave": "NOM-048-SCFI-1997",
-   "titulo": "Instrumentos de medición-Relojes registradores de tiempo-Alimentados con diferentes fuentes de energía (esta Norma cancela la NMX-J-382-1980).",
-   "estatus": "vigente",
-   "estatus_regla": "publicada_y_en_vigor",
-   "confianza": "alta",
-   "estatus_detalle": "Publicada el 1998-11-30; en vigor desde el 2003-06-12.",
-   "proyecto_en_curso": false,
-   "emergencia": false,
-   "autoridad": "SCFI",
-   "dependencia": "Secretaría de Economía",
-   "sectores": [
-    "economia"
-   ],
-   "energia": false,
-   "publicada": "1998-11-30",
-   "entrada_en_vigor": "2003-06-12",
-   "entrada_en_vigor_estimada": false,
-   "vence": null,
-   "primera_mencion": "1998-11-30",
-   "ultima_mencion": "1998-11-30",
-   "brecha_de_dato": true,
-   "brecha_motivo": "El proyecto que dio origen a la publicación definitiva no está en el archivo del DOF (desde 2025) ni en el historial de la ficha del Catálogo. [BRECHA DE DATO]",
-   "ediciones": [
-    {
-     "clave": "NOM-048-SCFI-1997",
-     "tipo": "definitiva",
-     "publicada": "1998-11-30"
-    }
-   ],
-   "eventos": [
-    {
-     "fecha": "1998-11-30",
-     "tipo": "definitiva",
-     "clave": "NOM-048-SCFI-1997",
-     "titulo": "NOM-048-SCFI-1997, Instrumentos de medición-Relojes registradores de tiempo-Alimentados con diferentes fuentes de energía (esta Norma cancela la NMX-J-382-1980).",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
-     "nota": null,
-     "derivado": false,
-     "fuente": "catalogo_se",
-     "detalle": "Publicación según la ficha del Catálogo Mexicano de Normas."
-    },
-    {
-     "fecha": "2003-06-12",
-     "tipo": "entrada_en_vigor",
-     "clave": "NOM-048-SCFI-1997",
-     "titulo": "NOM-048-SCFI-1997, Instrumentos de medición-Relojes registradores de tiempo-Alimentados con diferentes fuentes de energía (esta Norma cancela la NMX-J-382-1980).",
-     "dependencia": "Secretaría de Economía",
-     "url": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
-     "nota": null,
-     "derivado": true,
-     "fuente": "catalogo_se",
-     "detalle": "Fecha tomada de la ficha del Catálogo Mexicano de Normas."
-    }
-   ],
-   "discrepancia": false,
-   "vigencias": [
-    {
-     "clave": "NOM-048-SCFI-1997",
-     "desde": "2003-06-12",
-     "desde_aproximado": false,
-     "hasta": null,
-     "motivo_fin": null,
-     "fin_sin_fecha": false
-    }
-   ],
-   "consulta": null,
-   "fuentes": [
-    "catalogo_se"
-   ],
-   "catalogo_se": {
-    "clave": "NOM-048-SCFI-1997",
-    "estado": "Vigente",
-    "publicada": "1998-11-30",
-    "entrada_en_vigor": "2003-06-12",
-    "dependencia": "Secretaría de Economía",
-    "comite": "Comité Consultivo Nacional De Normalización De La Secretaría De Economía",
-    "producto": "Instrumentos de medición de tiempo",
-    "ficha": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
-    "consultado": "2026-12-28"
-   },
-   "catalogo_se_url": "https://platiica.economia.gob.mx/normalizacion/nom-048-scfi-1997/",
    "radar_energia": null
   },
   {
